@@ -1,0 +1,20 @@
+{
+  "total_triples": 380,
+  "classes": 22,
+  "properties": 45,
+  "datatype_properties": 25,
+  "object_properties": 20,
+  "alignments": {
+    "fabio_subclass_of": [
+      "ArastirmaMakalesi",
+      "DerlemeMakale",
+      "EditoreMektup",
+      "KitapIncelemesi",
+      "Editoryal"
+    ],
+    "bibo_equivalent_classes": [
+      "Dergi",
+      "DergiSayisi"
+    ]
+  }
+}

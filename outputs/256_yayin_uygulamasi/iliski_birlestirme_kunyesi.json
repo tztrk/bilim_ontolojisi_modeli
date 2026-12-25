@@ -1,0 +1,72 @@
+{
+  "step_name": "iliski_birlestirme",
+  "timestamp": "2026-10-24T17:59:30.583273Z",
+  "provider": "openai",
+  "model": "gpt-5.4",
+  "temperature": 0.1,
+  "input_files": [
+    {
+      "path": "outputs/mayisv3/ontoloji_iliskileri.json",
+      "sha256": "d67ecfbeb7cfa5a5f01543b4ac588d240ce1f3c6545af0d9f5a84f09d18640d7",
+      "size_bytes": 189174
+    },
+    {
+      "path": "outputs/mayisv3/turetilmis_iliskiler.json",
+      "sha256": "3bced5579f01717b3673b2119859e8cb23353a4f64c517719446fa4824fcc1b9",
+      "size_bytes": 118982
+    }
+  ],
+  "output_files": [
+    {
+      "path": "outputs/mayisv3/ontoloji_iliskileri_birlesik.json",
+      "sha256": "d9a324c9eabcecf19e4a30631feb39295e3ec9fc69856aadb6303a88e01094e7",
+      "size_bytes": 292382
+    },
+    {
+      "path": "outputs/mayisv3/anlamsal_esanlamlilar.json",
+      "sha256": "b7c38cb2314cb2bc5329e28e4b88fcf8fecbbf84b946b302d8884df5e3cdac75",
+      "size_bytes": 1799
+    }
+  ],
+  "counts": {
+    "added": 223,
+    "skipped_duplicate": 0,
+    "skipped_invalid": 0,
+    "skipped_label_missing": 0,
+    "skipped_cycle": 0,
+    "new_labels_added": 36,
+    "multi_parent_introduced_by_derived": 0,
+    "final_targets_with_multi_parents": 31,
+    "total_relationships_after_merge": 835,
+    "total_labels_after_merge": 741,
+    "added_by_confidence": {
+      "approved_new_concept": 152,
+      "llm_existing_label": 65,
+      "second_layer": 6
+    },
+    "skos_dropped_related": 61,
+    "initial_related_count": 460,
+    "final_related_count": 399,
+    "k6_variants_merged": 4,
+    "transitive_reduction_removed": 11
+  },
+  "script": "iliski_birlestirme.py",
+  "ontology_namespace": "http://bilim.ontolojisi.org/turkce#",
+  "notes": "Hiyerarşi üç kaynaktan birleşir: hierarchy_suggestions (post-injection), iliski_cikarimi, hiyerarsi_disi_ust_konular. Cycle ve çoklu-ebeveyn kontrolü BİRLEŞİK graf üzerinde yapılır (yalnız yeni kenarlar değil). approved_new_concept (theme_count=='single' yeni kavram) etiketleri otomatik kabul edilir; üst kavram havuzda yoksa labels'a eklenir. Cycle yaratan kenarlar KESİNLİKLE eklenmez ve loglanır; owl_sema_doldur.add_inferred_triples (broaderTransitive kapanışı) güvende. Veriden bağımsız: hiçbir kavram/dosya hardcode edilmez.",
+  "extra_config": {
+    "include_confidences": [
+      "approved_new_concept",
+      "existing_parent",
+      "llm_existing_label",
+      "second_layer"
+    ],
+    "skip_confidences": [
+      "llm_error",
+      "llm_new_concept",
+      "needs_llm",
+      "rejected_multi_theme"
+    ],
+    "semantic_synonyms": true,
+    "transitive_reduction": true
+  }
+}

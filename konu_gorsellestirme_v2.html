@@ -1,0 +1,1560 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>Ontoloji Ağ Görüntüleyici v2</title>
+  <script src="./vis-network.min.js"
+          onerror="document.getElementById('boot').innerHTML='<b style=color:#f87171>vis-network.min.js yüklenemedi.</b> Bu HTML ile aynı klasörde olmalı.';"></script>
+  <style>
+    :root {
+      --bg: #0f172a; --panel: #1e293b; --text: #f1f5f9; --muted: #94a3b8;
+      --border: #334155; --input-bg: #0f172a; --input-border: #475569;
+      --panel-glass: rgba(30,41,59,0.96); --key-bg: #0f172a; --key-fg: #fde68a;
+      --focus-bg: #14532d; --focus-fg: #bbf7d0;
+    }
+    body.theme-light {
+      --bg: #f1f5f9; --panel: #ffffff; --text: #0f172a; --muted: #64748b;
+      --border: #cbd5e1; --input-bg: #ffffff; --input-border: #94a3b8;
+      --panel-glass: rgba(255,255,255,0.96); --key-bg: #e2e8f0; --key-fg: #92400e;
+      --focus-bg: #dcfce7; --focus-fg: #14532d;
+    }
+    html, body { margin: 0; padding: 0; height: 100%; width: 100%; overflow: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg); color: var(--text); }
+    body { display: flex; flex-direction: column; height: 100vh; }
+    #toolbar { flex: 0 0 auto; position: relative; z-index: 6;
+      padding: 8px 12px; background: var(--panel); color: var(--text);
+      display: flex; gap: 8px 10px; align-items: center; flex-wrap: wrap; box-sizing: border-box;
+      border-bottom: 1px solid var(--border); }
+    #file { max-width: 220px; }
+    #stats { max-width: 100%; white-space: normal; }
+    #toolbar input[type=text], #toolbar select, #toolbar input[type=file], #toolbar button {
+      padding: 4px 8px; border-radius: 4px; border: 1px solid var(--input-border);
+      background: var(--input-bg); color: var(--text); font-size: 13px; font-family: inherit; }
+    #toolbar input[type=range] { width: 110px; vertical-align: middle; accent-color: #2563eb; }
+    #toolbar button { cursor: pointer; }
+    #toolbar button:hover { border-color: var(--muted); }
+    #toolbar button.primary { background: #1d4ed8; border-color: #2563eb; color: #fff; }
+    #toolbar button.primary:hover { background: #2563eb; }
+    #toolbar label { font-size: 13px; user-select: none; cursor: pointer; }
+    #toolbar .pill { background: var(--border); padding: 2px 8px; border-radius: 12px; font-size: 12px; }
+    #toolbar .sep { width: 1px; height: 20px; background: var(--border); margin: 0 4px; }
+    #toolbar .ctrl { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; }
+    #toolbar .ctrl output { min-width: 2.2em; font-variant-numeric: tabular-nums; color: var(--muted); }
+    #focusBox { display: none; align-items: center; gap: 6px; padding: 2px 8px;
+      background: var(--focus-bg); border-radius: 12px; font-size: 12px; }
+    #focusBox.active { display: inline-flex; }
+    #focusBox b { color: var(--focus-fg); max-width: 180px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    #focusBox button { padding: 1px 6px; border: 1px solid var(--focus-bg); background: transparent;
+      color: var(--focus-fg); cursor: pointer; border-radius: 8px; font-size: 12px; }
+    #focusBox button:hover { filter: brightness(0.95); }
+    #network { position: relative; flex: 1 1 auto; min-height: 0; width: 100%;
+      background: var(--bg); }
+    #boot, #empty { position: absolute; top: 12px; left: 20px; right: 20px;
+      background: var(--panel-glass); padding: 16px 20px; border-radius: 8px;
+      font-size: 14px; line-height: 1.6; z-index: 5; border: 1px solid var(--border); }
+    #boot code, #empty code { background: var(--key-bg); padding: 2px 6px; border-radius: 4px;
+      color: var(--key-fg); font-family: ui-monospace, Menlo, monospace; }
+    #legend { position: absolute; bottom: 12px; left: 12px;
+      background: var(--panel-glass); color: var(--text); padding: 10px 14px;
+      border-radius: 8px; font-size: 12px; line-height: 1.7; z-index: 4;
+      max-width: 320px; border: 1px solid var(--border); }
+    #legend .sw { display: inline-block; width: 12px; height: 12px; vertical-align: middle;
+      margin-right: 6px; border-radius: 50%; }
+    #legend .ln { display: inline-block; width: 22px; height: 0; vertical-align: middle; margin-right: 6px; }
+    #legend .grp { margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--border); }
+    #legend .grp:first-child { border-top: 0; padding-top: 0; margin-top: 0; }
+    #legend h4 { margin: 0 0 4px; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; }
+    #legend .key { color: var(--key-fg); background: var(--key-bg); padding: 0 4px; border-radius: 3px;
+      font-family: ui-monospace, Menlo, monospace; font-size: 11px; }
+    #info { position: absolute; top: 12px; right: 12px; max-width: 380px;
+      background: var(--panel-glass); color: var(--text); padding: 12px 14px;
+      border-radius: 8px; font-size: 13px; display: none; max-height: 80vh;
+      overflow-y: auto; z-index: 4; border: 1px solid var(--border); }
+    #info h3 { margin: 0 0 6px; font-size: 14px; color: #2563eb; word-break: break-word; }
+    body:not(.theme-light) #info h3 { color: #93c5fd; }
+    #info .row { margin: 4px 0; }
+    #info .tag { display: inline-block; background: #475569; color: #f1f5f9; padding: 1px 6px;
+      border-radius: 4px; margin: 2px 4px 0 0; font-size: 11px; }
+    body.theme-light #info .tag { background: #cbd5e1; color: #0f172a; }
+    #info .tag.derived { background: #14532d; color: #bbf7d0; }
+    #info .tag.upper { background: #b45309; color: #fde68a; }
+    #info .tag.new { background: #166534; color: #86efac; }
+    #info .tag.base { background: #1e3a8a; color: #bfdbfe; }
+    body.theme-light #info .tag.derived { background: #bbf7d0; color: #14532d; }
+    body.theme-light #info .tag.upper { background: #fde68a; color: #92400e; }
+    body.theme-light #info .tag.new { background: #86efac; color: #14532d; }
+    body.theme-light #info .tag.base { background: #bfdbfe; color: #1e3a8a; }
+    #info .focusBtn { display: inline-block; margin-top: 8px; padding: 4px 10px;
+      background: #1d4ed8; color: #fff; border-radius: 4px; cursor: pointer;
+      font-size: 12px; user-select: none; border: 1px solid #2563eb; }
+    #info .focusBtn:hover { background: #2563eb; }
+  </style>
+</head>
+<body>
+  <div id="toolbar">
+    <strong>Ontoloji Ağı v2</strong>
+    <input type="file" id="file" accept="application/json" title="ontoloji_iliskileri_birlesik.json seç">
+    <input type="text" id="search" placeholder="Etiket ara…" size="18">
+    <span class="sep"></span>
+    <label title="Açık zeminde düğüm adları koyu renkte çizilir"><input type="checkbox" id="lightTheme"> açık zemin</label>
+    <span class="sep"></span>
+    <label>Görünüm:
+      <select id="viewMode">
+        <option value="force">Force (yığıntı)</option>
+        <option value="hierarchical">Hiyerarşik (üst → alt)</option>
+        <option value="focus">Odak (tek konu)</option>
+      </select>
+    </label>
+    <label title="Odak ve hiyerarşik görünümü 90° çevirir (sol→sağ). Etiketler dikeyde daha az biner."><input type="checkbox" id="layoutHorizontal"> yatay (90°)</label>
+    <span id="focusBox">
+      <span>Odak:</span><b id="focusLabel">—</b>
+      <select id="focusDepth" title="Odak kapsamı">
+        <option value="1">1-hop komşuluk</option>
+        <option value="2">2-hop komşuluk</option>
+        <option value="3">3-hop komşuluk</option>
+        <option value="subtree">yalnız alt ağaç (tüm seviyeler)</option>
+        <option value="hierarchy">odak+force (hiyerarşi etrafı)</option>
+      </select>
+      <label id="focusRelatedWrap" title="Hiyerarşi ağına related komşuları ve kenarları da ekler" style="display:none">
+        <input type="checkbox" id="focusIncludeRelated"> ilişkilileri ekle
+      </label>
+      <button id="clearFocus" title="Odağı kapat (Esc)">×</button>
+    </span>
+    <span class="sep"></span>
+    <label><input type="checkbox" id="showBroader" checked> broader</label>
+    <label><input type="checkbox" id="showRelated" checked> related</label>
+    <span class="sep"></span>
+    <label title="Mevcut (iliski_cikarimi + hierarchy_priors) ilişkiler"><input type="checkbox" id="showBase" checked> base</label>
+    <label title="hiyerarsi_disi_ust_konular tarafından türetilen broader ilişkileri"><input type="checkbox" id="showDerived" checked> türetilmiş</label>
+    <span class="sep"></span>
+    <label><input type="checkbox" id="hideIsolated"> izoleleri gizle</label>
+    <span class="sep"></span>
+    <label title="Düğüm çapı. Yayın sıklığı makale_konulari.json dosyasından okunur.">Boyut:
+      <select id="sizeMode">
+        <option value="degree">bağlantı sayısı</option>
+        <option value="children">alt kavram sayısı</option>
+        <option value="freq">yayın sıklığı</option>
+        <option value="freqSubtree">yayın sıklığı (alt ağaç dahil)</option>
+        <option value="fixed">sabit</option>
+      </select>
+    </label>
+    <label title="Açıkken her düğümün yazı punto boyutu o düğümün çapıyla orantılıdır. Yazı kaydırıcısı çarpan olarak kalır."><input type="checkbox" id="proportionalLabels"> font boyutu düğüme orantılı</label>
+    <label title="Fizik itmesini artırarak etiketlerin üst üste binmesini azaltır"><input type="checkbox" id="preventLabelOverlap"> etiket çakışmasını azalt</label>
+    <span class="sep"></span>
+    <label class="ctrl" title="Düğüm etiketi punto çarpanı">Yazı
+      <input type="range" id="labelSize" min="0.5" max="3" step="0.1" value="1">
+      <output id="labelSizeOut" for="labelSize">1.0×</output>
+    </label>
+    <label class="ctrl" title="Kenar çizgi kalınlığı çarpanı">Kenar
+      <input type="range" id="edgeWidth" min="0.4" max="4" step="0.1" value="1">
+      <output id="edgeWidthOut" for="edgeWidth">1.0×</output>
+    </label>
+    <span class="sep"></span>
+    <label title="PNG’ye lejant kutusunu da gömer"><input type="checkbox" id="exportLegend" checked> PNG’de lejant</label>
+    <label class="ctrl" title="PNG çözünürlük çarpanı (1× ekran, 2–4× baskı kalitesi). PNG kayıpsızdır; kalite ölçekle artar.">PNG kalite
+      <select id="exportScale">
+        <option value="1">1× ekran</option>
+        <option value="2" selected>2× yüksek</option>
+        <option value="3">3× çok yüksek</option>
+        <option value="4">4× baskı</option>
+      </select>
+    </label>
+    <button type="button" id="exportPng" class="primary" title="Görünen ağı PNG olarak indir">PNG kaydet</button>
+    <span class="pill" id="stats">—</span>
+  </div>
+  <div id="network"></div>
+  <div id="boot">Vis-network yükleniyor…</div>
+  <div id="legend" style="display:none">
+    <div class="grp">
+      <h4>Düğümler</h4>
+      <div><span class="sw" style="background:#f59e0b"></span> üst kavram (upper concept)</div>
+      <div><span class="sw" style="background:#60a5fa;border:2px solid #4ade80;width:10px;height:10px"></span> yeni üst kavram (approved_new_concept)</div>
+      <div><span class="sw" style="background:#60a5fa"></span> normal etiket</div>
+      <div><span class="sw" style="background:#fde68a"></span> odak düğümü</div>
+    </div>
+    <div class="grp">
+      <h4>Kenarlar — broader (alt → üst)</h4>
+      <div><span class="ln" style="border-top:2px solid #60a5fa"></span> base (iliski_cikarimi / prior)</div>
+      <div><span class="ln" style="border-top:2px solid #22d3ee"></span> türetilmiş · llm_existing_label</div>
+      <div><span class="ln" style="border-top:2px solid #fb923c"></span> türetilmiş · existing_parent</div>
+      <div><span class="ln" style="border-top:2px solid #4ade80"></span> türetilmiş · approved_new_concept</div>
+      <div><span class="ln" style="border-top:2px dashed #94a3b8"></span> related (yönsüz)</div>
+    </div>
+    <div class="grp" style="font-size:11px;color:var(--muted)">
+      <div>Düğüm çapı <span class="key">Boyut</span> seçicisine göre değişir.</div>
+      <div><span class="key">açık zemin</span> · <span class="key">font boyutu düğüme orantılı</span> · <span class="key">etiket çakışmasını azalt</span> · <span class="key">Yazı</span> / <span class="key">Kenar</span> kaydırıcıları</div>
+      <div><span class="key">çift tık</span> odakla · <span class="key">yalnız alt ağaç</span> · <span class="key">yatay (90°)</span> sol→sağ çevirir · <span class="key">Esc</span> odaktan çık</div>
+      <div>JSON: <code>source</code> = geniş, <code>target</code> = dar.</div>
+    </div>
+  </div>
+  <div id="info"></div>
+
+<script>
+const DEFAULT_JSONS = [
+  "ontoloji_iliskileri_birlesik.json",
+  "ontoloji_iliskileri.json",
+  "outputs/mayisv3/ontoloji_iliskileri_birlesik.json",
+  "outputs/mayisv3/ontoloji_iliskileri.json",
+];
+
+// Global durum
+let network = null;
+let allNodes = null, allEdges = null;          // tam graf (tüm düğüm ve kenarlar)
+let lastJson = null;                            // tekrar build için
+let viewMode = 'force';                         // 'force' | 'hierarchical' | 'focus'
+let focusNodeId = null;                         // odak modunda seçilen etiket
+let focusDepth = 1;                             // 1|2|3 hop | 'subtree' | 'hierarchy'
+let focusIncludeRelated = false;                // hierarchy modunda related komşuları da ekle
+let sizeMode = 'degree';                        // degree | children | freq | freqSubtree | fixed
+let sizeMax = { degree: 1, children: 1, freq: 1, freqSubtree: 1 };
+let labelArticles = {};                         // küçük harf etiket -> yayın kimliği kümesi
+let freqLoaded = false;
+let edgeWidthScale = 1;
+let labelSizeScale = 1;
+let proportionalLabels = false;
+let preventLabelOverlap = false;
+let layoutHorizontal = false;
+
+const ui = {
+  file: document.getElementById('file'),
+  search: document.getElementById('search'),
+  lightTheme: document.getElementById('lightTheme'),
+  viewMode: document.getElementById('viewMode'),
+  focusBox: document.getElementById('focusBox'),
+  focusLabel: document.getElementById('focusLabel'),
+  focusDepth: document.getElementById('focusDepth'),
+  focusIncludeRelated: document.getElementById('focusIncludeRelated'),
+  focusRelatedWrap: document.getElementById('focusRelatedWrap'),
+  layoutHorizontal: document.getElementById('layoutHorizontal'),
+  clearFocus: document.getElementById('clearFocus'),
+  showBroader: document.getElementById('showBroader'),
+  showRelated: document.getElementById('showRelated'),
+  showBase: document.getElementById('showBase'),
+  showDerived: document.getElementById('showDerived'),
+  hideIsolated: document.getElementById('hideIsolated'),
+  sizeMode: document.getElementById('sizeMode'),
+  proportionalLabels: document.getElementById('proportionalLabels'),
+  preventLabelOverlap: document.getElementById('preventLabelOverlap'),
+  labelSize: document.getElementById('labelSize'),
+  labelSizeOut: document.getElementById('labelSizeOut'),
+  edgeWidth: document.getElementById('edgeWidth'),
+  edgeWidthOut: document.getElementById('edgeWidthOut'),
+  exportLegend: document.getElementById('exportLegend'),
+  exportScale: document.getElementById('exportScale'),
+  exportPng: document.getElementById('exportPng'),
+  stats: document.getElementById('stats'),
+  info: document.getElementById('info'),
+  boot: document.getElementById('boot'),
+  legend: document.getElementById('legend'),
+};
+
+function labelColor() {
+  return document.body.classList.contains('theme-light') ? '#0f172a' : '#ffffff';
+}
+
+function metricFor(n) {
+  if (sizeMode === "fixed") return n._upper ? 2 : 1;
+  return (METRIC[sizeMode] || METRIC.degree)(n) || 0;
+}
+
+function fontSizeFor(n, isFocus) {
+  let base;
+  if (proportionalLabels) {
+    // Görsel düğüm çapı sqrt ile sıkışır; yazı ise ham metriğe DOĞRUSAL
+    // bağlanır ki büyük düğümler küçüklerle aynı puntoya çökmesin.
+    const max = sizeMode === "fixed" ? 2 : Math.max(sizeMax[sizeMode] || 1, 1);
+    const t = Math.min(1, metricFor(n) / max); // 0..1
+    base = 8 + t * 44; // en küçük ~8, en büyük ~52
+    if (isFocus) base += 4;
+  } else {
+    base = isFocus ? 18 : (n._fontSize || 12);
+  }
+  return Math.max(7, Math.round(base * labelSizeScale));
+}
+
+function setStatus(html) { ui.boot.innerHTML = html; ui.boot.style.display = "block"; }
+function fail(html) {
+  ui.boot.style.background = 'rgba(127,29,29,0.96)';
+  ui.boot.innerHTML = html;
+  ui.boot.style.display = "block";
+}
+
+window.addEventListener('error', (ev) => {
+  fail(`<b>JS hatası:</b> ${ev.message}<br><small>${ev.filename}:${ev.lineno}</small>`);
+});
+
+async function loadDefault() {
+  for (const url of DEFAULT_JSONS) {
+    try {
+      setStatus(`JSON aranıyor: <code>${url}</code>…`);
+      const r = await fetch(url, { cache: "no-store" });
+      if (!r.ok) continue;
+      const j = await r.json();
+      const n = (j.labels||[]).length, m = (j.relationships||[]).length;
+      const dCount = (j.relationships||[]).filter(r => r.origin === 'associative_derived').length;
+      setStatus(`Yüklendi: <b>${url}</b> · ${n} etiket, ${m} ilişki (${dCount} türetilmiş). Grafik kuruluyor…`);
+      window.__loadedFrom = url;
+      return j;
+    } catch (e) { /* sonraki URL'i dene */ }
+  }
+  fail(`
+    <div style="color:#fbbf24"><b>Otomatik yükleme başarısız.</b></div>
+    <div style="font-size:13px;margin-top:6px">
+      Beklenen dosyalardan biri bulunamadı:<br>
+      ${DEFAULT_JSONS.map(s => `<code>${s}</code>`).join(" veya ")}<br><br>
+      <b>1)</b> Yukarıdaki "<i>Dosya seç</i>" alanından
+      <code>ontoloji_iliskileri_birlesik.json</code> dosyasını seç (sürükle-bırak da çalışır).<br>
+      <b>2)</b> Veya pipeline run dizinine kopyala ve oradan aç:<br>
+      <code>cd outputs/run_YYYYMMDD_HHMMSS && python3 -m http.server 8765</code><br>
+      sonra <code>http://localhost:8765/viz.html</code>'i aç.
+    </div>
+  `);
+  return null;
+}
+
+async function fetchJson(url) {
+  const r = await fetch(url, { cache: "no-store" });
+  if (!r.ok) throw new Error(String(r.status));
+  return r.json();
+}
+
+// makale_konulari.json: etiket -> geçtiği yayınlar.
+// anlamsal_esanlamlilar.json varsa varyantın yayınları tercih edilen etikete eklenir.
+async function loadFrequencyIndex() {
+  const idx = {};
+  const articlePaths = ["makale_konulari.json", "outputs/mayisv3/makale_konulari.json"];
+  let articles = null;
+  for (const url of articlePaths) {
+    try { articles = await fetchJson(url); break; } catch (_) { /* sonraki */ }
+  }
+  if (!articles) return { idx: {}, loaded: false };
+  (articles || []).forEach(a => {
+    (a.topics || []).forEach(t => {
+      const l = (t.label || "").trim().toLowerCase();
+      if (!l) return;
+      (idx[l] = idx[l] || new Set()).add(a.article_id);
+    });
+  });
+  const synPaths = ["anlamsal_esanlamlilar.json", "outputs/mayisv3/anlamsal_esanlamlilar.json"];
+  for (const url of synPaths) {
+    try {
+      const syn = await fetchJson(url);
+      Object.entries((syn && syn.mapping) || {}).forEach(([variant, rec]) => {
+        const v = String(variant).trim().toLowerCase();
+        const p = String((rec && rec.preferred) || "").trim().toLowerCase();
+        if (!v || !p || v === p || !idx[v]) return;
+        const dest = idx[p] = idx[p] || new Set();
+        idx[v].forEach(id => dest.add(id));
+      });
+      break;
+    } catch (_) { /* sonraki */ }
+  }
+  return { idx, loaded: true };
+}
+
+const METRIC = {
+  degree: n => n._degree || 0,
+  children: n => n._children || 0,
+  freq: n => n._freq || 0,
+  freqSubtree: n => n._freqSubtree || 0,
+};
+
+function sizeFor(n, isFocus) {
+  let base;
+  if (sizeMode === "fixed") {
+    base = n._upper ? 22 : 12;
+  } else {
+    const v = (METRIC[sizeMode] || METRIC.degree)(n);
+    const max = sizeMax[sizeMode] || 1;
+    base = 8 + 32 * Math.sqrt(v / Math.max(max, 1));
+  }
+  return isFocus ? Math.max(28, base + 6) : base;
+}
+
+function subtreeArticleCount(lbl, childrenOf) {
+  const seen = new Set();
+  const stack = [lbl];
+  const arts = new Set();
+  while (stack.length) {
+    const x = stack.pop();
+    if (seen.has(x)) continue;
+    seen.add(x);
+    (labelArticles[String(x).toLowerCase()] || []).forEach(id => arts.add(id));
+    (childrenOf[x] || []).forEach(c => stack.push(c));
+  }
+  return arts.size;
+}
+
+function applySizes() {
+  if (!network) return;
+  const ds = network.body.data.nodes;
+  if (!ds) return;
+  const focused = viewMode === "focus" ? focusNodeId : null;
+  const fg = labelColor();
+  ds.update(ds.get().map(n => {
+    const isFocus = n.id === focused;
+    return {
+      id: n.id,
+      value: metricFor(n),
+      size: sizeFor(n, isFocus),
+      font: { color: fg, size: fontSizeFor(n, isFocus), face: "Arial" },
+    };
+  }));
+}
+
+function applyEdgeWidths() {
+  if (!network) return;
+  const ds = network.body.data.edges;
+  if (!ds) return;
+  ds.update(ds.get().map(e => ({
+    id: e.id,
+    width: Math.max(0.3, (e._baseWidth || 1.5) * edgeWidthScale),
+  })));
+  if (allEdges) {
+    allEdges.update(allEdges.get().map(e => ({
+      id: e.id,
+      width: Math.max(0.3, (e._baseWidth || 1.5) * edgeWidthScale),
+    })));
+  }
+}
+
+function applyTheme() {
+  document.body.classList.toggle('theme-light', !!ui.lightTheme.checked);
+  applySizes();
+}
+
+function updateSizeModeHint() {
+  if (!ui.sizeMode) return;
+  ui.sizeMode.title = freqLoaded
+    ? `Yayın sıklığı yüklendi (${Object.keys(labelArticles).length} etiket)`
+    : "makale_konulari.json bulunamadı; yayın sıklığı 0 görünür. Sayfayı run klasöründen sunun.";
+}
+
+// Bir kenarın renk + tipini origin+confidence'a göre belirler.
+function edgeStyle(r) {
+  if (r.type === 'related') {
+    return { color: '#94a3b8', dashed: true, width: 1.2, _category: 'related' };
+  }
+  if (r.origin === 'associative_derived') {
+    const conf = r.confidence || '';
+    if (conf === 'approved_new_concept') return { color: '#4ade80', dashed: false, width: 1.8, _category: 'derived_new' };
+    if (conf === 'existing_parent')      return { color: '#fb923c', dashed: false, width: 1.6, _category: 'derived_existing_parent' };
+    return { color: '#22d3ee', dashed: false, width: 1.6, _category: 'derived_llm_existing' };
+  }
+  return { color: '#60a5fa', dashed: false, width: 1.6, _category: 'base' };
+}
+
+// JSON'u alıp tam node + edge DataSet'leri kurar (mode'dan bağımsız).
+function preparePayload(json) {
+  const upperSet = new Set((json.upper_concept_labels || []).map(s => String(s).toLowerCase()));
+  const usedLabels = new Set((json.labels || []).map(String));
+  (json.relationships || []).forEach(r => {
+    if (r.source) usedLabels.add(String(r.source));
+    if (r.target) usedLabels.add(String(r.target));
+  });
+
+  // approved_new_concept ile EKLENEN üst kavram düğümleri (broader.source tarafı)
+  const newConceptSources = new Set();
+  (json.relationships || []).forEach(r => {
+    if (r.type === 'broader' && r.origin === 'associative_derived' && r.confidence === 'approved_new_concept') {
+      if (r.source) newConceptSources.add(String(r.source));
+    }
+  });
+
+  const degree = {};
+  const childrenOf = {};
+  (json.relationships || []).forEach(r => {
+    if (r.source) degree[r.source] = (degree[r.source] || 0) + 1;
+    if (r.target) degree[r.target] = (degree[r.target] || 0) + 1;
+    if (r.type === "broader" && r.source && r.target) {
+      (childrenOf[r.source] = childrenOf[r.source] || new Set()).add(r.target);
+    }
+  });
+
+  const nodes = [...usedLabels].map(lbl => {
+    const isUpper   = upperSet.has(lbl.toLowerCase());
+    const isNewConc = newConceptSources.has(lbl);
+    const d = degree[lbl] || 0;
+    const childCount = (childrenOf[lbl] || new Set()).size;
+    const freq = (labelArticles[lbl.toLowerCase()] || new Set()).size;
+    const freqSubtree = subtreeArticleCount(lbl, childrenOf);
+    return {
+      id: lbl,
+      label: lbl,
+      title: `${lbl}\nbağlantı: ${d} · alt kavram: ${childCount}`
+            + `\nyayın: ${freq} · alt ağaçla: ${freqSubtree}`
+            + (isUpper ? "\nüst kavram" : "")
+            + (isNewConc ? " · yeni (approved_new_concept)" : ""),
+      _bgBase: isUpper ? "#f59e0b" : "#60a5fa",
+      _borderBase: isNewConc ? "#4ade80" : "#1e293b",
+      _borderWidthBase: isNewConc ? 3 : 1,
+      _fontSize: isUpper ? 16 : 12,
+      _upper: isUpper,
+      _newConcept: isNewConc,
+      _degree: d,
+      _children: childCount,
+      _freq: freq,
+      _freqSubtree: freqSubtree,
+      shape: "dot",
+    };
+  });
+
+  sizeMax = { degree: 1, children: 1, freq: 1, freqSubtree: 1 };
+  nodes.forEach(n => {
+    sizeMax.degree = Math.max(sizeMax.degree, n._degree);
+    sizeMax.children = Math.max(sizeMax.children, n._children);
+    sizeMax.freq = Math.max(sizeMax.freq, n._freq);
+    sizeMax.freqSubtree = Math.max(sizeMax.freqSubtree, n._freqSubtree);
+  });
+
+  // Pipeline konvansiyonu: source = DAHA GENEL, target = DAHA ÖZEL.
+  // SKOS broader oku NARROWER → BROADER yönünde çizilir; broader kenarlarında
+  // `arrows.from` kullanırız (görsel yön: dar düğümden geniş düğüme).
+  const edges = (json.relationships || []).map((r, i) => {
+    const st = edgeStyle(r);
+    const isDerived = r.origin === 'associative_derived';
+    const tipParts = [];
+    if (r.type === "broader") {
+      tipParts.push(`${r.target} (alt) — broader → ${r.source} (üst)`);
+    } else {
+      tipParts.push(`${r.source} — related — ${r.target}`);
+    }
+    tipParts.push(`origin: ${r.origin || 'base'}` + (r.confidence ? `  ·  confidence: ${r.confidence}` : ''));
+    if (r.rationale) tipParts.push(r.rationale);
+
+    return {
+      id: `e${i}`,
+      from: r.source,
+      to: r.target,
+      arrows: r.type === "broader"
+        ? { from: { enabled: true, scaleFactor: 0.7, type: "arrow" } }
+        : undefined,
+      color: { color: st.color, opacity: 0.65 },
+      dashes: st.dashed,
+      _baseWidth: st.width,
+      width: Math.max(0.3, st.width * edgeWidthScale),
+      _type: r.type,
+      _origin: r.origin || 'base',
+      _confidence: r.confidence || '',
+      _category: st._category,
+      _isDerived: isDerived,
+      _rationale: r.rationale || "",
+      _cluster: r.cluster || null,
+      _theme_count: r.theme_count || '',
+      title: tipParts.join("\n"),
+    };
+  });
+
+  return { nodes, edges };
+}
+
+// Bir düğümün depth-N komşularını (in+out, tüm kenar türleri) topla.
+function neighborhood(allNodesLocal, allEdgesLocal, focusId, depth) {
+  if (!allNodesLocal.get(focusId)) return { nodeIds: new Set(), edgeIds: new Set() };
+  const visited = new Set([focusId]);
+  let frontier = [focusId];
+  for (let d = 0; d < depth; d++) {
+    const next = [];
+    for (const id of frontier) {
+      const inE  = allEdgesLocal.get({ filter: e => e.to === id });
+      const outE = allEdgesLocal.get({ filter: e => e.from === id });
+      [...inE, ...outE].forEach(e => {
+        const other = e.from === id ? e.to : e.from;
+        if (!visited.has(other)) {
+          visited.add(other);
+          next.push(other);
+        }
+      });
+    }
+    frontier = next;
+    if (!frontier.length) break;
+  }
+  // Yalnızca visited düğümler arasındaki kenarlar
+  const edgeIds = new Set();
+  allEdgesLocal.forEach(e => {
+    if (visited.has(e.from) && visited.has(e.to)) edgeIds.add(e.id);
+  });
+  return { nodeIds: visited, edgeIds };
+}
+
+// Seçilen konunun broader hiyerarşisindeki tüm alt dalları (daraltıcı yön).
+// Kaynak = daha genel, hedef = daha özel → çocuklar outgoing broader hedefleri.
+// Related ve üst kavramlar dahil edilmez; derinlik sınırsızdır.
+function broaderSubtree(allNodesLocal, allEdgesLocal, focusId) {
+  if (!allNodesLocal.get(focusId)) return { nodeIds: new Set(), edgeIds: new Set() };
+  const childrenOf = {};
+  allEdgesLocal.forEach(e => {
+    if (e._type !== "broader") return;
+    (childrenOf[e.from] = childrenOf[e.from] || []).push(e.to);
+  });
+  const nodeIds = new Set([focusId]);
+  const stack = [focusId];
+  while (stack.length) {
+    const id = stack.pop();
+    for (const child of (childrenOf[id] || [])) {
+      if (nodeIds.has(child)) continue;
+      nodeIds.add(child);
+      stack.push(child);
+    }
+  }
+  const edgeIds = new Set();
+  allEdgesLocal.forEach(e => {
+    if (e._type === "broader" && nodeIds.has(e.from) && nodeIds.has(e.to)) {
+      edgeIds.add(e.id);
+    }
+  });
+  return { nodeIds, edgeIds };
+}
+
+// Odaklanan konunun broader üst zinciri + alt ağacı (hiyerarşi etrafı).
+// includeRelated: bu ağa related komşuları ve kenarları da ekler.
+function broaderHierarchyAround(allNodesLocal, allEdgesLocal, focusId, includeRelated) {
+  if (!allNodesLocal.get(focusId)) return { nodeIds: new Set(), edgeIds: new Set() };
+  const parentsOf = {};
+  const childrenOf = {};
+  allEdgesLocal.forEach(e => {
+    if (e._type !== "broader") return;
+    (childrenOf[e.from] = childrenOf[e.from] || []).push(e.to);
+    (parentsOf[e.to] = parentsOf[e.to] || []).push(e.from);
+  });
+
+  const nodeIds = new Set([focusId]);
+  const walk = (start, adj) => {
+    const stack = [start];
+    while (stack.length) {
+      const id = stack.pop();
+      for (const nb of (adj[id] || [])) {
+        if (nodeIds.has(nb)) continue;
+        nodeIds.add(nb);
+        stack.push(nb);
+      }
+    }
+  };
+  walk(focusId, parentsOf);
+  walk(focusId, childrenOf);
+
+  const edgeIds = new Set();
+  allEdgesLocal.forEach(e => {
+    if (e._type === "broader" && nodeIds.has(e.from) && nodeIds.has(e.to)) {
+      edgeIds.add(e.id);
+    }
+  });
+
+  if (includeRelated) {
+    // 1-hop related komşular + ağı ilgilendiren related kenarlar
+    const relatedAdds = [];
+    allEdgesLocal.forEach(e => {
+      if (e._type !== "related") return;
+      const aIn = nodeIds.has(e.from);
+      const bIn = nodeIds.has(e.to);
+      if (aIn && bIn) {
+        edgeIds.add(e.id);
+      } else if (aIn || bIn) {
+        relatedAdds.push(e);
+      }
+    });
+    for (const e of relatedAdds) {
+      nodeIds.add(e.from);
+      nodeIds.add(e.to);
+      edgeIds.add(e.id);
+    }
+    // Genişlemiş küme içinde kalan related kenarları da al
+    allEdgesLocal.forEach(e => {
+      if (e._type === "related" && nodeIds.has(e.from) && nodeIds.has(e.to)) {
+        edgeIds.add(e.id);
+      }
+    });
+  }
+
+  return { nodeIds, edgeIds };
+}
+
+function focusSubset(allNodesLocal, allEdgesLocal, focusId) {
+  if (focusDepth === "subtree") {
+    return broaderSubtree(allNodesLocal, allEdgesLocal, focusId);
+  }
+  if (focusDepth === "hierarchy") {
+    return broaderHierarchyAround(allNodesLocal, allEdgesLocal, focusId, focusIncludeRelated);
+  }
+  const depth = typeof focusDepth === "number" ? focusDepth : (parseInt(focusDepth, 10) || 1);
+  return neighborhood(allNodesLocal, allEdgesLocal, focusId, depth);
+}
+
+function isFocusForceLayout() {
+  return focusDepth === "hierarchy";
+}
+
+// Mode'a göre vis options döndür.
+function buildOptions(mode) {
+  const space = preventLabelOverlap ? 1.45 : 1;
+  // Odak+force: hiyerarşi alt kümesi, forceAtlas düzeni
+  if (mode === 'focus' && isFocusForceLayout()) {
+    return {
+      physics: {
+        solver: "forceAtlas2Based",
+        forceAtlas2Based: {
+          gravitationalConstant: preventLabelOverlap ? -70 : -50,
+          springLength: preventLabelOverlap ? 150 : 110,
+          springConstant: 0.05,
+          avoidOverlap: preventLabelOverlap ? 1 : 0.7,
+        },
+        stabilization: { iterations: preventLabelOverlap ? 380 : 280, updateInterval: 25 },
+      },
+      interaction: { hover: true, tooltipDelay: 120, navigationButtons: true, keyboard: { enabled: true, bindToWindow: false } },
+      edges: { smooth: { type: "continuous" } },
+      nodes: {
+        borderWidth: 1,
+        scaling: { label: { enabled: false, maxVisible: 200, drawThreshold: 0 } },
+        font: { face: "Arial", strokeWidth: preventLabelOverlap ? 3 : 0, strokeColor: document.body.classList.contains('theme-light') ? '#ffffff' : '#0f172a' },
+      },
+    };
+  }
+  if (mode === 'hierarchical' || mode === 'focus') {
+    // UD: üst→alt; LR (yatay 90°): sol→sağ. from = genel (üst/sol), to = özel (alt/sağ).
+    const horizontal = layoutHorizontal;
+    const dir = horizontal ? "LR" : "UD";
+    const forceDir = horizontal ? "horizontal" : "vertical";
+    // Yatayda kardeşler dikeyde dizilir; etiket çakışmasını azaltmak için aralığı aç.
+    const levelSep = (mode === 'focus' ? 140 : 120) * space * (horizontal ? 1.25 : 1);
+    const nodeSep = (mode === 'focus' ? 140 : 110) * space * (horizontal ? 1.35 : 1);
+    const treeSep = (mode === 'focus' ? 220 : 180) * space * (horizontal ? 1.2 : 1);
+    return {
+      layout: {
+        hierarchical: {
+          enabled: true,
+          direction: dir,
+          sortMethod: "directed",
+          shakeTowards: "roots",
+          levelSeparation: levelSep,
+          nodeSpacing: nodeSep,
+          treeSpacing: treeSep,
+          blockShifting: true,
+          edgeMinimization: true,
+          parentCentralization: true,
+        }
+      },
+      physics: {
+        enabled: true,
+        hierarchicalRepulsion: {
+          nodeDistance: (mode === 'focus' ? 130 : 110) * space * (horizontal ? 1.3 : 1),
+          centralGravity: 0.0,
+          springLength: 100 * space,
+          springConstant: 0.01,
+          damping: 0.5,
+          avoidOverlap: preventLabelOverlap ? 1 : 0.3,
+        },
+        stabilization: { iterations: preventLabelOverlap ? 320 : 200, updateInterval: 25 },
+      },
+      interaction: { hover: true, tooltipDelay: 120, navigationButtons: true, keyboard: { enabled: true, bindToWindow: false } },
+      edges: { smooth: { type: "cubicBezier", forceDirection: forceDir, roundness: 0.4 } },
+      nodes: {
+        borderWidth: 1,
+        // maxVisible düşük kalırsa büyük düğüm fontları küçüklerle eşitlenir.
+        scaling: { label: { enabled: false, maxVisible: 200, drawThreshold: 0 } },
+        font: { face: "Arial", strokeWidth: preventLabelOverlap ? 3 : 0, strokeColor: document.body.classList.contains('theme-light') ? '#ffffff' : '#0f172a' },
+      },
+    };
+  }
+  // force (default)
+  return {
+    physics: {
+      solver: "forceAtlas2Based",
+      forceAtlas2Based: {
+        gravitationalConstant: preventLabelOverlap ? -70 : -45,
+        springLength: preventLabelOverlap ? 140 : 90,
+        springConstant: 0.05,
+        avoidOverlap: preventLabelOverlap ? 1 : 0.6,
+      },
+      stabilization: { iterations: preventLabelOverlap ? 350 : 250, updateInterval: 25 },
+    },
+    interaction: { hover: true, tooltipDelay: 120, navigationButtons: true, keyboard: { enabled: true, bindToWindow: false } },
+    edges: { smooth: { type: "continuous" } },
+    nodes: {
+      borderWidth: 1,
+      scaling: { label: { enabled: false, maxVisible: 200, drawThreshold: 0 } },
+      font: { face: "Arial", strokeWidth: preventLabelOverlap ? 3 : 0, strokeColor: document.body.classList.contains('theme-light') ? '#ffffff' : '#0f172a' },
+    },
+  };
+}
+
+// Düğüm bilgisini DataSet için hazırla (renk dahil).
+function nodeForView(n, isFocus) {
+  return {
+    id: n.id,
+    label: n.label,
+    title: n.title,
+    value: metricFor(n),
+    color: {
+      background: isFocus ? "#fde68a" : n._bgBase,
+      border: isFocus ? "#92400e" : n._borderBase,
+    },
+    font: { color: labelColor(), size: fontSizeFor(n, isFocus), face: "Arial" },
+    size: sizeFor(n, isFocus),
+    shape: "dot",
+    borderWidth: isFocus ? 4 : n._borderWidthBase,
+    _fontSize: n._fontSize,
+    _upper: n._upper,
+    _newConcept: n._newConcept,
+    _degree: n._degree,
+    _children: n._children,
+    _freq: n._freq,
+    _freqSubtree: n._freqSubtree,
+    _isFocus: !!isFocus,
+  };
+}
+
+// Ana build: lastJson + state'e göre network'u (yeniden) oluşturur.
+function build(json) {
+  try {
+    if (typeof vis === 'undefined' || !vis.Network) {
+      throw new Error("vis kütüphanesi yüklenemedi (window.vis tanımsız)");
+    }
+    lastJson = json;
+    setStatus("Düğümler hazırlanıyor…");
+
+    const { nodes: rawNodes, edges: rawEdges } = preparePayload(json);
+
+    // Tam grafı global DataSet olarak tut (filtreler + odak için lazım)
+    allNodes = new vis.DataSet(rawNodes.map(n => nodeForView(n, false)));
+    // Edge metadata'yı koru, DataSet'e ekle
+    allEdges = new vis.DataSet(rawEdges);
+
+    // Mode'a göre gerçekten gösterilecek subset'i belirle
+    let viewNodes = allNodes;
+    let viewEdges = allEdges;
+
+    if (viewMode === 'focus' && focusNodeId && allNodes.get(focusNodeId)) {
+      const { nodeIds, edgeIds } = focusSubset(allNodes, allEdges, focusNodeId);
+      const nodeArr = [...nodeIds].map(id => {
+        const base = rawNodes.find(n => n.id === id);
+        return nodeForView(base, id === focusNodeId);
+      });
+      const edgeArr = allEdges.get([...edgeIds]);
+      viewNodes = new vis.DataSet(nodeArr);
+      viewEdges = new vis.DataSet(edgeArr);
+    } else if (viewMode === 'focus' && (!focusNodeId || !allNodes.get(focusNodeId))) {
+      // Odak istendi ama henüz seçim yok → kullanıcıyı yönlendir
+      viewNodes = new vis.DataSet([]);
+      viewEdges = new vis.DataSet([]);
+    }
+
+    setStatus(`Layout hesaplanıyor… (${viewNodes.length} düğüm, ${viewEdges.length} kenar, mod: ${viewMode})`);
+
+    const container = document.getElementById('network');
+    if (network) network.destroy();
+    network = new vis.Network(container, { nodes: viewNodes, edges: viewEdges }, buildOptions(viewMode));
+
+    network.once("stabilizationIterationsDone", () => {
+      ui.boot.style.display = "none";
+      ui.legend.style.display = "block";
+      if (viewMode === 'focus' && focusNodeId) {
+        // odak düğümünü seçili göster
+        try { network.selectNodes([focusNodeId]); network.focus(focusNodeId, { scale: 1.0, animation: false }); } catch (_) {}
+      }
+    });
+    setTimeout(() => {
+      ui.boot.style.display = "none";
+      ui.legend.style.display = "block";
+    }, 5000);
+
+    network.on("click", params => {
+      if (params.nodes.length) showNode(params.nodes[0]);
+      else if (params.edges.length) showEdge(params.edges[0]);
+      else ui.info.style.display = "none";
+    });
+    network.on("doubleClick", params => {
+      if (params.nodes.length) {
+        focusOn(params.nodes[0]);
+      }
+    });
+
+    // Odak modunda gösterilecek subset boşsa kullanıcıyı bilgilendir
+    if (viewMode === 'focus' && (!focusNodeId || !allNodes.get(focusNodeId))) {
+      setStatus(`<b>Odak modu</b> · henüz konu seçilmedi.<br>
+        <small>Bir düğüme <span class="key">çift tıklayın</span> ya da arama kutusundan etiketi yazıp listeden seçin (info panelinde "Odakla" düğmesi de var).</small>`);
+    }
+
+    // Seçili odak için header güncelle
+    updateFocusBox();
+    updateStats();
+    applyFilters();
+    applySizes();
+  } catch (e) {
+    fail(`<b>Grafik kurulamadı:</b> ${e.message}<br><small>${(e.stack||'').split('\n')[1]||''}</small>`);
+    console.error(e);
+  }
+}
+
+function focusOn(id) {
+  if (!id || !allNodes || !allNodes.get(id)) return;
+  focusNodeId = id;
+  viewMode = 'focus';
+  ui.viewMode.value = 'focus';
+  ui.focusDepth.value = String(focusDepth);
+  build(lastJson);
+}
+
+function clearFocus(restoreMode) {
+  focusNodeId = null;
+  viewMode = restoreMode || 'force';
+  ui.viewMode.value = viewMode;
+  build(lastJson);
+}
+
+function updateFocusBox() {
+  if (viewMode === 'focus' && focusNodeId) {
+    ui.focusBox.classList.add('active');
+    ui.focusLabel.textContent = focusNodeId;
+  } else {
+    ui.focusBox.classList.remove('active');
+  }
+  syncFocusRelatedWrap();
+  requestAnimationFrame(placeChrome);
+}
+
+function placeChrome() {
+  const bar = document.getElementById('toolbar');
+  const net = document.getElementById('network');
+  if (!bar || !net) return;
+  const top = bar.offsetHeight + 8;
+  ui.info.style.top = top + 'px';
+  ui.boot.style.top = top + 'px';
+  if (network && net.clientWidth && net.clientHeight) {
+    const key = net.clientWidth + 'x' + net.clientHeight;
+    if (net.dataset.sized !== key) {
+      net.dataset.sized = key;
+      network.setSize(net.clientWidth + 'px', net.clientHeight + 'px');
+    }
+  }
+}
+
+function showNode(id) {
+  // Pipeline konvansiyonu: source = DAHA GENEL, target = DAHA ÖZEL.
+  // ALT kavramları (children/narrower) = outgoing edge'lerin target'ları
+  // ÜST kavramları (parents/broader)   = incoming edge'lerin source'ları
+  const n = allNodes.get(id);
+  if (!n) return;
+  const inE  = allEdges.get({ filter: e => e.to === id });
+  const outE = allEdges.get({ filter: e => e.from === id });
+  const parents  = inE.filter(e => e._type === 'broader').map(e => ({lbl: e.from, derived: e._isDerived, conf: e._confidence}));
+  const children = outE.filter(e => e._type === 'broader').map(e => ({lbl: e.to,   derived: e._isDerived, conf: e._confidence}));
+  const related  = [...inE, ...outE].filter(e => e._type === 'related').map(e => e.from === id ? e.to : e.from);
+  const relUniq = [...new Set(related)];
+
+  const renderTags = (arr) => arr.length
+    ? arr.map(x => `<span class='tag${x.derived ? ' derived' : ''}' title='${x.derived ? 'türetilmiş ('+x.conf+')' : 'base'}' onclick='focusOn(${JSON.stringify(x.lbl)})' style='cursor:pointer'>${x.lbl}</span>`).join('')
+    : '<i>yok</i>';
+
+  ui.info.innerHTML = `
+    <h3>${n.label}</h3>
+    <div class="row">
+      Bağlantı: <b>${n._degree}</b> · alt kavram: <b>${n._children || 0}</b><br>
+      Yayın: <b>${n._freq || 0}</b> · alt ağaçla: <b>${n._freqSubtree || 0}</b>
+      ${n._upper ? " · <span class='tag upper'>üst kavram</span>" : ""}
+      ${n._newConcept ? " · <span class='tag new'>yeni (approved_new)</span>" : ""}
+    </div>
+    <div class="row"><b>Üst kavram (broader / daha genel):</b><br>${renderTags(parents)}</div>
+    <div class="row"><b>Alt kavram (narrower / daha özel):</b><br>${renderTags(children)}</div>
+    <div class="row"><b>İlişkili (related):</b><br>${relUniq.map(l=>`<span class='tag' onclick='focusOn(${JSON.stringify(l)})' style='cursor:pointer'>${l}</span>`).join('') || '<i>yok</i>'}</div>
+    <span class="focusBtn" onclick='focusOn(${JSON.stringify(n.label)})'>Bu konuya odakla →</span>
+  `;
+  ui.info.style.display = "block";
+}
+
+function showEdge(id) {
+  const e = allEdges.get(id);
+  if (!e) return;
+  const header = e._type === "broader"
+    ? `${e.to} <span style='color:#94a3b8'>(alt)</span> ⊂ ${e.from} <span style='color:#94a3b8'>(üst)</span>`
+    : `${e.from} ↔ ${e.to}`;
+  const originTag = e._isDerived
+    ? `<span class='tag derived'>${e._origin}</span>` + (e._confidence ? `<span class='tag derived'>${e._confidence}</span>` : '')
+    : `<span class='tag base'>base</span>`;
+  const themeRow = e._theme_count
+    ? `<div class="row">theme_count: <span class='tag'>${e._theme_count}</span></div>`
+    : '';
+  const clusterRow = (e._cluster && Array.isArray(e._cluster) && e._cluster.length)
+    ? `<div class="row"><b>cluster:</b> ${e._cluster.map(c=>`<span class='tag' onclick='focusOn(${JSON.stringify(c)})' style='cursor:pointer'>${c}</span>`).join('')}</div>`
+    : '';
+  ui.info.innerHTML = `<h3>${header}</h3>
+    <div class="row">Tür: <span class='tag'>${e._type}</span> ${originTag}</div>
+    ${themeRow}
+    ${clusterRow}
+    <div class="row"><b>Gerekçe:</b> ${e._rationale || '<i>—</i>'}</div>`;
+  ui.info.style.display = "block";
+}
+
+function applyFilters() {
+  if (!network || !allEdges) return;
+  // Mevcut görüntüdeki edge/node DataSet'lerini bul
+  const visEdges = network.body.data.edges;
+  const visNodes = network.body.data.nodes;
+  if (!visEdges || !visNodes) return;
+
+  const wantB = ui.showBroader.checked;
+  const wantR = ui.showRelated.checked;
+  const wantBase = ui.showBase.checked;
+  const wantDerived = ui.showDerived.checked;
+  const q = ui.search.value.trim().toLowerCase();
+  const hideIso = ui.hideIsolated.checked;
+
+  const visibleEdgeIds = visEdges.getIds({ filter: e => {
+    const okType = (e._type === "broader") ? wantB : wantR;
+    if (!okType) return false;
+    const okOrigin = e._isDerived ? wantDerived : wantBase;
+    return okOrigin;
+  }});
+  const visibleEdges = new Set(visibleEdgeIds);
+  const nodesInEdges = new Set();
+  visEdges.get(visibleEdgeIds).forEach(e => { nodesInEdges.add(e.from); nodesInEdges.add(e.to); });
+
+  const edgeUpdates = [];
+  visEdges.forEach(e => edgeUpdates.push({ id: e.id, hidden: !visibleEdges.has(e.id) }));
+  visEdges.update(edgeUpdates);
+
+  const nodeUpdates = [];
+  visNodes.forEach(n => {
+    let hidden = false;
+    // Odak modunda odak düğümü her zaman görünür
+    if (hideIso && !nodesInEdges.has(n.id) && n.id !== focusNodeId) hidden = true;
+    if (q && !n.id.toLowerCase().includes(q) && n.id !== focusNodeId) hidden = true;
+    nodeUpdates.push({ id: n.id, hidden });
+  });
+  visNodes.update(nodeUpdates);
+  updateStats();
+}
+
+function updateStats() {
+  if (!network) return;
+  const visEdges = network.body.data.edges;
+  const visNodes = network.body.data.nodes;
+  if (!visEdges || !visNodes) return;
+
+  const totalN_full = allNodes ? allNodes.length : 0;
+  const totalE_full = allEdges ? allEdges.length : 0;
+  const totalN = visNodes.length;
+  const totalE = visEdges.length;
+  const visN = visNodes.get({ filter: n => !n.hidden }).length;
+  const visE = visEdges.get({ filter: e => !e.hidden }).length;
+  const broaderTot = visEdges.get({ filter: e => e._type === "broader" }).length;
+  const relatedTot = visEdges.get({ filter: e => e._type === "related" }).length;
+  const derivedTot = visEdges.get({ filter: e => e._isDerived }).length;
+  const broaderVis = visEdges.get({ filter: e => e._type === "broader" && !e.hidden }).length;
+  const relatedVis = visEdges.get({ filter: e => e._type === "related" && !e.hidden }).length;
+  const derivedVis = visEdges.get({ filter: e => e._isDerived && !e.hidden }).length;
+
+  const scope = focusDepth === "subtree"
+    ? "alt ağaç"
+    : (focusDepth === "hierarchy"
+      ? (focusIncludeRelated ? "odak+force+related" : "odak+force")
+      : `${focusDepth}-hop`);
+  const subsetBadge = (viewMode === 'focus')
+    ? ` · ${scope}: ${totalN}/${totalN_full} düğüm, ${totalE}/${totalE_full} kenar`
+    : '';
+
+  ui.stats.textContent =
+    `${visN}/${totalN} düğüm · ` +
+    `broader ${broaderVis}/${broaderTot} (türet. ${derivedVis}/${derivedTot}), ` +
+    `related ${relatedVis}/${relatedTot}` + subsetBadge;
+}
+
+// --- Event handlers ---
+
+["showBroader","showRelated","showBase","showDerived","hideIsolated"].forEach(k =>
+  ui[k].addEventListener("change", applyFilters));
+ui.search.addEventListener("input", applyFilters);
+
+ui.sizeMode.addEventListener("change", () => {
+  sizeMode = ui.sizeMode.value;
+  applySizes();
+});
+
+ui.lightTheme.addEventListener("change", applyTheme);
+
+ui.proportionalLabels.addEventListener("change", () => {
+  proportionalLabels = ui.proportionalLabels.checked;
+  applySizes();
+});
+
+ui.preventLabelOverlap.addEventListener("change", () => {
+  preventLabelOverlap = ui.preventLabelOverlap.checked;
+  if (lastJson) build(lastJson);
+});
+
+ui.labelSize.addEventListener("input", () => {
+  labelSizeScale = parseFloat(ui.labelSize.value) || 1;
+  ui.labelSizeOut.textContent = labelSizeScale.toFixed(1) + "×";
+  applySizes();
+});
+
+ui.edgeWidth.addEventListener("input", () => {
+  edgeWidthScale = parseFloat(ui.edgeWidth.value) || 1;
+  ui.edgeWidthOut.textContent = edgeWidthScale.toFixed(1) + "×";
+  applyEdgeWidths();
+});
+
+ui.viewMode.addEventListener("change", () => {
+  const next = ui.viewMode.value;
+  if (next === 'focus' && !focusNodeId) {
+    // Henüz odak yok; uyar ve build et (boş ekran + talimat)
+    viewMode = 'focus';
+    build(lastJson);
+    return;
+  }
+  viewMode = next;
+  build(lastJson);
+});
+
+function syncFocusRelatedWrap() {
+  const show = focusDepth === "hierarchy";
+  if (ui.focusRelatedWrap) ui.focusRelatedWrap.style.display = show ? "inline-flex" : "none";
+}
+
+ui.focusDepth.addEventListener("change", () => {
+  const v = ui.focusDepth.value;
+  focusDepth = (v === "subtree" || v === "hierarchy") ? v : (parseInt(v, 10) || 1);
+  syncFocusRelatedWrap();
+  if (viewMode === 'focus' && focusNodeId) build(lastJson);
+});
+
+ui.focusIncludeRelated.addEventListener("change", () => {
+  focusIncludeRelated = ui.focusIncludeRelated.checked;
+  if (viewMode === 'focus' && focusNodeId && focusDepth === "hierarchy") build(lastJson);
+});
+
+ui.layoutHorizontal.addEventListener("change", () => {
+  layoutHorizontal = ui.layoutHorizontal.checked;
+  if ((viewMode === 'focus' || viewMode === 'hierarchical') && lastJson) {
+    build(lastJson);
+  }
+});
+
+ui.clearFocus.addEventListener("click", () => clearFocus('force'));
+
+// --- PNG dışa aktarma (yüksek çözünürlük + isteğe bağlı lejant) ---
+
+function networkBackgroundColor() {
+  const el = document.getElementById('network');
+  const bg = getComputedStyle(el).backgroundColor;
+  if (bg && bg !== 'rgba(0, 0, 0, 0)' && bg !== 'transparent') return bg;
+  return getComputedStyle(document.body).backgroundColor || '#0f172a';
+}
+
+function waitFrames(n) {
+  return new Promise(resolve => {
+    const step = () => { if (--n <= 0) resolve(); else requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  });
+}
+
+/** Ekran lejantıyla aynı içeriği canvas’a çizer (PNG için güvenilir, bağımlılıksız). */
+function drawLegendCanvas(scale) {
+  const light = document.body.classList.contains('theme-light');
+  const pad = 12 * scale;
+  const lineH = 18 * scale;
+  const titleH = 16 * scale;
+  const font = `${12 * scale}px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif`;
+  const titleFont = `600 ${11 * scale}px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif`;
+  const muted = light ? '#64748b' : '#94a3b8';
+  const text = light ? '#0f172a' : '#f1f5f9';
+  const panel = light ? 'rgba(255,255,255,0.96)' : 'rgba(30,41,59,0.96)';
+  const border = light ? '#cbd5e1' : '#334155';
+
+  const nodes = [
+    { sw: '#f59e0b', label: 'üst kavram (upper concept)' },
+    { sw: '#60a5fa', ring: '#4ade80', label: 'yeni üst kavram (approved_new_concept)' },
+    { sw: '#60a5fa', label: 'normal etiket' },
+    { sw: '#fde68a', label: 'odak düğümü' },
+  ];
+  const edges = [
+    { color: '#60a5fa', dash: false, label: 'base (iliski_cikarimi / prior)' },
+    { color: '#22d3ee', dash: false, label: 'türetilmiş · llm_existing_label' },
+    { color: '#fb923c', dash: false, label: 'türetilmiş · existing_parent' },
+    { color: '#4ade80', dash: false, label: 'türetilmiş · approved_new_concept' },
+    { color: '#94a3b8', dash: true, label: 'related (yönsüz)' },
+  ];
+
+  const width = Math.ceil(300 * scale);
+  const height = Math.ceil(pad * 2 + titleH * 2 + lineH * (nodes.length + edges.length) + 24 * scale);
+  const c = document.createElement('canvas');
+  c.width = width;
+  c.height = height;
+  const ctx = c.getContext('2d');
+
+  // Panel
+  const r = 8 * scale;
+  ctx.fillStyle = panel;
+  ctx.strokeStyle = border;
+  ctx.lineWidth = Math.max(1, scale);
+  ctx.beginPath();
+  ctx.moveTo(r, 0); ctx.lineTo(width - r, 0);
+  ctx.quadraticCurveTo(width, 0, width, r);
+  ctx.lineTo(width, height - r);
+  ctx.quadraticCurveTo(width, height, width - r, height);
+  ctx.lineTo(r, height);
+  ctx.quadraticCurveTo(0, height, 0, height - r);
+  ctx.lineTo(0, r);
+  ctx.quadraticCurveTo(0, 0, r, 0);
+  ctx.closePath();
+  ctx.fill();
+  ctx.stroke();
+
+  let y = pad + 2 * scale;
+  const sw = 12 * scale;
+  const left = pad;
+
+  const drawTitle = (t) => {
+    ctx.font = titleFont;
+    ctx.fillStyle = muted;
+    ctx.textBaseline = 'top';
+    ctx.fillText(t.toUpperCase(), left, y);
+    y += titleH;
+  };
+  const drawSwatchRow = (item) => {
+    const cy = y + lineH * 0.35;
+    ctx.beginPath();
+    ctx.arc(left + sw / 2, cy, sw / 2.4, 0, Math.PI * 2);
+    ctx.fillStyle = item.sw;
+    ctx.fill();
+    if (item.ring) {
+      ctx.strokeStyle = item.ring;
+      ctx.lineWidth = 2 * scale;
+      ctx.stroke();
+    }
+    ctx.font = font;
+    ctx.fillStyle = text;
+    ctx.textBaseline = 'middle';
+    ctx.fillText(item.label, left + sw + 8 * scale, cy);
+    y += lineH;
+  };
+  const drawEdgeRow = (item) => {
+    const cy = y + lineH * 0.35;
+    ctx.strokeStyle = item.color;
+    ctx.lineWidth = 2 * scale;
+    ctx.beginPath();
+    if (item.dash) ctx.setLineDash([5 * scale, 4 * scale]);
+    else ctx.setLineDash([]);
+    ctx.moveTo(left, cy);
+    ctx.lineTo(left + 22 * scale, cy);
+    ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.font = font;
+    ctx.fillStyle = text;
+    ctx.textBaseline = 'middle';
+    ctx.fillText(item.label, left + 22 * scale + 8 * scale, cy);
+    y += lineH;
+  };
+
+  drawTitle('Düğümler');
+  nodes.forEach(drawSwatchRow);
+  y += 6 * scale;
+  // ayırıcı
+  ctx.strokeStyle = border;
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  ctx.moveTo(left, y);
+  ctx.lineTo(width - pad, y);
+  ctx.stroke();
+  y += 8 * scale;
+  drawTitle('Kenarlar — broader (alt → üst)');
+  edges.forEach(drawEdgeRow);
+
+  // Fazla boşluğu kırp
+  const usedH = Math.ceil(y + pad);
+  if (usedH < c.height) {
+    const cropped = document.createElement('canvas');
+    cropped.width = c.width;
+    cropped.height = usedH;
+    cropped.getContext('2d').drawImage(c, 0, 0);
+    return cropped;
+  }
+  return c;
+}
+
+function getExportableNodeIds() {
+  return network.body.data.nodes.get({ filter: n => !n.hidden }).map(n => n.id);
+}
+
+/** Görünür düğümlerin dünya-koordinat sınır kutusu (etiket payı dahil). */
+function nodeWorldBounds(nodeIds, positions) {
+  let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+  for (const id of nodeIds) {
+    const p = positions[id];
+    if (!p) continue;
+    const body = network.body.nodes[id];
+    const r = (body && body.shape && typeof body.shape.radius === 'number')
+      ? body.shape.radius
+      : 20;
+    const fs = (body && body.options && body.options.font && body.options.font.size) || 14;
+    const label = (body && body.options && body.options.label) ? String(body.options.label) : '';
+    const labelW = Math.max(r * 2, label.length * fs * 0.55);
+    const labelH = fs * 1.4;
+    minX = Math.min(minX, p.x - Math.max(r, labelW / 2));
+    maxX = Math.max(maxX, p.x + Math.max(r, labelW / 2));
+    minY = Math.min(minY, p.y - r - labelH * 0.3);
+    maxY = Math.max(maxY, p.y + r + labelH);
+  }
+  if (!isFinite(minX)) return null;
+  const pad = 48;
+  return { minX: minX - pad, minY: minY - pad, maxX: maxX + pad, maxY: maxY + pad };
+}
+
+/**
+ * Canlı ağa dokunmadan: mevcut düğüm konumlarıyla offscreen ağ kurar,
+ * yalnızca düğüm bölgesine sığdırır, yüksek çözünürlüklü PNG üretir.
+ */
+async function exportNetworkPng() {
+  if (!network) {
+    setStatus('PNG için önce bir ağ yükleyin.');
+    return;
+  }
+  const scale = Math.max(1, Math.min(4, parseInt(ui.exportScale.value, 10) || 2));
+  const includeLegend = ui.exportLegend.checked;
+  const btn = ui.exportPng;
+  const prevLabel = btn.textContent;
+  btn.disabled = true;
+  btn.textContent = 'PNG hazırlanıyor…';
+
+  let holder = null;
+  let temp = null;
+
+  try {
+    network.storePositions();
+    const nodeIds = getExportableNodeIds();
+    if (!nodeIds.length) throw new Error('görünür düğüm yok');
+
+    const positions = network.getPositions(nodeIds);
+    const bounds = nodeWorldBounds(nodeIds, positions);
+    if (!bounds) throw new Error('düğüm sınırları hesaplanamadı');
+
+    const worldW = Math.max(40, bounds.maxX - bounds.minX);
+    const worldH = Math.max(40, bounds.maxY - bounds.minY);
+    const aspect = worldW / worldH;
+
+    // Uzun kenar: 1400 × kalite çarpanı (düğüm alanına odaklı tuval)
+    const longEdge = 1400 * scale;
+    let cssW, cssH;
+    if (aspect >= 1) {
+      cssW = Math.round(longEdge);
+      cssH = Math.max(200, Math.round(longEdge / aspect));
+    } else {
+      cssH = Math.round(longEdge);
+      cssW = Math.max(200, Math.round(longEdge * aspect));
+    }
+    const MAX = 7000;
+    if (cssW > MAX || cssH > MAX) {
+      const f = MAX / Math.max(cssW, cssH);
+      cssW = Math.round(cssW * f);
+      cssH = Math.round(cssH * f);
+    }
+
+    const idSet = new Set(nodeIds);
+    const nodesArr = network.body.data.nodes.get(nodeIds).map(n => {
+      const p = positions[n.id];
+      return Object.assign({}, n, {
+        x: p.x,
+        y: p.y,
+        fixed: true,
+        physics: false,
+        hidden: false,
+      });
+    });
+    const edgesArr = network.body.data.edges.get({
+      filter: e => !e.hidden && idSet.has(e.from) && idSet.has(e.to),
+    }).map(e => Object.assign({}, e, { hidden: false }));
+
+    const bg = networkBackgroundColor();
+    holder = document.createElement('div');
+    holder.setAttribute('aria-hidden', 'true');
+    // opacity:0 + viewport içi: bazı tarayıcılar ekran dışı tuvali boyamaz
+    holder.style.cssText = [
+      'position:fixed',
+      'left:0',
+      'top:0',
+      `width:${cssW}px`,
+      `height:${cssH}px`,
+      `background:${bg}`,
+      'overflow:hidden',
+      'opacity:0',
+      'pointer-events:none',
+      'z-index:-1',
+    ].join(';');
+    document.body.appendChild(holder);
+
+    // Kenar stili için; konumlar sabit — hiyerarşik yeniden layout kapalı
+    const styleMode = (viewMode === 'hierarchical' || (viewMode === 'focus' && !isFocusForceLayout()))
+      ? 'hierarchical'
+      : 'force';
+    const baseOpts = buildOptions(styleMode);
+    const exportOpts = {
+      physics: { enabled: false },
+      layout: { improvedLayout: false, hierarchical: { enabled: false } },
+      interaction: {
+        dragNodes: false, dragView: false, zoomView: false,
+        hover: false, selectable: false, navigationButtons: false, keyboard: false,
+      },
+      edges: baseOpts.edges || { smooth: { type: 'continuous' } },
+      nodes: baseOpts.nodes || { borderWidth: 1 },
+    };
+
+    temp = new vis.Network(
+      holder,
+      { nodes: new vis.DataSet(nodesArr), edges: new vis.DataSet(edgesArr) },
+      exportOpts
+    );
+
+    await new Promise(resolve => {
+      let done = false;
+      const finish = () => { if (!done) { done = true; resolve(); } };
+      temp.once('afterDrawing', finish);
+      // fit: yalnızca düğüm kutusuna zoom
+      try { temp.fit({ nodes: nodeIds, animation: false, padding: 28 }); } catch (_) {}
+      // İkinci çizim turu
+      requestAnimationFrame(() => {
+        try { temp.redraw(); } catch (_) {}
+        setTimeout(finish, 120);
+      });
+      setTimeout(finish, 1000);
+    });
+    await waitFrames(4);
+
+    const src = temp.canvas && temp.canvas.frame
+      ? temp.canvas.frame.canvas
+      : holder.querySelector('canvas');
+    if (!src || !src.width || !src.height) throw new Error('dışa aktarma tuvali boş');
+
+    // Tuvalde düğüm piksellerine kırp (fit sonrası kalan kenar boşluğunu sıkılaştır)
+    let sx = 0, sy = 0, sw = src.width, sh = src.height;
+    try {
+      const ratioX = src.width / Math.max(1, src.clientWidth || cssW);
+      const ratioY = src.height / Math.max(1, src.clientHeight || cssH);
+      let minPxX = Infinity, minPxY = Infinity, maxPxX = -Infinity, maxPxY = -Infinity;
+      for (const id of nodeIds) {
+        const bb = temp.getBoundingBox(id);
+        if (!bb) continue;
+        const tl = temp.canvasToDOM({ x: bb.left, y: bb.top });
+        const br = temp.canvasToDOM({ x: bb.right, y: bb.bottom });
+        minPxX = Math.min(minPxX, tl.x * ratioX);
+        minPxY = Math.min(minPxY, tl.y * ratioY);
+        maxPxX = Math.max(maxPxX, br.x * ratioX);
+        maxPxY = Math.max(maxPxY, br.y * ratioY);
+      }
+      if (isFinite(minPxX)) {
+        const padPx = 28 * ratioX;
+        sx = Math.max(0, Math.floor(minPxX - padPx));
+        sy = Math.max(0, Math.floor(minPxY - padPx));
+        const ex = Math.min(src.width, Math.ceil(maxPxX + padPx));
+        const ey = Math.min(src.height, Math.ceil(maxPxY + padPx));
+        sw = Math.max(1, ex - sx);
+        sh = Math.max(1, ey - sy);
+      }
+    } catch (_) { /* tam tuval */ }
+
+    const out = document.createElement('canvas');
+    out.width = sw;
+    out.height = sh;
+    const ctx = out.getContext('2d');
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, out.width, out.height);
+    ctx.drawImage(src, sx, sy, sw, sh, 0, 0, sw, sh);
+
+    if (includeLegend) {
+      const legendCanvas = drawLegendCanvas(scale);
+      const margin = Math.max(8, Math.round(10 * scale));
+      // Lejant sığmıyorsa ölçekle
+      let lw = legendCanvas.width;
+      let lh = legendCanvas.height;
+      const maxW = Math.max(80, out.width - margin * 2);
+      const maxH = Math.max(80, out.height * 0.45);
+      let drawW = lw, drawH = lh;
+      if (lw > maxW || lh > maxH) {
+        const f = Math.min(maxW / lw, maxH / lh);
+        drawW = Math.round(lw * f);
+        drawH = Math.round(lh * f);
+      }
+      const x = margin;
+      const y = out.height - drawH - margin;
+      ctx.drawImage(legendCanvas, x, Math.max(margin, y), drawW, drawH);
+    }
+
+    const stamp = new Date().toISOString().slice(0, 19).replace(/[:T]/g, '-');
+    const name = `ontoloji-agi_${viewMode}_${scale}x_${stamp}.png`;
+    await new Promise((resolve, reject) => {
+      out.toBlob(blob => {
+        if (!blob) { reject(new Error('PNG oluşturulamadı')); return; }
+        const a = document.createElement('a');
+        const url = URL.createObjectURL(blob);
+        a.href = url;
+        a.download = name;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 2000);
+        resolve();
+      }, 'image/png');
+    });
+    setStatus(`PNG indirildi · ${out.width}×${out.height}px (${scale}×, düğüm odaklı)${includeLegend ? ' · lejantlı' : ''}`);
+  } catch (e) {
+    console.error(e);
+    setStatus(`PNG kaydı başarısız: ${e.message}`);
+  } finally {
+    try { if (temp) temp.destroy(); } catch (_) {}
+    if (holder && holder.parentNode) holder.parentNode.removeChild(holder);
+    btn.disabled = false;
+    btn.textContent = prevLabel;
+  }
+}
+
+ui.exportPng.addEventListener('click', () => { exportNetworkPng(); });
+
+document.addEventListener("keydown", (ev) => {
+  if (ev.key === 'Escape' && viewMode === 'focus') clearFocus('force');
+});
+
+ui.file.addEventListener("change", async (ev) => {
+  const f = ev.target.files[0];
+  if (!f) return;
+  try {
+    focusNodeId = null; viewMode = 'force'; ui.viewMode.value = 'force';
+    build(JSON.parse(await f.text()));
+  } catch (e) { fail("Dosya okunamadı: " + e.message); }
+});
+
+window.addEventListener("dragover", e => e.preventDefault());
+window.addEventListener("drop", async e => {
+  e.preventDefault();
+  const f = e.dataTransfer.files[0];
+  if (!f) return;
+  try {
+    focusNodeId = null; viewMode = 'force'; ui.viewMode.value = 'force';
+    build(JSON.parse(await f.text()));
+  } catch (e2) { fail("Sürüklenen dosya okunamadı: " + e2.message); }
+});
+
+// Inline onclick handler'lar erişebilsin diye global'e bağla
+window.focusOn = focusOn;
+
+window.addEventListener('DOMContentLoaded', () => {
+  placeChrome();
+  if (window.ResizeObserver) {
+    new ResizeObserver(placeChrome).observe(document.getElementById('toolbar'));
+    new ResizeObserver(placeChrome).observe(document.getElementById('network'));
+  }
+  setStatus("Vis kütüphanesi kontrol ediliyor…");
+  setTimeout(() => {
+    if (typeof vis === 'undefined' || !vis.Network) {
+      fail("<b>vis-network.min.js yüklenemedi.</b> Aynı klasörde olduğundan emin ol:<br><code>ls vis-network.min.js</code>");
+      return;
+    }
+    Promise.all([loadDefault(), loadFrequencyIndex()]).then(([j, freq]) => {
+      labelArticles = freq.idx;
+      freqLoaded = freq.loaded;
+      updateSizeModeHint();
+      if (j) build(j);
+    });
+  }, 100);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+{
+  "metadata": {
+    "timestamp": "2026-10-24 20:29:49",
+    "source_file": "outputs/mayisv3/makale_konulari_ham.json",
+    "source_sha256": "274188cd7b20720fa758d468de95a1945f3e177f025574d333ec9087a05bfea1",
+    "article_topics_sha256": "841eb0f771a227de6b2d26c50b706e8b4d50acf63e3e240199cebcda89d6c281",
+    "auto_levels": [
+      "K0",
+      "K1",
+      "K2",
+      "K3",
+      "K4",
+      "K5a"
+    ],
+    "dictionary_file": "etiket_sozlugu.json",
+    "dictionary_entries": {},
+    "labels_before": 718,
+    "labels_after": 709,
+    "variant_count": 9,
+    "group_count": 9,
+    "rule_counts": {
+      "K5a": 5,
+      "K4": 2,
+      "K3": 1,
+      "K1": 1
+    },
+    "rule_descriptions": {
+      "K0": "büyük/küçük harf farkı",
+      "K1": "şapka işareti farkı",
+      "K2": "noktalama/tire farkı",
+      "K3": "bitişik/ayrı yazım farkı",
+      "K4": "'ve' bağlacı farkı",
+      "K5a": "tekil/çoğul farkı",
+      "K5b": "ek farkı",
+      "sozluk": "etiket sözlüğü",
+      "sozcuk": "sözcük yazımı sözlüğü"
+    },
+    "apply_stats": {
+      "topics_renamed": 14,
+      "topics_merged_in_article": 0,
+      "candidates_renamed": 21,
+      "suggestions_renamed": 9,
+      "suggestions_dropped_self": 0
+    }
+  },
+  "mapping": {
+    "anı yazıları": {
+      "preferred": "anı yazısı",
+      "rule": "K5a",
+      "frequency": 2
+    },
+    "açılış konuşmaları": {
+      "preferred": "açılış konuşması",
+      "rule": "K5a",
+      "frequency": 1
+    },
+    "bilgi belge yönetimi": {
+      "preferred": "bilgi ve belge yönetimi",
+      "rule": "K4",
+      "frequency": 2
+    },
+    "bilgi iletişim teknolojileri": {
+      "preferred": "bilgi ve iletişim teknolojileri",
+      "rule": "K4",
+      "frequency": 2
+    },
+    "il halk kütüphanesi": {
+      "preferred": "il halk kütüphaneleri",
+      "rule": "K5a",
+      "frequency": 1
+    },
+    "kitap tanıtımları": {
+      "preferred": "kitap tanıtımı",
+      "rule": "K5a",
+      "frequency": 1
+    },
+    "kütüphanecilik ve bilgibilim": {
+      "preferred": "kütüphanecilik ve bilgi bilim",
+      "rule": "K3",
+      "frequency": 2
+    },
+    "yapay zeka uygulamaları": {
+      "preferred": "yapay zekâ uygulamaları",
+      "rule": "K1",
+      "frequency": 1
+    },
+    "çocuk kütüphanesi": {
+      "preferred": "çocuk kütüphaneleri",
+      "rule": "K5a",
+      "frequency": 2
+    }
+  },
+  "groups": [
+    {
+      "preferred": "anı yazısı",
+      "members": {
+        "anı yazıları": 2,
+        "anı yazısı": 4
+      }
+    },
+    {
+      "preferred": "açılış konuşması",
+      "members": {
+        "açılış konuşmaları": 1,
+        "açılış konuşması": 5
+      }
+    },
+    {
+      "preferred": "bilgi ve belge yönetimi",
+      "members": {
+        "bilgi belge yönetimi": 2,
+        "bilgi ve belge yönetimi": 3
+      }
+    },
+    {
+      "preferred": "bilgi ve iletişim teknolojileri",
+      "members": {
+        "bilgi iletişim teknolojileri": 2,
+        "bilgi ve iletişim teknolojileri": 1
+      }
+    },
+    {
+      "preferred": "il halk kütüphaneleri",
+      "members": {
+        "il halk kütüphaneleri": 1,
+        "il halk kütüphanesi": 1
+      }
+    },
+    {
+      "preferred": "kitap tanıtımı",
+      "members": {
+        "kitap tanıtımları": 1,
+        "kitap tanıtımı": 3
+      }
+    },
+    {
+      "preferred": "kütüphanecilik ve bilgi bilim",
+      "members": {
+        "kütüphanecilik ve bilgi bilim": 1,
+        "kütüphanecilik ve bilgibilim": 2
+      }
+    },
+    {
+      "preferred": "yapay zekâ uygulamaları",
+      "members": {
+        "yapay zeka uygulamaları": 1,
+        "yapay zekâ uygulamaları": 1
+      }
+    },
+    {
+      "preferred": "çocuk kütüphaneleri",
+      "members": {
+        "çocuk kütüphaneleri": 3,
+        "çocuk kütüphanesi": 2
+      }
+    }
+  ]
+}

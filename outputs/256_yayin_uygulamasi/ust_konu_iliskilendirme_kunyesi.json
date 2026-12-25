@@ -1,0 +1,64 @@
+{
+  "step_name": "ust_konu_iliskilendirme",
+  "timestamp": "2026-10-24T17:43:41.091404Z",
+  "provider": "openai",
+  "model": "gpt-5.4",
+  "temperature": 0.1,
+  "input_files": [
+    {
+      "path": "outputs/mayisv3/makale_konulari.json",
+      "sha256": "841eb0f771a227de6b2d26c50b706e8b4d50acf63e3e240199cebcda89d6c281",
+      "size_bytes": 2617454
+    },
+    {
+      "path": "outputs/mayisv3/tekil_konu_basliklari.json",
+      "sha256": "5cc6531ec0c4d888e7aeb7bb39631ecb09ecaf234fe8648532728b4f5632b4d3",
+      "size_bytes": 19886
+    },
+    {
+      "path": "outputs/mayisv3/ontoloji_iliskileri.json",
+      "sha256": "d67ecfbeb7cfa5a5f01543b4ac588d240ce1f3c6545af0d9f5a84f09d18640d7",
+      "size_bytes": 189174
+    }
+  ],
+  "output_files": [
+    {
+      "path": "outputs/mayisv3/ontoloji_iliskileri.json",
+      "sha256": "d67ecfbeb7cfa5a5f01543b4ac588d240ce1f3c6545af0d9f5a84f09d18640d7",
+      "size_bytes": 189174
+    },
+    {
+      "path": "outputs/mayisv3/ust_konular.json",
+      "sha256": "4aee9f9feac22940018fa28a187aefdfbcd44157af5cf8b83a3e8ddf284a40d1",
+      "size_bytes": 3179
+    }
+  ],
+  "counts": {
+    "upper_concept_count": 47,
+    "upper_concept_skipped_new_labels": 38,
+    "upper_upper_broader": 28,
+    "upper_upper_related": 28,
+    "alt_ust_baglantilari": 58,
+    "alt_ust_eslesmeyen": 426,
+    "alt_ust_duplicate_skipped": 50,
+    "alt_ust_dogrulama.aday": 462,
+    "alt_ust_dogrulama.karar.related": 309,
+    "alt_ust_dogrulama.karar.yok": 86,
+    "alt_ust_dogrulama.karar.broader": 65,
+    "alt_ust_dogrulama.karar.es_anlamli": 2,
+    "alt_ust_dogrulama.uygulanan.broader": 58,
+    "merged_total_relationships": 687,
+    "type.related": 461,
+    "type.broader": 226
+  },
+  "script": "ust_konu_iliskilendirme.py",
+  "ontology_namespace": "http://bilim.ontolojisi.org/turkce#",
+  "notes": "Yol B — iki katmanlı SKOS hiyerarşisi. Üst kavramlar mevcut etiket havuzundan seçildi (MMR'ca elenmiş etiketler eklenmedi). Tek LLM çağrısıyla üst-üst broader/related, cosine similarity ile alt-üst broader bağlantıları kuruldu. labels alanı 156 olarak korundu. (env: USE_UPPER_CONCEPTS, UPPER_CONCEPT_MIN_ARTICLES, UPPER_CONCEPT_SIMILARITY_THRESHOLD)",
+  "extra_config": {
+    "upper_concept_config": {
+      "enabled": true,
+      "min_articles": 2,
+      "similarity_threshold": 0.7
+    }
+  }
+}

@@ -1,0 +1,1718 @@
+[
+  {
+    "source": "eğitim",
+    "type": "broader",
+    "target": "dijital erişilebilirlik",
+    "rationale": "Bağlam ve ilişkiler bu iki kavramın özellikle hibrit/eğitsel dijitalleşme ortamlarında eğitimsel erişim ve fırsat farklılıkları ekseninde birlikte ele alındığını gösterir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "“Dijital erişilebilirlik”, “eğitim”in bir türü veya alt alanı değildir; eğitimle ilişkili olabilir ancak daha genel olarak teknoloji ve erişim bağlamında bir özelliktir.",
+    "cluster": [
+      "dijital erişilebilirlik",
+      "dijital eğitim",
+      "dijital eşitsizlik",
+      "dijital savunuculuk",
+      "eğitimde dijitalleşme"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "eğitim",
+    "type": "broader",
+    "target": "dijital eşitsizlik",
+    "rationale": "Bağlam ve ilişkiler bu iki kavramın özellikle hibrit/eğitsel dijitalleşme ortamlarında eğitimsel erişim ve fırsat farklılıkları ekseninde birlikte ele alındığını gösterir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "“Dijital eşitsizlik”, “eğitim”in bir türü değildir; toplumsal ve teknolojik eşitsizlik alanına ait bir kavramdır, eğitimle yalnızca ilişkili olabilir.",
+    "cluster": [
+      "dijital erişilebilirlik",
+      "dijital eğitim",
+      "dijital eşitsizlik",
+      "dijital savunuculuk",
+      "eğitimde dijitalleşme"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "bilimsel iletişim",
+    "type": "broader",
+    "target": "açık bilim",
+    "rationale": "Bağlamda açık atıf verisi, bibliyografik veri tabanları ve dizinleme süreçleri bilimsel bilginin üretilmesi, düzenlenmesi ve dolaşıma sokulmasıyla ilişkili olduğundan bu iki başlık bilimsel iletişimin alt alanları olarak okunabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "\"Açık bilim\", \"bilimsel iletişim\" ile yakından ilişkili olsa da onun bir türü değil, daha geniş bir yaklaşım/paradigmadır; \"eğitim\" ile de tür-alt tür ilişkisi yoktur.",
+    "cluster": [
+      "akademik yayıncılık",
+      "açık bilim",
+      "bibliyografik denetim",
+      "bibliyometri",
+      "bilimde kadınlar",
+      "bilimsel iletişim",
+      "yüksek lisans tezleri"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "bilimsel iletişim",
+    "type": "broader",
+    "target": "bibliyografik denetim",
+    "rationale": "Bağlamda açık atıf verisi, bibliyografik veri tabanları ve dizinleme süreçleri bilimsel bilginin üretilmesi, düzenlenmesi ve dolaşıma sokulmasıyla ilişkili olduğundan bu iki başlık bilimsel iletişimin alt alanları olarak okunabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "\"Bibliyografik denetim\", \"bilimsel iletişim\"in bir türü değil, bilgi düzenleme ve erişimle ilgili bir uygulama/işlevdir; \"eğitim\"in de alt türü değildir.",
+    "cluster": [
+      "akademik yayıncılık",
+      "açık bilim",
+      "bibliyografik denetim",
+      "bibliyometri",
+      "bilimde kadınlar",
+      "bilimsel iletişim",
+      "yüksek lisans tezleri"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "eğitim",
+    "type": "broader",
+    "target": "akademik yazma teknikleri",
+    "rationale": "Her iki başlık da bağlamda akademik yazmanın öğretimi, uygulaması ve süreç boyutlarına odaklanır; bu nedenle eğitim kapsamında toplanabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"Akademik yazma teknikleri\", \"eğitim\"in bir türü değil; akademik yazmanın yöntem/teknik boyutudur.",
+    "cluster": [
+      "akademik etik",
+      "akademik yazma teknikleri",
+      "akademik yazım süreci",
+      "ingilizce akademik yazma"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "eğitim",
+    "type": "broader",
+    "target": "akademik yazım süreci",
+    "rationale": "Her iki başlık da bağlamda akademik yazmanın öğretimi, uygulaması ve süreç boyutlarına odaklanır; bu nedenle eğitim kapsamında toplanabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"Akademik yazım süreci\", \"eğitim\"in bir türü değil; yazmaya ilişkin bir süreçtir.",
+    "cluster": [
+      "akademik etik",
+      "akademik yazma teknikleri",
+      "akademik yazım süreci",
+      "ingilizce akademik yazma"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "arşivcilik",
+    "type": "broader",
+    "target": "arşiv stajları",
+    "rationale": "\"Arşiv stajları\", arşivcilik uygulamaları ve mesleki eğitim bağlamında arşivciliğin bir alt uygulama alanı olarak değerlendirilebilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "“Arşiv stajları”, arşivcilik alanının bir türü/alt alanı değil; bu alanda yürütülen eğitim/uygulama programlarıdır.",
+    "cluster": [
+      "arşiv kayıt sayısı",
+      "arşiv stajları",
+      "arşivcilik"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "eğitim",
+    "type": "broader",
+    "target": "okul öncesi hizmetler",
+    "rationale": "Her iki kavram da erken çocukluk/okul öncesi çocuklara yönelik örgütlü eğitimsel sunum ve hizmetleri ifade eder; buna karşılık \"erken çocukluk dönemi\" bir yaşam evresidir, eğitim türü değildir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "“Okul öncesi hizmetler” hizmet sunumu alanını ifade eder; “eğitim” ile ilişkili olsa da doğrudan onun türü değildir.",
+    "cluster": [
+      "erken çocukluk dönemi",
+      "erken çocukluk eğitimi",
+      "okul öncesi hizmetler"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "yükseköğretim yönetimi",
+    "type": "broader",
+    "target": "üniversite sıralamaları",
+    "rationale": "\"Üniversite sıralamaları\" yükseköğretim kurumlarının yönetsel değerlendirme ve strateji bağlamında ele alınabildiğinden, bu iki başlık yükseköğretim yönetimi teması altında toplanabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "\"üniversite sıralamaları\", \"yükseköğretim yönetimi\" ile ilişkili olsa da onun türü ya da alt alanı değil, daha çok değerlendirme/ölçüm aracıdır; \"açık erişim\" ile de tür-alt tür ilişkisi yoktur.",
+    "cluster": [
+      "yükseköğretim yönetimi",
+      "üniversite açık erişim arşivleri",
+      "üniversite sıralamaları"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "açık erişim",
+    "type": "broader",
+    "target": "üniversite açık erişim arşivleri",
+    "rationale": "Bağlamda bu başlık üniversitelerdeki açık erişim arşivlerinin durumu anlamında kullanılmıştır; bu anlam, yönetim ya da sıralama ile değil açık erişim alanıyla hiyerarşik olarak örtüşür.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"üniversite açık erişim arşivleri\", \"açık erişim\"in bir türü olmaktan çok açık erişimle ilişkili bir araç/altyapı niteliğindedir; \"yükseköğretim yönetimi\"nin de türü ya da alt alanı değildir.",
+    "cluster": [
+      "yükseköğretim yönetimi",
+      "üniversite açık erişim arşivleri",
+      "üniversite sıralamaları"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "akademik iletişim",
+    "type": "broader",
+    "target": "akademik görünürlük",
+    "rationale": "Bağlamda akademik sosyal ağlar akademisyenlerin görünürlüğünü uluslararası platformlarda artıran iletişim ve etkileşim ortamları olarak kullanıldığı için bu iki kavram akademik iletişim teması altında toplanabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "“Akademik görünürlük”, “akademik iletişim”in bir türü değil; daha çok onun sonucu, niteliği veya ölçütü olarak değerlendirilir.",
+    "cluster": [
+      "akademik görünürlük",
+      "akademik sosyal ağlar",
+      "akademik teşvik sistemleri"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "akademik iletişim",
+    "type": "broader",
+    "target": "akademik sosyal ağlar",
+    "rationale": "Bağlamda akademik sosyal ağlar akademisyenlerin görünürlüğünü uluslararası platformlarda artıran iletişim ve etkileşim ortamları olarak kullanıldığı için bu iki kavram akademik iletişim teması altında toplanabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "“Akademik sosyal ağlar”, “akademik iletişim”in bir türü değil; akademik iletişimde kullanılan bir platform/araçtır.",
+    "cluster": [
+      "akademik görünürlük",
+      "akademik sosyal ağlar",
+      "akademik teşvik sistemleri"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "eğitim",
+    "type": "broader",
+    "target": "akademik hareketlilik",
+    "rationale": "Bağlamdaki Erasmus personel öğretim hareketliliği, yükseköğretim ve öğretim faaliyetleri içinde yer alan bir eğitim olgusudur.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "Bağlamda Erasmus personel öğretim hareketliliği bir program/etkinlik türü olarak görünür; 'eğitim'in doğrudan türü değil, onunla ilişkili bir süreç/uygulamadır.",
+    "cluster": [
+      "akademik hareketlilik",
+      "akademik yolculuk"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "atıf analizi",
+    "type": "broader",
+    "target": "akran makale atıf etkisi",
+    "rationale": "Bu üç başlık bağlamda atıf sayıları ve kaynakçalardan türetilen atıf örüntülerinin incelenmesine odaklanır; her biri atıf analizinin bir türü ya da alt uygulaması olarak okunabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "Bu kavram atıf analizinde kullanılan bir etki/ölçüttür; atıf analizinin türü veya alt alanı değildir.",
+    "cluster": [
+      "akran makale atıf etkisi",
+      "atıf analizi",
+      "açık atıf verisi",
+      "geri çekilen makaleler",
+      "kaynakça analizi"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "atıf analizi",
+    "type": "broader",
+    "target": "kaynakça analizi",
+    "rationale": "Bu üç başlık bağlamda atıf sayıları ve kaynakçalardan türetilen atıf örüntülerinin incelenmesine odaklanır; her biri atıf analizinin bir türü ya da alt uygulaması olarak okunabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "Kaynakça analizi, bibliyografik referansların incelenmesine odaklanan ayrı bir analiz türüdür; atıf analizinin alt alanı olarak doğrudan kurulamaz.",
+    "cluster": [
+      "akran makale atıf etkisi",
+      "atıf analizi",
+      "açık atıf verisi",
+      "geri çekilen makaleler",
+      "kaynakça analizi"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "bilgi erişimi",
+    "type": "broader",
+    "target": "ilgi sıralamaları",
+    "rationale": "\"İlgi sıralamaları\" ve \"olasılıksal konu modellemesi\" bağlamda bilgi erişim sürecinde kullanılan yöntemsel yaklaşımlar olarak birlikte ele alınabilir; ancak \"eser öneri sistemi\" bu üst kavramın türü değildir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "\"ilgi sıralamaları\", ne \"bilgi erişimi\"nin bir türüdür ne de \"öneri sistemleri\"nin; bilgi erişiminde kullanılan bir kavram/yöntem boyutudur.",
+    "cluster": [
+      "eser öneri sistemi",
+      "ilgi sıralamaları",
+      "olasılıksal konu modellemesi"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "bilgi erişimi",
+    "type": "broader",
+    "target": "olasılıksal konu modellemesi",
+    "rationale": "\"İlgi sıralamaları\" ve \"olasılıksal konu modellemesi\" bağlamda bilgi erişim sürecinde kullanılan yöntemsel yaklaşımlar olarak birlikte ele alınabilir; ancak \"eser öneri sistemi\" bu üst kavramın türü değildir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "\"olasılıksal konu modellemesi\", bir modelleme/yöntem yaklaşımıdır; \"bilgi erişimi\" veya \"öneri sistemleri\"nin doğrudan türü ya da alt alanı değildir.",
+    "cluster": [
+      "eser öneri sistemi",
+      "ilgi sıralamaları",
+      "olasılıksal konu modellemesi"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "bilimsel dergiler",
+    "type": "broader",
+    "target": "akran makaleler",
+    "rationale": "Bağlamda 'akran makaleler' aynı dergi sayısında yayımlanan makaleleri ifade eder; bu nedenle bilimsel dergiler bağlamında tanımlanan bir yayın öğesidir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "\"Akran makaleler\" aynı sayıda yayımlanan makaleleri ifade eder; \"bilimsel dergiler\"in bir türü değil, dergi içindeki belge düzeyinde bir ilişki türüdür. \"Yayıncılık\" da bunun üst türü değil, daha geniş bir etkinlik/alandır.",
+    "cluster": [
+      "akran makaleler",
+      "bilimsel dergiler",
+      "dergi etki faktörü"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "yayıncılık",
+    "type": "broader",
+    "target": "dergi etki faktörü",
+    "rationale": "'Dergi etki faktörü' bir dergiyi değerlendirme ölçütüdür; 'bilimsel dergiler'in türü değil, yayıncılık alanında kullanılan bibliyometrik bir göstergedir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"Dergi etki faktörü\" bir ölçüttür; ne \"bilimsel dergiler\"in bir türüdür ne de \"yayıncılık\"ın bir alt alanıdır. Adaylarla yalnızca ilişkili bir değerlendirme kavramıdır.",
+    "cluster": [
+      "akran makaleler",
+      "bilimsel dergiler",
+      "dergi etki faktörü"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "yayıncılık",
+    "type": "broader",
+    "target": "dergi içeriği tanıtımı",
+    "rationale": "Bağlamda bir dergi sayısında yer alan içeriklerin tanıtımı söz konusudur; bu, yayın içeriğinin sunumu olarak yayıncılık alanına girer.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "Kavram, bir dergi sayısının içeriğini sunma/tanıtma işlevini ifade eder; adaylar ise ya kaynak türü ya da alan/süreçtir. Bu nedenle tür-alt tür ilişkisi kurulamaz.",
+    "cluster": [
+      "araştırma makalesi",
+      "bilgibilim makaleleri",
+      "dergi içeriği tanıtımı",
+      "serbest erişimli makaleler"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "kütüphane afetleri",
+    "type": "broader",
+    "target": "covid 19 pandemisi",
+    "rationale": "Her iki başlık da pandemiyi bir afet/kriz olgusu ve onun genel etkileri bağlamında ele alır; uzaktan eğitim ve kütüphanecilik ise bu afet bağlamındaki uygulama alanlarıdır, afet türü değildir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"covid 19 pandemisi\", ne \"eğitim\"in ne de \"kütüphane afetleri\"nin bir türü/alt alanıdır; yalnızca ilişkili konulardır.",
+    "cluster": [
+      "covid 19 pandemisi",
+      "pandemi döneminde uzaktan eğitim",
+      "pandemi etkileri",
+      "pandemi sürecinde kütüphanecilik"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "kütüphane afetleri",
+    "type": "broader",
+    "target": "pandemi etkileri",
+    "rationale": "Her iki başlık da pandemiyi bir afet/kriz olgusu ve onun genel etkileri bağlamında ele alır; uzaktan eğitim ve kütüphanecilik ise bu afet bağlamındaki uygulama alanlarıdır, afet türü değildir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"pandemi etkileri\", bir etki/sonuç kümesidir; ne \"eğitim\"in ne de \"kütüphane afetleri\"nin türü değildir.",
+    "cluster": [
+      "covid 19 pandemisi",
+      "pandemi döneminde uzaktan eğitim",
+      "pandemi etkileri",
+      "pandemi sürecinde kütüphanecilik"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "yayıncılık",
+    "type": "broader",
+    "target": "dergi editörlüğü",
+    "rationale": "Bu iki başlık, bağlamlarında dergi editoryal yönetimi ve editörlük rolündeki değişimi ifade eder; her ikisi de yayıncılık alanındaki editoryal süreç ve yapılanmalarla ilgilidir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "Dergi editörlüğü, yayıncılıkla yakından ilişkili bir rol/işlevdir; ancak yayıncılığın bir türü veya alt alanı olmaktan çok onun bir bileşeni/yönüdür.",
+    "cluster": [
+      "dergi editörlüğü",
+      "editör değişikliği",
+      "editörden yazısı",
+      "editöre mektup"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "yayıncılık",
+    "type": "broader",
+    "target": "editör değişikliği",
+    "rationale": "Bu iki başlık, bağlamlarında dergi editoryal yönetimi ve editörlük rolündeki değişimi ifade eder; her ikisi de yayıncılık alanındaki editoryal süreç ve yapılanmalarla ilgilidir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "Editör değişikliği, yayıncılık alanında gerçekleşebilen bir olay/durumdur; yayıncılığın türü ya da alt alanı değildir.",
+    "cluster": [
+      "dergi editörlüğü",
+      "editör değişikliği",
+      "editörden yazısı",
+      "editöre mektup"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "otorite kontrolü",
+    "type": "broader",
+    "target": "yazar adları",
+    "rationale": "Bağlamda her iki terim de yazar adlarının otorite dizini ve giriş tutarlılığı çerçevesinde, yani otorite kontrolü uygulamaları içinde kullanılmaktadır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "“Yazar adları” bir ad/varlık türüdür; “otorite kontrolü” ise bu adların denetlenmesine yönelik süreçtir, tür-alt tür ilişkisi yoktur. “Bibliyometrik analiz” ile de yalnızca ilişkili olabilir.",
+    "cluster": [
+      "yazar adları",
+      "yazar giriş tutarlılığı",
+      "yazarlık analizi"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "otorite kontrolü",
+    "type": "broader",
+    "target": "yazar giriş tutarlılığı",
+    "rationale": "Bağlamda her iki terim de yazar adlarının otorite dizini ve giriş tutarlılığı çerçevesinde, yani otorite kontrolü uygulamaları içinde kullanılmaktadır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "“Yazar giriş tutarlılığı” otorite kontrolü kapsamında değerlendirilen bir özellik/ölçüttür; onun bir türü değildir. “Bibliyometrik analiz”in de alt türü değil, olsa olsa değerlendirme ölçütü veya ilişkili konudur.",
+    "cluster": [
+      "yazar adları",
+      "yazar giriş tutarlılığı",
+      "yazarlık analizi"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "müzecilik",
+    "type": "broader",
+    "target": "müzecilik etiği",
+    "rationale": "Her iki terim de müzeciliğin alt alanı ya da boyutu olarak IS-A testini geçer; biri uygulama/teknoloji eksenini, diğeri etik boyutunu ifade eder.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"Müzecilik etiği\", müzeciliğin etik boyutu/ilkeler kümesidir; karar kuralı gereği etik olan kavramlar üst kavram olarak seçilmez. \"Müze iletişimi\" ile de tür ilişkisi kurulmaz.",
+    "cluster": [
+      "dijital müzecilik",
+      "müze deneyimi",
+      "müze sergileri",
+      "müzecilik etiği"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "müze iletişimi",
+    "type": "broader",
+    "target": "müze deneyimi",
+    "rationale": "Bağlamda sergiler ve deneyim, müzenin ziyaretçiyle kurduğu sunum ve etkileşim boyutunda birleşir; her ikisi de müze iletişiminin temel unsurlarıdır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"Müze deneyimi\" bir alanın türü değil, ziyaretçi yaşantısı/algısıdır; bu nedenle ne \"müze iletişimi\"nin ne de \"müzecilik\"in alt türü sayılır.",
+    "cluster": [
+      "dijital müzecilik",
+      "müze deneyimi",
+      "müze sergileri",
+      "müzecilik etiği"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "müze iletişimi",
+    "type": "broader",
+    "target": "müze sergileri",
+    "rationale": "Bağlamda sergiler ve deneyim, müzenin ziyaretçiyle kurduğu sunum ve etkileşim boyutunda birleşir; her ikisi de müze iletişiminin temel unsurlarıdır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"Müze sergileri\" müzecilikle ilişkili uygulama/etkinliklerdir; ancak \"müzecilik\"in türü değil bir bileşeni/çıktısıdır. \"Müze iletişimi\" ile de doğrudan tür ilişkisi yoktur.",
+    "cluster": [
+      "dijital müzecilik",
+      "müze deneyimi",
+      "müze sergileri",
+      "müzecilik etiği"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "siyasal ideolojiler",
+    "type": "broader",
+    "target": "kişilik kültü",
+    "rationale": "Bağlamlar bu iki terimin Sovyet/Lenin eksenli siyasal-ideolojik tartışmalar içinde kullanıldığını gösterir; her ikisi de siyasal ideolojiler alanına ait kavramlardır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"kişilik kültü\" ne \"kişilik özellikleri\"nin bir türüdür ne de açıkça \"siyasal ideolojiler\"in bir türüdür; daha çok siyasal-toplumsal bir olgudur.",
+    "cluster": [
+      "kişilik kültü",
+      "persona vektörleri",
+      "sovyet revizyonizmi"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "kişilik özellikleri",
+    "type": "broader",
+    "target": "persona vektörleri",
+    "rationale": "Bağlamda persona vektörleri, kişilik özelliklerini temsil eden bir modelleme aracı olarak geçmektedir; bu kümede yalnızca bu terim kişilik özellikleri temasına uyar.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"persona vektörleri\", kişilik özelliklerini temsil eden bir araç/temsil biçimidir; \"kişilik özellikleri\"nin türü değildir. \"Siyasal ideolojiler\" ile de tür ilişkisi yoktur.",
+    "cluster": [
+      "kişilik kültü",
+      "persona vektörleri",
+      "sovyet revizyonizmi"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "kullanıcı davranışı analizi",
+    "type": "broader",
+    "target": "çevrim içi şikâyetler",
+    "rationale": "Bağlamda her iki başlık da kullanıcıların çevrim içi ortamda sergilediği davranışların incelenmesine karşılık gelir; arama etkileşimleri ve şikâyette bulunma davranışı bu üst kavramın alt görünümleridir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "Çevrim içi şikâyetler bir veri/içerik türüdür; konu analizi veya kullanıcı davranışı analizinin türü değildir. Bu kavramlar ancak şikâyetlerin incelenmesinde kullanılan analitik çerçeveler olabilir.",
+    "cluster": [
+      "arama etkileşimleri",
+      "lda algoritması",
+      "çevrim içi kullanıcı davranışı",
+      "çevrim içi şikâyetler"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "konu analizi",
+    "type": "broader",
+    "target": "lda algoritması",
+    "rationale": "LDA algoritması, metinlerde konu çıkarımı ve konu modelleme için kullanılan bir yöntem olarak konu analizi kapsamında yer alır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "LDA algoritması bir yöntem/araçtır; ne konu analizinin ne de kullanıcı davranışı analizinin türüdür. Bu adaylarla yöntem-üst alan ilişkisi değil, araç-kullanım ilişkisi vardır.",
+    "cluster": [
+      "arama etkileşimleri",
+      "lda algoritması",
+      "çevrim içi kullanıcı davranışı",
+      "çevrim içi şikâyetler"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "okuma kültürü",
+    "type": "broader",
+    "target": "okuma kültürü edinimi",
+    "rationale": "Bağlamda 'edinim', okuma kültürünü kazanma sürecini ifade eder; bu nedenle 'okuma kültürü edinimi', 'okuma kültürü'nün bir alt kavramsal görünümüdür.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "“Edinim” bir süreçtir; “okuma kültürü” ise edinilen olgu/alanı ifade eder. Tür-alt tür ilişkisi yoktur.",
+    "cluster": [
+      "kapsayıcı çocuk kütüphanesi",
+      "okuma kültürü",
+      "okuma kültürü edinimi",
+      "okuma projeleri",
+      "çocuk edebiyatı",
+      "çocuk kütüphane bölümleri",
+      "çocuk kütüphaneciliği",
+      "çocuk kütüphaneleri",
+      "çocuk kütüphanesi tasarımı",
+      "çocuk yayınları"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "çocuk kütüphaneleri",
+    "type": "broader",
+    "target": "çocuk kütüphane bölümleri",
+    "rationale": "'Çocuk kütüphane bölümleri' çocuklara yönelik kütüphane birimlerini, 'çocuk kütüphanesi tasarımı' ise çocuk kütüphanelerinin mekânsal/işlevsel düzenlenmesini ifade eder; her ikisi de çocuk kütüphaneleri alanının alt uygulamalarıdır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "Kütüphane bölümleri, “çocuk kütüphaneleri”nin parçası/bileşenidir; bir türü değildir. “okuma kültürü” ile de doğrudan tür ilişkisi yoktur.",
+    "cluster": [
+      "kapsayıcı çocuk kütüphanesi",
+      "okuma kültürü",
+      "okuma kültürü edinimi",
+      "okuma projeleri",
+      "çocuk edebiyatı",
+      "çocuk kütüphane bölümleri",
+      "çocuk kütüphaneciliği",
+      "çocuk kütüphaneleri",
+      "çocuk kütüphanesi tasarımı",
+      "çocuk yayınları"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "çocuk kütüphaneleri",
+    "type": "broader",
+    "target": "çocuk kütüphanesi tasarımı",
+    "rationale": "'Çocuk kütüphane bölümleri' çocuklara yönelik kütüphane birimlerini, 'çocuk kütüphanesi tasarımı' ise çocuk kütüphanelerinin mekânsal/işlevsel düzenlenmesini ifade eder; her ikisi de çocuk kütüphaneleri alanının alt uygulamalarıdır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "Tasarım, “çocuk kütüphaneleri”nin bir yönü/ölçüt alanıdır; türü değildir. “okuma kültürü” ile de tür ilişkisi yoktur.",
+    "cluster": [
+      "kapsayıcı çocuk kütüphanesi",
+      "okuma kültürü",
+      "okuma kültürü edinimi",
+      "okuma projeleri",
+      "çocuk edebiyatı",
+      "çocuk kütüphane bölümleri",
+      "çocuk kütüphaneciliği",
+      "çocuk kütüphaneleri",
+      "çocuk kütüphanesi tasarımı",
+      "çocuk yayınları"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "bilgi teknolojileri",
+    "type": "broader",
+    "target": "internet araçları",
+    "rationale": "Bu üyeler bağlamlarında bilgi teknolojilerinin türleri, uygulamaları ya da teknoloji tabanlı sistem/araç örnekleri olarak kullanılmaktadır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "İnternet araçları, bilgi teknolojilerinin aracı/bileşeni olarak görülebilir; ancak 'bir tür bilgi teknolojisi' demek uygun değildir. Tutum da değildir.",
+    "cluster": [
+      "bilgi mimarisi",
+      "bilgi teknolojileri",
+      "bilgi yönetimi",
+      "bütünleşik sistemler",
+      "internet araçları",
+      "mobil sağlık uygulamaları",
+      "sağlık bilişimi",
+      "teknoloji kabulü",
+      "teknolojiye karşı tutum",
+      "teknostres"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "tutumlar",
+    "type": "broader",
+    "target": "teknostres",
+    "rationale": "Bu üyeler teknolojilere yönelik bireysel algı, değerlendirme ve psikolojik/duyuşsal tepki boyutlarını ifade eden tutumsal kavramlar kümesi oluşturmaktadır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "Teknostres, teknolojiyle ilişkili bir psikolojik durumdur; ne bilgi teknolojilerinin bir türüdür ne de tutumların açık bir alt türüdür.",
+    "cluster": [
+      "bilgi mimarisi",
+      "bilgi teknolojileri",
+      "bilgi yönetimi",
+      "bütünleşik sistemler",
+      "internet araçları",
+      "mobil sağlık uygulamaları",
+      "sağlık bilişimi",
+      "teknoloji kabulü",
+      "teknolojiye karşı tutum",
+      "teknostres"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "beceriler ve yetkinlikler",
+    "type": "broader",
+    "target": "okuryazarlık kampanyası",
+    "rationale": "Bağlam ve ilişkiler bu başlığı okuryazarlık yetkinliklerinin toplumsal olarak geliştirilmesine bağlasa da, kendisi bir kampanya/girişimdir; kümedeki diğer üyelerle ortak bir IS-A üst kavram paylaşmadığı için en yakın yerleşik üst tema beceri ve yetkinlikler alanıdır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "Kampanya, beceri/yetkinlik değil bir program-etkinliktir; diğer adaylarla da tür-alt tür ilişkisi yoktur.",
+    "cluster": [
+      "bilgi okuryazarlığı",
+      "enformasyon toplumu",
+      "kullanıcı odaklı koleksiyon geliştirme",
+      "kullanıcı çalışmaları",
+      "makinece okunabilir veri",
+      "okuryazarlık kampanyası",
+      "veri okuryazarlığı"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "eğitim",
+    "type": "broader",
+    "target": "eğitim değerlendirmesi",
+    "rationale": "Bağlamlar bu kavramların eğitim programları, eğitim çıktıları ve eğitim uygulamaları etrafında toplandığını gösterir; her biri eğitim alanının bir alt konusu ya da özel uygulamasıdır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"eğitim değerlendirmesi\", \"eğitim\"in bir türü değil eğitim sürecine ilişkin bir değerlendirme etkinliğidir; \"beceriler ve yetkinlikler\" ile de tür-alt tür ilişkisi yoktur.",
+    "cluster": [
+      "eğitim değerlendirmesi",
+      "eğitim etkililiği",
+      "hizmet içi eğitim",
+      "kullanıcı eğitimleri",
+      "mesleki eğitim",
+      "personel yetkinliği",
+      "yetkinlik değerlendirmesi"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "eğitim",
+    "type": "broader",
+    "target": "eğitim etkililiği",
+    "rationale": "Bağlamlar bu kavramların eğitim programları, eğitim çıktıları ve eğitim uygulamaları etrafında toplandığını gösterir; her biri eğitim alanının bir alt konusu ya da özel uygulamasıdır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"eğitim etkililiği\" eğitimin bir türü değil, eğitime ilişkin bir nitelik/ölçüttür; \"beceriler ve yetkinlikler\" ile de alt tür ilişkisi kurulamaz.",
+    "cluster": [
+      "eğitim değerlendirmesi",
+      "eğitim etkililiği",
+      "hizmet içi eğitim",
+      "kullanıcı eğitimleri",
+      "mesleki eğitim",
+      "personel yetkinliği",
+      "yetkinlik değerlendirmesi"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "beceriler ve yetkinlikler",
+    "type": "broader",
+    "target": "yetkinlik değerlendirmesi",
+    "rationale": "Her iki kavram da çalışanların yetkinlik düzeyleri ve bu yetkinliklerin belirlenmesiyle ilgilidir; bağlamda eğitimden ziyade yetkinlik alanı merkezîdir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"yetkinlik değerlendirmesi\", \"beceriler ve yetkinlikler\"in bir türü değil onları ölçen/değerlendiren süreçtir; \"eğitim\" ile de tür ilişkisi yoktur.",
+    "cluster": [
+      "eğitim değerlendirmesi",
+      "eğitim etkililiği",
+      "hizmet içi eğitim",
+      "kullanıcı eğitimleri",
+      "mesleki eğitim",
+      "personel yetkinliği",
+      "yetkinlik değerlendirmesi"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "bilgi teknolojileri",
+    "type": "broader",
+    "target": "hibrit konferanslar",
+    "rationale": "Bağlamdaki hibrit katılım olanağı, bilgi ve iletişim teknolojilerine dayalı bir etkinlik/uygulama biçimi olduğundan bu başlık bilgi teknolojileri altında toplanabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "“Hibrit konferanslar” ne “bilgi teknolojileri”nin bir türüdür ne de “okuma kültürü”nün alt alanıdır; yalnızca teknolojiyle ilişkili bir etkinlik biçimidir.",
+    "cluster": [
+      "bilgi ve iletişim teknolojileri",
+      "eğitim teknolojileri",
+      "hibrit konferanslar",
+      "küreselleşme",
+      "okul kütüphaneciliği",
+      "okuma becerileri",
+      "okuma eğitimi"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "okuma kültürü",
+    "type": "broader",
+    "target": "okuma becerileri",
+    "rationale": "Bağlamda eleştirel okuma becerisi kazandırma vurgusu, okuma eğitimiyle aynı öğretim ekseninde yer alır ve okuma becerileri okuma kültürünün bir alt alanı olarak değerlendirilebilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "“Okuma becerileri”, “okuma kültürü”nün bir türü değil, onunla ilişkili fakat farklı bir kavramdır; “bilgi teknolojileri” ile de tür-alt tür ilişkisi yoktur.",
+    "cluster": [
+      "bilgi ve iletişim teknolojileri",
+      "eğitim teknolojileri",
+      "hibrit konferanslar",
+      "küreselleşme",
+      "okul kütüphaneciliği",
+      "okuma becerileri",
+      "okuma eğitimi"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "tasarım",
+    "type": "broader",
+    "target": "yapılandırma süreci",
+    "rationale": "Bağlamda her iki terim de ürünün yapılandırılması ve yaşam döngüsü uygulamalarıyla ilişkili tasarım/ürün geliştirme süreçlerine işaret eder; ancak \"tekrarlanabilirlik\" bu hiyerarşiye girmez.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "‘Yapılandırma süreci’, ‘tasarım’ ile ilişkili olabilir; ancak ‘tasarım’ın bir türü değil, ayrı bir süreç/etkinliktir.",
+    "cluster": [
+      "tekrarlanabilirlik",
+      "yapılandırma süreci",
+      "ürün yaşam döngüsü yönetimi"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "tasarım",
+    "type": "broader",
+    "target": "ürün yaşam döngüsü yönetimi",
+    "rationale": "Bağlamda her iki terim de ürünün yapılandırılması ve yaşam döngüsü uygulamalarıyla ilişkili tasarım/ürün geliştirme süreçlerine işaret eder; ancak \"tekrarlanabilirlik\" bu hiyerarşiye girmez.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "‘Ürün yaşam döngüsü yönetimi’, ‘tasarım’ın bir türü veya alt alanı olarak değil, ürün geliştirme ve yönetimle ilgili ayrı bir yönetim alanı olarak değerlendirilir.",
+    "cluster": [
+      "tekrarlanabilirlik",
+      "yapılandırma süreci",
+      "ürün yaşam döngüsü yönetimi"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "araştırma değerlendirme sistemleri",
+    "type": "broader",
+    "target": "araştırma kalitesi",
+    "rationale": "Bağlamda araştırma kalitesi, araştırma değerlendirme sistemlerinin öne çıkardığı bir değerlendirme boyutu olarak geçer; bu nedenle bu kümede en uygun hiyerarşik çerçeve budur.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "“Araştırma kalitesi”, “araştırma değerlendirme sistemleri”nin bir türü değil; bu sistemlerin değerlendirdiği bir ölçüt/yön niteliğindedir.",
+    "cluster": [
+      "araştırma değerlendirme sistemleri",
+      "araştırma kalitesi",
+      "davranışsal izleme"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "araştırma süreçleri",
+    "type": "broader",
+    "target": "araştırma planlaması",
+    "rationale": "Bağlamda doğrudan bir araştırma süreci aşaması olarak geçmektedir; ancak diğer üye bir süreç değil yöntemdir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"Araştırma planlaması\", araştırmanın bir aşaması/bileşenidir; \"araştırma süreçleri\"nin türü değildir. \"Araştırma yöntemleri\" ile de yöntem-alt tür ilişkisi kurmaz.",
+    "cluster": [
+      "araştırma planlaması",
+      "eylem araştırması"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "siyasal ideolojiler",
+    "type": "broader",
+    "target": "aydınlanma felsefesi",
+    "rationale": "Bağlamda her iki kavram da siyasal düşünce/ideoloji ekseninde kullanılmıştır; Aydınlanma felsefesinin siyasal boyutu ile Nazizm açıkça ideolojik bir çerçeve sunar.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "Aydınlanma felsefesi bir felsefi düşünce akımıdır; verilen bağlamda siyasal boyutu olsa da doğrudan 'siyasal ideolojiler' türü değildir.",
+    "cluster": [
+      "aydınlanma felsefesi",
+      "nazizm ideolojisi",
+      "siyasi tercihler"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "tanımlama ve erişim",
+    "type": "broader",
+    "target": "rdaya geçiş",
+    "rationale": "Bağlamda RDA doğrudan “Resource Description and Access” yani “Tanımlama ve Erişim”e karşılık geldiğinden, “rdaya geçiş” bu kavramın özel bir uygulama/geçiş sürecidir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "“Rdaya geçiş”, bir geçiş/süreçtir; “tanımlama ve erişim” ise RDA bağlamında bir standart/alan adıdır. Tür-alt tür ilişkisi yoktur.",
+    "cluster": [
+      "açık erişim politikaları",
+      "rdaya geçiş",
+      "standart entegrasyonu",
+      "tanımlama ve erişim"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "e-kaynak yönetimi",
+    "type": "broader",
+    "target": "erişim kontrol listesi",
+    "rationale": "Bağlamdaki checklist ifadesi erişilebilirlik/uygunluk denetimine işaret eder; bu, e-kaynak ve dijital sistemlerin yönetimsel kontrol süreçleri kapsamında değerlendirilebilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "“Erişim kontrol listesi” bir kontrol/aracıdır; “e-kaynak yönetimi” veya “stratejik yönetim”in türü ya da alt alanı değildir.",
+    "cluster": [
+      "erişim kontrol listesi",
+      "güvenlik riskleri"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "stratejik yönetim",
+    "type": "broader",
+    "target": "güvenlik riskleri",
+    "rationale": "Bağlamda güvenlik, firma bağımlılığı ve teknik yetersizlikle birlikte kurumsal risk unsuru olarak geçmektedir; bu kullanım stratejik risk değerlendirmesiyle uyumludur.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "“Güvenlik riskleri” yönetim alanlarının bir türü değil, bu alanlarla ilişkili risk/unsur niteliğindedir; bu yüzden adaylar uygun üst kavram değildir.",
+    "cluster": [
+      "erişim kontrol listesi",
+      "güvenlik riskleri"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "e-kaynak yönetimi",
+    "type": "broader",
+    "target": "erişim sorunları",
+    "rationale": "\"Erişim sorunları\" bağlamda deneme erişimleri ve kullanım istatistikleriyle birlikte elektronik kaynaklara erişim ve yönetim meselesi olarak geçmektedir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"Erişim sorunları\" ne e-kaynak yönetiminin bir türü ne serbest erişimli kaynakların ne de yayıncılığın bir alt türüdür; bunlarla ilişkili bir sorun/konu niteliğindedir.",
+    "cluster": [
+      "açık erişim yayıncılığı",
+      "erişim sorunları",
+      "serbest erişimli kaynaklar"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "tasarım",
+    "type": "broader",
+    "target": "mekânsal erişilebilirlik",
+    "rationale": "\"Mekânsal erişilebilirlik\" bağlamda fiziksel çevrenin erişilebilirlik niteliği olarak kullanılmıştır; diğer üyelerle ortak bir IS-A üst kavram paylaşmadığı için ayrı tema olarak yalnızca daha genel bir tasarım kavramı altında yer alabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "Mekânsal erişilebilirlik ne tasarımın ne de çevrimiçi uygulamaların bir türüdür; daha çok bir özellik/ölçüttür.",
+    "cluster": [
+      "google haritalar",
+      "mekânsal erişilebilirlik",
+      "çevrimiçi uygulamalar"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "tasarım",
+    "type": "broader",
+    "target": "web erişilebilirliği",
+    "rationale": "Bağlam ve ilişki gerekçesi bu iki başlığın web arayüzü/yapısı tasarımına ilişkin olduğunu gösterir; web mimarisi ve web erişilebilirliği, tasarımın alt alanları/uygulamaları olarak okunabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"Web erişilebilirliği\", tasarımla ilişkili bir nitelik/ilke alanıdır; \"tasarım\"ın türü olarak kurulamaz.",
+    "cluster": [
+      "kullanılabilirlik kontrol listesi",
+      "web erişilebilirliği",
+      "web mimarisi"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "eğitim",
+    "type": "broader",
+    "target": "açık eğitim kaynakları",
+    "rationale": "Bağlamda her iki terim de doğrudan öğretim-öğrenme süreçleriyle ilişkilidir; biri eğitim içeriği/kaynağı, diğeri eğitim uygulamasıdır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"Açık eğitim kaynakları\" bir kaynak/belge türüdür; \"eğitim\" bir süreç/alan, \"e-kaynak yönetimi\" ise yönetim alanıdır. Tür-alt tür ilişkisi kurulamaz.",
+    "cluster": [
+      "açık eğitim kaynakları",
+      "intihal eğitimi",
+      "model lisanslar",
+      "çevrim içi eğitim"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "e-kaynak yönetimi",
+    "type": "broader",
+    "target": "model lisanslar",
+    "rationale": "Bağlamda 'model lisanslar' e-kaynaklar ve lisans anlaşmaları çerçevesinde kullanıldığından eğitimden çok e-kaynak yönetimi alanına aittir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"Model lisanslar\" lisans belgesi/şablonu türüdür; \"e-kaynak yönetimi\"nin bir aracı/bileşeni olarak ilişkili olabilir ama onun türü değildir. \"eğitim\" ile de tür ilişkisi yoktur.",
+    "cluster": [
+      "açık eğitim kaynakları",
+      "intihal eğitimi",
+      "model lisanslar",
+      "çevrim içi eğitim"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "eğitim",
+    "type": "broader",
+    "target": "yaşam becerileri programı",
+    "rationale": "Bağlamda her iki terim de eğitimsel etkinlik ve programları ifade eder; her biri eğitimin bir türü ya da uygulama alanıdır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"Yaşam becerileri programı\" bir programdır; \"eğitim\" veya \"eğitim teknolojileri\"nin türü olmaktan çok onlarla ilişkili bir uygulama/etkinliktir.",
+    "cluster": [
+      "uzaktan eğitim",
+      "uzaktan eğitim sistemleri",
+      "uzaktan eğitim teknolojileri",
+      "yaşam becerileri programı"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "konferans etkinlikleri",
+    "type": "broader",
+    "target": "uluslararası deneyim paylaşımı",
+    "rationale": "Bağlamda deneyim paylaşımı etkinlik kapsamında ve çevrimiçi toplantı ortamında gerçekleşen etkinlik/pratikler olarak kullanılmıştır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "“Uluslararası deneyim paylaşımı”, “konferans etkinlikleri”nin bir türü değil; etkinlik kapsamında gerçekleşebilen bir içerik/amaçtır.",
+    "cluster": [
+      "paydaş işbirliği",
+      "uluslararası deneyim paylaşımı",
+      "çevrimiçi toplantılar"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "konferans etkinlikleri",
+    "type": "broader",
+    "target": "çevrimiçi toplantılar",
+    "rationale": "Bağlamda deneyim paylaşımı etkinlik kapsamında ve çevrimiçi toplantı ortamında gerçekleşen etkinlik/pratikler olarak kullanılmıştır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "“Çevrimiçi toplantılar” ile “konferans etkinlikleri” ilişkili olsa da, toplantılar konferans etkinliklerinin zorunlu olarak alt türü değildir; ayrı ama ilişkili etkinlik türleridir.",
+    "cluster": [
+      "paydaş işbirliği",
+      "uluslararası deneyim paylaşımı",
+      "çevrimiçi toplantılar"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "belgeler",
+    "type": "broader",
+    "target": "doküman türleri",
+    "rationale": "\"Doküman türleri\" belge/dokümanların sınıflarını ifade eder; bu nedenle mevcut üst kavramlar içinde en uygun genel kavram \"belgeler\"dir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"doküman türleri\", \"belgeler\"in bir türü değil; belgelerin sınıflandırma boyutu/kategorileridir.",
+    "cluster": [
+      "doküman türleri",
+      "doküman türü tutarlılığı"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "otorite kontrolü",
+    "type": "broader",
+    "target": "otorite kaydı",
+    "rationale": "Bağlamlar bu üç terimin bibliyografik/otorite yapıları ve uygulamaları ekseninde toplandığını gösterir; otorite kaydı ve yazar otorite dizini, otorite kontrolünün bileşeni ya da özel uygulaması olarak okunabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "Otorite kaydı, otorite kontrolünün bir çıktısı/kaydıdır; süreç olan adayın türü değildir. Diğer adaylarla da tür ilişkisi yoktur.",
+    "cluster": [
+      "bilgi doğrulama",
+      "entelektüel kontrol",
+      "otorite kaydı",
+      "otorite kontrolü",
+      "yazar otorite dizini"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "otorite kontrolü",
+    "type": "broader",
+    "target": "yazar otorite dizini",
+    "rationale": "Bağlamlar bu üç terimin bibliyografik/otorite yapıları ve uygulamaları ekseninde toplandığını gösterir; otorite kaydı ve yazar otorite dizini, otorite kontrolünün bileşeni ya da özel uygulaması olarak okunabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "Yazar otorite dizini bir dizin/kaynak türüdür; otorite kontrolünün aracı/ürünü olup onun türü değildir. Diğer adaylarla da uygun tür ilişkisi yoktur.",
+    "cluster": [
+      "bilgi doğrulama",
+      "entelektüel kontrol",
+      "otorite kaydı",
+      "otorite kontrolü",
+      "yazar otorite dizini"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "bilgi toplumu",
+    "type": "broader",
+    "target": "bilginin toplumsallaşması",
+    "rationale": "\"Bilginin toplumsallaşması\" bağlamı, bilginin toplumla bütünleşmesi sürecini ifade eder ve bu kullanımda \"bilgi toplumu\" çerçevesinin bir boyutu olarak okunabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "“Bilginin toplumsallaşması”, “bilgi toplumu”nun bir türü değil; daha çok onunla ilişkili bir süreç veya boyuttur.",
+    "cluster": [
+      "bilgi ekonomisi",
+      "bilgi toplumu",
+      "bilginin toplumsallaşması"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "eğitim",
+    "type": "broader",
+    "target": "öğrenmeyi öğrenme",
+    "rationale": "Her iki kavram da bağlamda sürekli öğrenme ve bireyin öğrenme sürecine etkin katılımını ifade eden eğitimsel yaklaşımlar olarak kullanılmaktadır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"Öğrenmeyi öğrenme\" yaygın olarak bir yetkinlik/üstbilişsel beceri olarak kabul edilir; \"eğitim\" ise bunun ait olduğu alan olup doğrudan tür-üst tür ilişkisi kurmaz.",
+    "cluster": [
+      "yaşam boyu öğrenme",
+      "öğrenme stratejileri",
+      "öğrenmeyi öğrenme"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "beceriler ve yetkinlikler",
+    "type": "broader",
+    "target": "öğrenme stratejileri",
+    "rationale": "Bağlamda öğrenme stratejileri, öğrencilerin kullandığı öğrenme becerileri/uygulamaları olarak geçmektedir; diğer iki kavramla ilişkili olsa da onlarla aynı hiyerarşik düzlemde değildir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"Öğrenme stratejileri\" ne \"eğitim\"in bir türüdür ne de \"beceriler ve yetkinlikler\"in açık bir alt türüdür; daha çok öğrenme sürecinde kullanılan yöntem/araç niteliğindedir.",
+    "cluster": [
+      "yaşam boyu öğrenme",
+      "öğrenme stratejileri",
+      "öğrenmeyi öğrenme"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "tutumlar",
+    "type": "broader",
+    "target": "öğrenci perspektifi",
+    "rationale": "Bağlamda her iki başlık da öğrencilerin bir uygulama ya da deneyime ilişkin öznel görüş ve yönelimlerini ifade eder; bu nedenle 'tutumlar' altında toplanabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "Perspektif, tutumlarla ilişkili olabilir ancak doğrudan tutumların bir türü değildir.",
+    "cluster": [
+      "öğrenci değerlendirmesi",
+      "öğrenci perspektifi",
+      "öğrenci tutumları",
+      "öğretmen ölçekleri"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "veri yönetişimi",
+    "type": "broader",
+    "target": "veri yönetimi politikaları",
+    "rationale": "Bu üç başlık bağlamda veri yönetimi/yönetişimi çerçevesinde geliştirilen politika ve yaklaşımları ifade eder; hepsi veri yönetişiminin alt alanları ya da bileşenleri olarak okunabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "“Veri yönetimi politikaları”, “veri yönetişimi”nin bir politikası/çerçevesi olarak görülebilir; türü veya alt alanı değildir.",
+    "cluster": [
+      "küresel kuruluşlar",
+      "veri yönetimi politikaları",
+      "veri yönetişimi politikaları",
+      "veri yönetişimi yaklaşımları"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "veri yönetişimi",
+    "type": "broader",
+    "target": "veri yönetişimi politikaları",
+    "rationale": "Bu üç başlık bağlamda veri yönetimi/yönetişimi çerçevesinde geliştirilen politika ve yaklaşımları ifade eder; hepsi veri yönetişiminin alt alanları ya da bileşenleri olarak okunabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "“Veri yönetişimi politikaları”, “veri yönetişimi”nin politika boyutudur; karar kuralına göre politika, üst kavram olarak atanmaz.",
+    "cluster": [
+      "küresel kuruluşlar",
+      "veri yönetimi politikaları",
+      "veri yönetişimi politikaları",
+      "veri yönetişimi yaklaşımları"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "veri yönetişimi",
+    "type": "broader",
+    "target": "veri yönetişimi yaklaşımları",
+    "rationale": "Bu üç başlık bağlamda veri yönetimi/yönetişimi çerçevesinde geliştirilen politika ve yaklaşımları ifade eder; hepsi veri yönetişiminin alt alanları ya da bileşenleri olarak okunabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "“Veri yönetişimi yaklaşımları”, “veri yönetişimi”nin yaklaşım/yöntem biçimleridir; türü veya alt alanı olarak değerlendirilmez.",
+    "cluster": [
+      "küresel kuruluşlar",
+      "veri yönetimi politikaları",
+      "veri yönetişimi politikaları",
+      "veri yönetişimi yaklaşımları"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "toplumsal cinsiyet",
+    "type": "broader",
+    "target": "cinsiyet eşitliği planları",
+    "rationale": "Bu iki başlık, bağlamlarında toplumsal cinsiyete bağlı eşitsizlikler ve bunlara yönelik yapısal/kuramsal düzenlemeler ekseninde birleşir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "“Planlar” bir politika/program aracıdır; ne “kadınlar”ın ne de “toplumsal cinsiyet”in türü veya alt alanı değildir.",
+    "cluster": [
+      "cinsiyet eşitliği planları",
+      "kadın algısı",
+      "kadınların deneyimleri",
+      "toplumsal cinsiyet rolleri"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "kadınlar",
+    "type": "broader",
+    "target": "kadın algısı",
+    "rationale": "Her iki başlık da bağlamlarında kadınlara ilişkin algı ve kadınların yaşantı/anlatı temelli deneyimleri etrafında toplanmaktadır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "“Algı” bir bakış açısı/yorumlama biçimidir; “kadınlar”ın türü değildir, “toplumsal cinsiyet” ile de yalnızca ilişkili bir kavramdır.",
+    "cluster": [
+      "cinsiyet eşitliği planları",
+      "kadın algısı",
+      "kadınların deneyimleri",
+      "toplumsal cinsiyet rolleri"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "kadınlar",
+    "type": "broader",
+    "target": "kadınların deneyimleri",
+    "rationale": "Her iki başlık da bağlamlarında kadınlara ilişkin algı ve kadınların yaşantı/anlatı temelli deneyimleri etrafında toplanmaktadır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "“Deneyimler” kadınlara ilişkin yaşantıları ifade eder; “kadınlar”ın türü değil, onlara ait bir yön/özelliktir. “Toplumsal cinsiyet” ile de ancak ilişkisel bağ kurar.",
+    "cluster": [
+      "cinsiyet eşitliği planları",
+      "kadın algısı",
+      "kadınların deneyimleri",
+      "toplumsal cinsiyet rolleri"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "halk kütüphaneleri",
+    "type": "broader",
+    "target": "halk kütüphanesi etkinlikleri",
+    "rationale": "Bağlamda etkinlikler ve çalışanlar doğrudan halk kütüphanelerine ait uygulama ve insan kaynağı unsurlarıdır; her ikisi de halk kütüphaneleriyle IS-A ilişkisi içinde alt alan/öğe olarak okunabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "\"etkinlikler\" ne \"belgeler\"in bir türüdür ne de \"halk kütüphaneleri\"nin bir türüdür; ikincisiyle kurum-etkinlik ilişkisi vardır, tür ilişkisi yoktur.",
+    "cluster": [
+      "halk kütüphaneleri",
+      "halk kütüphanesi bildirgesi",
+      "halk kütüphanesi etkinlikleri",
+      "halk kütüphanesi hizmetleri",
+      "halk kütüphanesi çalışanları"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "halk kütüphaneleri",
+    "type": "broader",
+    "target": "halk kütüphanesi çalışanları",
+    "rationale": "Bağlamda etkinlikler ve çalışanlar doğrudan halk kütüphanelerine ait uygulama ve insan kaynağı unsurlarıdır; her ikisi de halk kütüphaneleriyle IS-A ilişkisi içinde alt alan/öğe olarak okunabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "\"çalışanlar\" ne \"belgeler\"in bir türüdür ne de \"halk kütüphaneleri\"nin bir türüdür; halk kütüphanelerinin personelidir, alt türü değildir.",
+    "cluster": [
+      "halk kütüphaneleri",
+      "halk kütüphanesi bildirgesi",
+      "halk kütüphanesi etkinlikleri",
+      "halk kütüphanesi hizmetleri",
+      "halk kütüphanesi çalışanları"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "yayıncılık",
+    "type": "broader",
+    "target": "sahaflar ve kitapçılar",
+    "rationale": "\"Sahaflar ve kitapçılar\" bağlamda Osmanlı kitap ticareti aktörlerini ifade eder; bu, kütüphane türünden çok yayıncılık/kitap dolaşımı alanına girer.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"Sahaflar ve kitapçılar\" kitap ticaretiyle ilgilidir; ne \"kütüphane personeli\"nin bir türüdür ne de \"yayıncılık\"ın açık bir alt türüdür.",
+    "cluster": [
+      "cumhuriyet dönemi kütüphaneleri",
+      "hafızı kütüb",
+      "sahaflar ve kitapçılar",
+      "vakıf kütüphaneleri"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "doğal dil işleme",
+    "type": "broader",
+    "target": "çeviri sistemleri",
+    "rationale": "Her iki kavram da bağlamda dil teknolojileri kapsamında yer alan hesaplamalı yöntem ve sistemleri ifade etmektedir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "Çeviri sistemleri, bir alanın türü değil o alanda kullanılan araçlar/sistemlerdir; bu nedenle ne dil ve yazı işlemlerinin ne de doğal dil işlemenin alt türü olarak uygun düşer.",
+    "cluster": [
+      "çeviri",
+      "çeviri sistemleri",
+      "çeviri yazı",
+      "üretken dil modelleri"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "doğal dil işleme",
+    "type": "broader",
+    "target": "üretken dil modelleri",
+    "rationale": "Her iki kavram da bağlamda dil teknolojileri kapsamında yer alan hesaplamalı yöntem ve sistemleri ifade etmektedir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "Üretken dil modelleri, doğal dil işleme alanının bir alt alanı değil bu alanda kullanılan model/araç türüdür; dil ve yazı işlemleri için de süreç değil teknoloji/nesne niteliğindedir.",
+    "cluster": [
+      "çeviri",
+      "çeviri sistemleri",
+      "çeviri yazı",
+      "üretken dil modelleri"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "belgeler",
+    "type": "broader",
+    "target": "kütüphane kaynakları",
+    "rationale": "\"Kütüphane kaynakları\" bağlamda seçilen bilgi kaynaklarını ifade eder; bunlar belge/enformasyon kaynağı türleri olarak değerlendirilebilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"Kütüphane kaynakları\" ne \"belgeler\"in açık bir türü olarak verilmiştir ne de \"stratejik yönetim\"in bir alt alanıdır; bağlamda seçim süreci anılsa da kavramın kendisi süreç değil kaynaktır.",
+    "cluster": [
+      "kütüphane kararları",
+      "kütüphane kaynakları"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "çocuk yayınları",
+    "type": "broader",
+    "target": "dijital çocuk kitaplığı",
+    "rationale": "Bağlamdaki kullanım, çocuk kitaplarını dijital ortamda erişime sunan bir yayın koleksiyonunu ifade eder; bu nedenle kavram çocuk yayınları kapsamında yer alır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "“Dijital çocuk kitaplığı” bir koleksiyon/kurumsal kaynak türüdür; “okuma etkileşimi” bir süreçtir, “çocuk yayınları” ise yayın türlerini ifade eder. Tür-alt tür ilişkisi kurulamaz.",
+    "cluster": [
+      "dijital çocuk kitaplığı",
+      "ebeveyn bebek kitap etkileşimi",
+      "çocuk e kitapları",
+      "çocuk kitapları"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "okuma etkileşimi",
+    "type": "broader",
+    "target": "e kitap uygulamaları",
+    "rationale": "Bağlamda her iki başlık da kullanıcıların e-kitaplara erişimi ve okuma deneyimi/kullanımı ekseninde birleşmektedir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"e kitap uygulamaları\" ne doğrudan bir yönetim alt alanı ne de bir okuma etkileşimi türüdür; daha çok erişimi sağlayan araç/uygulama niteliğindedir.",
+    "cluster": [
+      "e kitap okuma",
+      "e kitap sağlama",
+      "e kitap uygulamaları"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "kütüphane afetleri",
+    "type": "broader",
+    "target": "kitap kıyımı",
+    "rationale": "\"Kitap kıyımı\", bağlamdaki kitap ve kütüphane yıkımı vurgusuyla kültürel miras ve koleksiyonlara yönelik yıkım/zarar olgusunu ifade eder; bu nedenle afet ve yıkım ekseninde ayrı bir temadır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"kitap kıyımı\", ne \"kütüphane afetleri\"nin açık bir türüdür ne de \"yayıncılık\"ın alt alanıdır; ilkine yalnızca ilişkili olabilir, ikincisiyle ise kardeş/ilişkili düzeydedir.",
+    "cluster": [
+      "kitap kıyımı",
+      "kitap tarihi",
+      "kitap ticareti"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "yayıncılık",
+    "type": "broader",
+    "target": "kitap ticareti",
+    "rationale": "\"Kitap ticareti\", sahaflar ve kitapçılar bağlamında kitabın dolaşımı ve satışına ilişkin bir yayıncılık etkinliğidir; bu tema yıkım olgusundan farklıdır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"kitap ticareti\", \"yayıncılık\" ile ilişkili olsa da onun bir türü değildir; dağıtım/ticaret boyutunu ifade eder. \"kütüphane afetleri\" ile de tür-alt tür ilişkisi yoktur.",
+    "cluster": [
+      "kitap kıyımı",
+      "kitap tarihi",
+      "kitap ticareti"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "kültürel bellek çalışmaları",
+    "type": "broader",
+    "target": "kolektif hafıza",
+    "rationale": "Bağlamda her iki terim de kolektif/kültürel belleğin korunması ekseninde aynı araştırma alanına işaret eder; 'kolektif hafıza', 'kültürel bellek çalışmaları'nın temel kavramlarından biridir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "\"kolektif hafıza\" bir araştırma alanı olan \"kültürel bellek çalışmaları\"nın konusu/nesnesidir, alt alanı değildir; \"müzecilik\" ile de tür-alt tür ilişkisi yoktur.",
+    "cluster": [
+      "görsel kültür mirası",
+      "kolektif hafıza",
+      "kültürel bellek çalışmaları"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "müzecilik",
+    "type": "broader",
+    "target": "görsel kültür mirası",
+    "rationale": "Bağlamda terim, karikatür arşivleri üzerinden korunması gereken bir miras nesnesi/alanı olarak kullanılmıştır; bu kullanım bellek çalışmaları değil, mirasın korunması ve kürasyonu eksenine yakındır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"görsel kültür mirası\" ne \"kültürel bellek çalışmaları\"nın bir türü/alt alanıdır ne de \"müzecilik\"in; ilkiyle konu bakımından ilişkili, ikincisiyle ise uygulama bağlamında bağlantılıdır.",
+    "cluster": [
+      "görsel kültür mirası",
+      "kolektif hafıza",
+      "kültürel bellek çalışmaları"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "müzecilik",
+    "type": "broader",
+    "target": "kültürel miras koleksiyonları",
+    "rationale": "Bağlamda koleksiyonlar kültürel miras nesneleri ve veri olarak ele alınsa da IS-A açısından bu başlık en uygun biçimde kültürel miras koleksiyonları alanını kapsayan müzecilik altında toplanabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "“Kültürel miras koleksiyonları” bir koleksiyon/varlık kümesini ifade eder; “müzecilik” ise bir alan/disiplindir. Üye, adayın türü ya da alt alanı değildir.",
+    "cluster": [
+      "kültür verisi yönetimi",
+      "kültürel miras koleksiyonları",
+      "kültürel mirasa erişim"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "kültür yönetimi",
+    "type": "broader",
+    "target": "kültür kurumları",
+    "rationale": "Bağlamda kültür politikasının kurumlar aracılığıyla yürütülmesi ve çok boyutlu etkinliklerin kurumsal olarak programlanması, bu üç kavramı kültürel faaliyetlerin yönetsel/örgütsel çerçevesinde birleştirir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"kültür kurumları\", \"kültür yönetimi\"nin bir türü değil; yönetilen/ilişkili kurumsal yapılardır. \"tarih\" ile de yalnızca ilişkili olup onun alt türü değildir.",
+    "cluster": [
+      "kültür kurumları",
+      "kültür politikası",
+      "kültür tarihi",
+      "kültürel programlama"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "kültür yönetimi",
+    "type": "broader",
+    "target": "kültür politikası",
+    "rationale": "Bağlamda kültür politikasının kurumlar aracılığıyla yürütülmesi ve çok boyutlu etkinliklerin kurumsal olarak programlanması, bu üç kavramı kültürel faaliyetlerin yönetsel/örgütsel çerçevesinde birleştirir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"kültür politikası\", \"kültür yönetimi\"nin bir türü değil, onunla ilişkili bir politika alanıdır; kural gereği politika olarak seçilmez. \"tarih\"in de alt türü değildir.",
+    "cluster": [
+      "kültür kurumları",
+      "kültür politikası",
+      "kültür tarihi",
+      "kültürel programlama"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "kültür yönetimi",
+    "type": "broader",
+    "target": "kültürel programlama",
+    "rationale": "Bağlamda kültür politikasının kurumlar aracılığıyla yürütülmesi ve çok boyutlu etkinliklerin kurumsal olarak programlanması, bu üç kavramı kültürel faaliyetlerin yönetsel/örgütsel çerçevesinde birleştirir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"kültürel programlama\", \"kültür yönetimi\" kapsamında bir yöntem/uygulama alanı olarak görülebilir; ancak bir türü olduğu açık değildir ve kural gereği yöntem/program niteliğindeki kavramlar seçilmez. \"tarih\"in de alt türü değildir.",
+    "cluster": [
+      "kültür kurumları",
+      "kültür politikası",
+      "kültür tarihi",
+      "kültürel programlama"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "tutumlar",
+    "type": "broader",
+    "target": "okuma algısı",
+    "rationale": "\"Okuma algısı\" bağlamda okuma kavramına yönelik bireysel algı ve değerlendirmeleri ifade eder; bu, tutumlar teması altında yer alır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"okuma algısı\", \"tutumlar\"ın türü değil; algı, tutumla ilişkili olsa da ayrı bir kavramdır ve kural gereği algı niteliğindeki üyeler üst kavram olarak atanmaz.",
+    "cluster": [
+      "okuma algısı",
+      "okuma amacı"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "engelli bireyler",
+    "type": "broader",
+    "target": "engelliler için erişim",
+    "rationale": "\"Engelliler için erişim\", bağlamdaki kütüphane ve dijital kültürel mirasa erişim odağıyla engelli bireylere yönelik bir uygulama/alt konudur; ancak \"engellilik ve kütüphanecilik\" aynı türden bir kullanıcı grubu değil, hizmet alanı bağlamıdır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "'Engelliler için erişim' ne 'engelli bireyler'in bir türüdür ne de 'engellilik ve kütüphanecilik'in alt alanı olarak yeterince örtüşür; daha çok ilişkili bir hizmet/konudur.",
+    "cluster": [
+      "engelli bireyler",
+      "engelliler için erişim",
+      "engellilik ve kütüphanecilik",
+      "fiziksel engelli öğrenciler"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "meslek etiği",
+    "type": "broader",
+    "target": "etik farkındalığı",
+    "rationale": "Bağlamda her iki kavram da doğrudan meslek etiği ve etik ilkeler ekseninde kullanılmıştır; ancak biri farkındalık, diğeri ilke olduğundan aralarındaki ilişki hiyerarşik değil, ortak üst kavram düzeyindedir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "“Etik farkındalığı”, “meslek etiği”nin bir türü/alt alanı değil; ona ilişkin farkındalık/algı düzeyidir.",
+    "cluster": [
+      "etik farkındalığı",
+      "mesleki etik ilkeleri",
+      "mesleki savunuculuk"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "meslek etiği",
+    "type": "broader",
+    "target": "mesleki etik ilkeleri",
+    "rationale": "Bağlamda her iki kavram da doğrudan meslek etiği ve etik ilkeler ekseninde kullanılmıştır; ancak biri farkındalık, diğeri ilke olduğundan aralarındaki ilişki hiyerarşik değil, ortak üst kavram düzeyindedir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "“Mesleki etik ilkeleri”, “meslek etiği”nin bir türü değil; onun ilkeleri/bileşenleridir.",
+    "cluster": [
+      "etik farkındalığı",
+      "mesleki etik ilkeleri",
+      "mesleki savunuculuk"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "eğitim",
+    "type": "broader",
+    "target": "eğitim politikaları",
+    "rationale": "\"Eğitim politikaları\", eğitim sistemini düzenleyen karar ve yönelimleri ifade eder ve doğrudan eğitim alanının bir alt konusudur.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"Eğitim politikaları\", \"eğitim\"in bir türü değil; eğitimi düzenleyen politika/yönetişim boyutudur. Karar kuralına göre politika niteliğindeki kavramlar üst kavram olarak atanmaz.",
+    "cluster": [
+      "eğitim politikaları",
+      "hibrit eğitimde eşitsizlik"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "eğitim",
+    "type": "broader",
+    "target": "hibrit eğitimde eşitsizlik",
+    "rationale": "\"Hibrit eğitimde eşitsizlik\", hibrit öğrenme bağlamındaki dijital eşitsizlikleri ifade eder ve eğitim alanı içinde ele alınan bir sorundur.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"Hibrit eğitimde eşitsizlik\", \"eğitim\"in bir türü değil; hibrit eğitim bağlamında ortaya çıkan eşitsizlik olgusudur. Yalnızca eğitimle ilişkili bir durum/aspekt olduğundan üst kavram atanmaz.",
+    "cluster": [
+      "eğitim politikaları",
+      "hibrit eğitimde eşitsizlik"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "eğitim",
+    "type": "broader",
+    "target": "kirkpatrick modeli",
+    "rationale": "Kirkpatrick modeli bağlamda dört aşamalı bir değerlendirme çerçevesi olarak kullanılmıştır ve yerleşik olarak eğitim değerlendirmesi alanına aittir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "Kirkpatrick modeli bir değerlendirme/analiz çerçevesi veya modelidir; konu analizinin ya da eğitimin bir türü değil, onlarla ilişkili bir araç/yaklaşımdır.",
+    "cluster": [
+      "film çözümlemesi",
+      "iktidar analizi",
+      "kirkpatrick modeli",
+      "söylem çözümlemesi"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "araştırma türleri",
+    "type": "broader",
+    "target": "kavramsal yaklaşım",
+    "rationale": "\"Kavramsal yaklaşım\" bağlamda bir çalışmanın yöntemsel/kuramsal sunum biçimini ifade eder ve araştırma türleri altında yer alabilir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "“Kavramsal yaklaşım” bir araştırma türü değildir; daha çok bir yaklaşım/çerçevedir. “Siyasal ideolojiler” ile de tür-alt tür ilişkisi yoktur.",
+    "cluster": [
+      "kavramsal yaklaşım",
+      "transhümanizm"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "siyasal ideolojiler",
+    "type": "broader",
+    "target": "transhümanizm",
+    "rationale": "\"Transhümanizm\" bağlamda ele alınan düşünsel/ideolojik bir akımdır ve siyasal ideolojiler listelenmiş üst kavramı içinde en uygun biçimde konumlanır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "“Transhümanizm” bağlamda bir düşünce/akım olarak geçmektedir; “araştırma türleri”nin bir türü değildir. “Siyasal ideolojiler” ile de verilen bağlamdan güvenli bir tür-alt tür ilişkisi kurulamaz.",
+    "cluster": [
+      "kavramsal yaklaşım",
+      "transhümanizm"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "yayıncılık",
+    "type": "broader",
+    "target": "sahaflık geleneği",
+    "rationale": "Bağlamda matbaacılık ve sahaflık, Osmanlı yazılı kültüründe kitabın üretimi ve dolaşımıyla ilgili yayıncılık alanı uygulamaları olarak birleşir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "Sahaflık geleneği ne belge türüdür ne de yayıncılığın açık bir alt alanıdır; daha çok kitap ticareti/kültürel pratikle ilgilidir.",
+    "cluster": [
+      "osmanlı arşivleri",
+      "osmanlı kütüphaneciliği",
+      "osmanlı matbaacılığı",
+      "osmanlı süreli yayınları",
+      "sahaflık geleneği"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "bilgi gereksinimleri",
+    "type": "broader",
+    "target": "kronik bilgi yoksulluğu",
+    "rationale": "Her iki kavram da bağlamda bilgi eksikliği ve bilgiye erişim/giderim durumlarını ifade eder; biri geçici ihtiyaç, diğeri süreğen yoksunluk olarak bilgi gereksinimi ekseninde toplanır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"Kronik bilgi yoksulluğu\", bir bilgi eksikliği/yoksunluğu durumudur; \"bilgi gereksinimleri\"nin türü değil, onunla ilişkili ama farklı bir kavramdır.",
+    "cluster": [
+      "geçici bilgi ihtiyacı",
+      "kronik bilgi yoksulluğu",
+      "unutulma hakkı farkındalığı"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "tutumlar",
+    "type": "broader",
+    "target": "haber tanımlama",
+    "rationale": "Bağlamda haberin nasıl algılandığı ve tanımlandığı, kullanıcıların habere ilişkin kavramsallaştırma ve değerlendirme biçimlerini ifade eder; bu kullanım davranıştan çok tutumsal/bilişsel bir düzeydedir.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "'Haber tanımlama', 'haber kullanıcıları'nın bir türü değildir; 'haber tüketimi' ile kardeş/ilişkili bir süreçtir; 'tutumlar' ise bunu kapsayan uygun bir üst kavram değildir.",
+    "cluster": [
+      "haber kullanıcıları",
+      "haber tanımlama",
+      "haber tüketimi"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "çevrimiçi mahremiyet",
+    "type": "broader",
+    "target": "çevrimiçi mahremiyet bilgisi",
+    "rationale": "Bağlamlarda bilgi ve farkındalık, çevrimiçi mahremiyet alanına ilişkin alt boyutlar olarak kullanıldığından bu üçlü tek bir hiyerarşik tema oluşturur.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "“çevrimiçi mahremiyet bilgisi”, “çevrimiçi mahremiyet”in bir türü değil; ona ilişkin bilgi/bilinç düzeyidir.",
+    "cluster": [
+      "çevrimiçi güvenlik",
+      "çevrimiçi mahremiyet",
+      "çevrimiçi mahremiyet bilgisi",
+      "çevrimiçi mahremiyet farkındalığı"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "çevrimiçi mahremiyet",
+    "type": "broader",
+    "target": "çevrimiçi mahremiyet farkındalığı",
+    "rationale": "Bağlamlarda bilgi ve farkındalık, çevrimiçi mahremiyet alanına ilişkin alt boyutlar olarak kullanıldığından bu üçlü tek bir hiyerarşik tema oluşturur.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "“çevrimiçi mahremiyet farkındalığı”, “çevrimiçi mahremiyet”in bir türü değil; ona ilişkin farkındalık/algı düzeyidir.",
+    "cluster": [
+      "çevrimiçi güvenlik",
+      "çevrimiçi mahremiyet",
+      "çevrimiçi mahremiyet bilgisi",
+      "çevrimiçi mahremiyet farkındalığı"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "kişisel verilerin korunması",
+    "type": "broader",
+    "target": "kişisel veri farkındalığı",
+    "rationale": "Bağlamda farkındalık, doğrudan kişisel verilerin korunması konusunda bilgi sahibi olmayı ifade eder; bu nedenle biri konuya ilişkin bilişsel/uygulamalı alt boyut, diğeri ise daha genel koruma kavramıdır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "Kişisel veri farkındalığı, kişisel verilerin korunmasının bir yönü/algısıdır; türü veya alt alanı değildir.",
+    "cluster": [
+      "kişisel hakların korunması",
+      "kişisel veri farkındalığı",
+      "kişisel verilerin korunması"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "örgüt kültürü",
+    "type": "broader",
+    "target": "örgüt kültürü beklentileri",
+    "rationale": "\"Örgüt kültürü beklentileri\", bağlamda doğrudan örgüt kültürüne yönelik beklentileri ifade eder ve \"örgüt kültürü\"nün özel bir görünümüdür.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "llm_existing_label",
+    "ikinci_tur_gerekce": "Beklentiler, örgüt kültürünün bir türü değil; ona ilişkin beklenti/algı boyutudur.",
+    "cluster": [
+      "iş yeri örgüt kültürü",
+      "örgüt kültürü",
+      "örgüt kültürü beklentileri",
+      "örgütsel davranış"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "görsel arşiv koleksiyonları",
+    "type": "broader",
+    "target": "savaş arşivleri",
+    "rationale": "Her iki başlık da bağlamda savaşın arşivlenmesi ve arşiv koleksiyonları/oluşturulması ekseninde kullanılmıştır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"savaş arşivleri\" konu/işlev temelli bir arşiv türüdür; \"görsel arşiv koleksiyonları\" ise ortam/içerik türüne göre daha özel ve farklı bir kavramdır. Tür-alt tür ilişkisi kurulamaz.",
+    "cluster": [
+      "savaş arşivleri",
+      "savaş materyali",
+      "savaş psikolojisi",
+      "savaşı arşivleme"
+    ],
+    "theme_count": "multiple"
+  },
+  {
+    "source": "görsel arşiv koleksiyonları",
+    "type": "broader",
+    "target": "savaşı arşivleme",
+    "rationale": "Her iki başlık da bağlamda savaşın arşivlenmesi ve arşiv koleksiyonları/oluşturulması ekseninde kullanılmıştır.",
+    "confidence": "rejected_after_recheck",
+    "ilk_confidence": "rejected_multi_theme",
+    "ikinci_tur_gerekce": "\"savaşı arşivleme\" bir süreç/etkinliktir; \"görsel arşiv koleksiyonları\" ise koleksiyon türüdür. Süreç ile koleksiyon arasında üst kavram ilişkisi uygun değildir.",
+    "cluster": [
+      "savaş arşivleri",
+      "savaş materyali",
+      "savaş psikolojisi",
+      "savaşı arşivleme"
+    ],
+    "theme_count": "multiple"
+  }
+]

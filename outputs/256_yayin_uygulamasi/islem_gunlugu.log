@@ -1,0 +1,707 @@
+2026-10-24 20:29:49,453 - ontology_pipeline - INFO - Starting unique label extraction...
+2026-10-24 20:29:49,464 - ontology_pipeline - INFO - Konu çıkarımı çıktısı yedeklendi: outputs/mayisv3/makale_konulari.json -> outputs/mayisv3/makale_konulari_ham.json
+2026-10-24 20:29:49,473 - ontology_pipeline - INFO - Loaded 256 articles from outputs/mayisv3/makale_konulari_ham.json
+2026-10-24 20:29:49,527 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/makale_konulari.json
+2026-10-24 20:29:49,530 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/varyant_eslemesi.json
+2026-10-24 20:29:49,530 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/varyant_incelemesi.json
+2026-10-24 20:29:49,530 - ontology_pipeline - INFO - Varyant birleştirme: 9 varyant, 9 grup (kurallar: {'K5a': 5, 'K4': 2, 'K3': 1, 'K1': 1}); inceleme: 1 grup
+2026-10-24 20:29:49,530 - ontology_pipeline - INFO -   varyant [K5a]: 'anı yazıları' -> 'anı yazısı'
+2026-10-24 20:29:49,530 - ontology_pipeline - INFO -   varyant [K5a]: 'açılış konuşmaları' -> 'açılış konuşması'
+2026-10-24 20:29:49,530 - ontology_pipeline - INFO -   varyant [K4]: 'bilgi belge yönetimi' -> 'bilgi ve belge yönetimi'
+2026-10-24 20:29:49,530 - ontology_pipeline - INFO -   varyant [K4]: 'bilgi iletişim teknolojileri' -> 'bilgi ve iletişim teknolojileri'
+2026-10-24 20:29:49,530 - ontology_pipeline - INFO -   varyant [K5a]: 'il halk kütüphanesi' -> 'il halk kütüphaneleri'
+2026-10-24 20:29:49,530 - ontology_pipeline - INFO -   varyant [K5a]: 'kitap tanıtımları' -> 'kitap tanıtımı'
+2026-10-24 20:29:49,530 - ontology_pipeline - INFO -   varyant [K3]: 'kütüphanecilik ve bilgibilim' -> 'kütüphanecilik ve bilgi bilim'
+2026-10-24 20:29:49,530 - ontology_pipeline - INFO -   varyant [K1]: 'yapay zeka uygulamaları' -> 'yapay zekâ uygulamaları'
+2026-10-24 20:29:49,530 - ontology_pipeline - INFO -   varyant [K5a]: 'çocuk kütüphanesi' -> 'çocuk kütüphaneleri'
+2026-10-24 20:29:49,530 - ontology_pipeline - INFO - Varyant uygulaması: {'topics_renamed': 14, 'topics_merged_in_article': 0, 'candidates_renamed': 21, 'suggestions_renamed': 9, 'suggestions_dropped_self': 0}
+2026-10-24 20:29:49,531 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/tekil_konu_basliklari.json
+2026-10-24 20:29:49,531 - ontology_pipeline - INFO - Saved 709 unique labels to outputs/mayisv3/tekil_konu_basliklari.json
+2026-10-24 20:29:49,532 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/tekil_konu_basliklari_detayi.json
+2026-10-24 20:29:49,532 - ontology_pipeline - INFO - Saved detailed results to outputs/mayisv3/tekil_konu_basliklari_detayi.json
+2026-10-24 20:29:49,532 - ontology_pipeline - INFO - Saved report to outputs/mayisv3/tekil_konu_basliklari_raporu.txt
+2026-10-24 20:29:50,168 - ontology_pipeline - INFO - Starting data integration process...
+2026-10-24 20:29:50,175 - ontology_pipeline - INFO - Loaded 256 rows from main CSV
+2026-10-24 20:29:50,185 - ontology_pipeline - INFO - Loaded 256 article topics
+2026-10-24 20:29:50,189 - ontology_pipeline - INFO - Merged data: 256 articles
+2026-10-24 20:29:50,202 - ontology_pipeline - WARNING - Article 1180073 has no authors
+2026-10-24 20:29:50,202 - ontology_pipeline - WARNING - Article 1180594 has no authors
+2026-10-24 20:29:50,205 - ontology_pipeline - INFO - Successfully processed 254 articles
+2026-10-24 20:29:50,205 - ontology_pipeline - WARNING - Failed to process 2 articles
+2026-10-24 20:29:50,206 - ontology_pipeline - INFO - Data saved to veri_birlestirme_hatalari.json
+2026-10-24 20:29:50,214 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/nihai_veri_seti.json
+2026-10-24 20:29:50,214 - ontology_pipeline - INFO - Saved integrated data to outputs/mayisv3/nihai_veri_seti.json
+2026-10-24 20:29:50,214 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/nihai_veri_seti_istatistikler.json
+2026-10-24 20:29:50,214 - ontology_pipeline - INFO - Saved statistics to outputs/mayisv3/nihai_veri_seti_istatistikler.json
+2026-10-24 20:29:52,861 - ontology_pipeline - INFO - 🔵 Provider: OpenAI | Model: gpt-5.4
+2026-10-24 20:29:52,861 - ontology_pipeline - INFO - Starting ontology relationship extraction...
+2026-10-24 20:29:52,861 - ontology_pipeline - INFO - 🔵 API Configuration: Provider=OpenAI | Model=gpt-5.4
+2026-10-24 20:29:52,861 - ontology_pipeline - INFO - Loaded 709 unique labels
+2026-10-24 20:29:52,872 - ontology_pipeline - INFO - Loaded evidences for 709 labels
+2026-10-24 20:29:52,882 - ontology_pipeline - INFO - Loaded 270 unique hierarchy priors (threshold>=0.7) from 256 articles
+2026-10-24 20:29:52,883 - ontology_pipeline - INFO - Initializing sentence transformer model...
+2026-10-24 20:29:58,294 - ontology_pipeline - INFO - Creating embeddings for labels...
+2026-10-24 20:30:00,078 - ontology_pipeline - INFO - Created embeddings with shape: (709, 768)
+2026-10-24 20:30:00,078 - ontology_pipeline - INFO - Nudge skipped (weight=0); 270 priors not applied
+2026-10-24 20:30:00,078 - ontology_pipeline - INFO - Performing KMeans clustering with 70 clusters...
+2026-10-24 20:30:00,660 - ontology_pipeline - INFO - Created 69 clusters with 2+ items
+2026-10-24 20:30:00,661 - ontology_pipeline - INFO - Extracting relationships for 69 clusters...
+2026-10-24 20:31:07,416 - ontology_pipeline - WARNING - Conflicting hierarchical+related pair: lisans anlaşmaları <-> ulusal lisans ilkeleri
+2026-10-24 20:31:07,418 - ontology_pipeline - WARNING - Conflicting hierarchical+related pair: lisans anlaşmaları <-> ulusal lisans ilkeleri
+2026-10-24 20:31:17,588 - ontology_pipeline - WARNING - Conflicting hierarchical+related pair: bilimsel yazı <-> araştırma makalesi
+2026-10-24 20:31:17,588 - ontology_pipeline - WARNING - Conflicting hierarchical+related pair: bilimsel yazı <-> tez yazımı
+2026-10-24 20:31:17,589 - ontology_pipeline - WARNING - Conflicting hierarchical+related pair: bilimsel yazı <-> araştırma makalesi
+2026-10-24 20:31:17,589 - ontology_pipeline - WARNING - Conflicting hierarchical+related pair: bilimsel yazı <-> tez yazımı
+2026-10-24 20:34:46,519 - ontology_pipeline - WARNING - Relationship references unknown label: çocuk kitapları -> çocuk şiir kitapları
+2026-10-24 20:36:59,813 - ontology_pipeline - INFO - Doğrulama (iliski_cikarimi): 74 benzersiz çift, 4 LLM çağrısı (paket=20)
+2026-10-24 20:37:39,651 - ontology_pipeline - INFO - Ters teyidi (iliski_cikarimi): 2 benzersiz çift, 1 LLM çağrısı (paket=20)
+2026-10-24 20:37:42,725 - ontology_pipeline - INFO - Doğrulama sonucu (iliski_cikarimi): {'related': 51, 'broader': 18, 'ters': 1, 'yok': 4} | teyit: {'ters:onay': 1, 'ters:ret': 1}
+2026-10-24 20:37:42,732 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/hiyerarsi_dogrulama_iliski_cikarimi.json
+2026-10-24 20:37:42,732 - ontology_pipeline - INFO - Prior injection: 270 priors loaded, 18 added (LLM-verified: {'broader': 18}), 185 skipped (label not in pool), 12 skipped (already exists), 0 skipped (would create cycle)
+2026-10-24 20:37:42,733 - ontology_pipeline - INFO - Injected 18 hierarchy priors that LLM missed
+2026-10-24 20:37:42,733 - ontology_pipeline - INFO - Extracted 578 unique relationships
+2026-10-24 20:37:42,750 - ontology_pipeline - INFO - Eşanlamlı taraması: cosine>=0.85 137 çift; 137 aday LLM'e gönderiliyor (üst sınır 300) | dağılım {'cift_cos_ge_0.80': 303, 'cift_cos_ge_0.85': 137, 'cift_cos_ge_0.90': 46, 'cift_cos_ge_0.95': 1}
+2026-10-24 20:37:42,750 - ontology_pipeline - INFO - Doğrulama (esanlamli_taramasi): 137 benzersiz çift, 7 LLM çağrısı (paket=20)
+2026-10-24 20:38:53,821 - ontology_pipeline - INFO - Ters teyidi (esanlamli_taramasi): 2 benzersiz çift, 1 LLM çağrısı (paket=20)
+2026-10-24 20:38:56,647 - ontology_pipeline - INFO - Eş anlamlılık teyidi (esanlamli_taramasi): 5 benzersiz çift, 1 LLM çağrısı (paket=20)
+2026-10-24 20:39:02,896 - ontology_pipeline - INFO - Doğrulama sonucu (esanlamli_taramasi): {'related': 88, 'broader': 37, 'yok': 8, 'es_anlamli': 3, 'ters': 1} | teyit: {'es_anlamli:ret': 2, 'es_anlamli:onay': 3, 'ters:onay': 1, 'ters:ret': 1}
+2026-10-24 20:39:02,903 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/hiyerarsi_dogrulama_esanlamli.json
+2026-10-24 20:39:02,915 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/ontoloji_iliskileri.json
+2026-10-24 20:39:02,915 - ontology_pipeline - INFO - Saved ontology data to outputs/mayisv3/ontoloji_iliskileri.json
+2026-10-24 20:39:02,916 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/ontoloji_iliskileri_istatistikler.json
+2026-10-24 20:39:02,916 - ontology_pipeline - INFO - Saved statistics to outputs/mayisv3/ontoloji_iliskileri_istatistikler.json
+2026-10-24 20:39:02,921 - ontology_pipeline - INFO - Run manifest saved to outputs/mayisv3/iliski_cikarimi_kunyesi.json
+2026-10-24 20:39:07,331 - ontology_pipeline - INFO - 🔵 Provider: OpenAI | Model: gpt-5.4
+2026-10-24 20:39:07,331 - ontology_pipeline - INFO - Starting upper concept clustering (Yol B)...
+2026-10-24 20:39:07,343 - ontology_pipeline - INFO - Loaded 256 articles and 709 unique labels
+2026-10-24 20:39:07,344 - ontology_pipeline - INFO - Upper concept selection (N≥2): 85 candidates, 47 kept (in label pool), 38 skipped (MMR-excluded, not added)
+2026-10-24 20:39:07,344 - ontology_pipeline - INFO - Initializing sentence transformer model...
+2026-10-24 20:39:13,802 - ontology_pipeline - INFO - Created embeddings with shape: (709, 768)
+2026-10-24 20:39:36,971 - ontology_pipeline - INFO - Upper-upper LLM: 56 raw → 56 validated (broader=28, related=28)
+2026-10-24 20:39:36,990 - ontology_pipeline - INFO - Doğrulama (ust_konu_iliskilendirme): 462 benzersiz çift, 24 LLM çağrısı (paket=20)
+2026-10-24 20:43:36,569 - ontology_pipeline - INFO - Eş anlamlılık teyidi (ust_konu_iliskilendirme): 2 benzersiz çift, 1 LLM çağrısı (paket=20)
+2026-10-24 20:43:41,064 - ontology_pipeline - INFO - Doğrulama sonucu (ust_konu_iliskilendirme): {'related': 309, 'yok': 86, 'broader': 65, 'es_anlamli': 2} | teyit: {'es_anlamli:onay': 2}
+2026-10-24 20:43:41,079 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/hiyerarsi_dogrulama_ust_konu.json
+2026-10-24 20:43:41,080 - ontology_pipeline - INFO - Alt→üst links (LLM-verified): 662 alt-only labels, 462 candidates (top-3, cos>=0.6), applied={'broader': 58}, 50 skipped (already broader), 426 labels without candidate
+2026-10-24 20:43:41,089 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/ontoloji_iliskileri.json
+2026-10-24 20:43:41,090 - ontology_pipeline - INFO - Merged into outputs/mayisv3/ontoloji_iliskileri.json: 687 total relationships (broader=226, related=461)
+2026-10-24 20:43:41,091 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/ust_konular.json
+2026-10-24 20:43:41,091 - ontology_pipeline - INFO - Saved upper concept manifest: outputs/mayisv3/ust_konular.json
+2026-10-24 20:43:41,096 - ontology_pipeline - INFO - Run manifest saved to outputs/mayisv3/ust_konu_iliskilendirme_kunyesi.json
+2026-10-24 20:43:42,665 - ontology_pipeline - INFO - hiyerarsi_disi_ust_konular başlıyor (input=outputs/mayisv3/ontoloji_iliskileri.json, llm=True)
+2026-10-24 20:43:42,676 - ontology_pipeline - INFO - Evidence yüklendi: 709 etiket (outputs/mayisv3/makale_konulari.json)
+2026-10-24 20:43:42,676 - ontology_pipeline - INFO - Evidence kapsamı: 561/561 related-graf düğümü
+2026-10-24 20:43:42,677 - ontology_pipeline - INFO - related-only graf: 561 düğüm, 442 kenar | ham bağlı bileşen: 153
+2026-10-24 20:43:42,682 - ontology_pipeline - INFO - 188 alt-küme bulundu (yoğunluk-aware)
+2026-10-24 20:43:42,683 - ontology_pipeline - INFO - İyileştirme ayarları: shared_ancestor_fix=True, existing_parent_mode=llm, dedupe_new_uppers=True, second_layer=True, step6_orphans_only=True
+2026-10-24 20:43:42,684 - ontology_pipeline - INFO - Öksüz filtresi açık: related grafındaki 561 etiketin 415'i öksüz (yalnız bunlara üst kavram atanır; 37'i çocuklu kök)
+2026-10-24 20:43:42,709 - ontology_pipeline - INFO - 🔵 hiyerarsi_disi_ust_konular | Provider: OpenAI | Model: gpt-5.4
+2026-10-24 20:43:54,109 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'beceriler ve yetkinlikler' -> broader of '21. yüzyıl becerileri'
+2026-10-24 20:43:54,109 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'beceriler ve yetkinlikler' -> broader of 'dijital yetkinlik düzeyi'
+2026-10-24 20:44:03,453 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'beceriler ve yetkinlikler' <- 'dijital okuryazarlık becerisi' (ilk öneri: ['beceriler ve yetkinlikler'])
+2026-10-24 20:44:03,519 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'eğitim' <- 'dijital okuryazarlık eğitimi' (ilk öneri: ['eğitim'])
+2026-10-24 20:44:17,959 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'eğitim' <- 'yüksek lisans tezleri' (ilk öneri: ['eğitim'])
+2026-10-24 20:44:34,814 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'yayıncılık' <- 'süreli yayıncılık' (ilk öneri: ['yayıncılık'])
+2026-10-24 20:44:34,858 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'tarih' <- 'yayıncılık tarihi' (ilk öneri: ['tarih'])
+2026-10-24 20:44:45,472 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'kütüphanecilik mesleği' <- 'kütüphane müfettişliği' (ilk öneri: ['kütüphanecilik mesleği'])
+2026-10-24 20:44:57,907 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'eğitim' -> broader of 'aile eğitimi'
+2026-10-24 20:44:57,908 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'eğitim' -> broader of 'ebeveyn bebek etkileşimi'
+2026-10-24 20:45:04,342 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'eğitim' <- 'erken çocukluk eğitimi' (ilk öneri: ['eğitim'])
+2026-10-24 20:45:07,930 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'beceriler ve yetkinlikler' -> broader of 'erken çocukluk yaşam becerileri'
+2026-10-24 20:45:32,675 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'tutumlar' -> broader of 'akademisyen tutumları'
+2026-10-24 20:45:42,232 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'tarih' -> broader of 'kütüphane haftası tarihi'
+2026-10-24 20:46:06,719 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'kütüphane afetleri' -> broader of 'kütüphane talanı'
+2026-10-24 20:46:06,720 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'kütüphane afetleri' -> broader of 'kütüphane tasfiyesi'
+2026-10-24 20:46:06,720 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'kütüphane afetleri' -> broader of 'kütüphane yangınları'
+2026-10-24 20:46:18,213 - ontology_pipeline - INFO - Yeni üst kavram eşlendi (embedding): 'bilgi erişim' -> 'bilgi erişimi'
+2026-10-24 20:46:21,790 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'öneri sistemleri' <- 'eser öneri sistemi' (ilk öneri: ['öneri sistemleri'])
+2026-10-24 20:46:25,246 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'konu analizi' -> broader of 'konu indeksleme'
+2026-10-24 20:46:25,246 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'konu analizi' -> broader of 'konu kategorizasyonu'
+2026-10-24 20:46:25,246 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'konu analizi' -> broader of 'sınıflama'
+2026-10-24 20:46:28,943 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'e-kaynak yönetimi' -> broader of 'kaynak seçim kriterleri'
+2026-10-24 20:46:28,944 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'e-kaynak yönetimi' -> broader of 'lisans anlaşmaları'
+2026-10-24 20:46:45,887 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'bilgi kaynakları' <- 'serbest erişimli makaleler' (ilk öneri: ['bilgi kaynakları'])
+2026-10-24 20:46:52,310 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'yayıncılık' -> broader of 'bilimsel yazı'
+2026-10-24 20:46:52,312 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'yayıncılık' -> broader of 'uygulayıcı makale yazarlığı'
+2026-10-24 20:47:04,220 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'eğitim' <- 'pandemi döneminde uzaktan eğitim' (ilk öneri: ['eğitim'])
+2026-10-24 20:47:17,475 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'tarih' <- 'mühür tarihçesi' (ilk öneri: ['tarih'])
+2026-10-24 20:47:27,068 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'bibliyometrik analiz' <- 'yazarlık analizi' (ilk öneri: ['bibliyometrik analiz'])
+2026-10-24 20:47:30,210 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'basımlar' -> broader of 'altıncı basım'
+2026-10-24 20:47:30,210 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'basımlar' -> broader of 'yedinci basım'
+2026-10-24 20:47:33,456 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'konu analizi' -> broader of 'anahtar kelime ataması'
+2026-10-24 20:47:33,456 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'konu analizi' -> broader of 'türkçe anahtar kelime çıkarımı'
+2026-10-24 20:47:37,659 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'eğitim' -> broader of 'türk dili öğretimi'
+2026-10-24 20:47:37,660 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'eğitim' -> broader of 'türkçe ders kitapları'
+2026-10-24 20:47:37,660 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'eğitim' -> broader of 'türkçe öğretim programı'
+2026-10-24 20:47:44,032 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'yaşam anlatıları' -> broader of 'anı'
+2026-10-24 20:47:44,033 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'yaşam anlatıları' -> broader of 'anı yazımı'
+2026-10-24 20:47:44,033 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'yaşam anlatıları' -> broader of 'özyaşam'
+2026-10-24 20:47:50,009 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'yaşam anlatıları' <- 'yaşam hikayesi' (ilk öneri: ['yaşam anlatıları'])
+2026-10-24 20:47:53,646 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'kütüphane afetleri' -> broader of 'covid 19 etkisi'
+2026-10-24 20:47:53,646 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'kütüphane afetleri' -> broader of 'covid 19 salgını'
+2026-10-24 20:48:04,322 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'müzecilik' <- 'dijital müzecilik' (ilk öneri: ['müzecilik'])
+2026-10-24 20:48:14,514 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'siyasal ideolojiler' <- 'sovyet revizyonizmi' (ilk öneri: ['siyasal ideolojiler'])
+2026-10-24 20:48:21,633 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'oyunlar' <- 'etkileşimli oyunlar' (ilk öneri: ['oyunlar'])
+2026-10-24 20:48:21,661 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'tasarım' <- 'oyun tasarımı' (ilk öneri: ['tasarım'])
+2026-10-24 20:48:28,096 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'tasarım' <- 'kullanıcı deneyimi tasarımı' (ilk öneri: ['tasarım'])
+2026-10-24 20:48:28,096 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'tutumlar' <- 'kullanıcı memnuniyeti' (ilk öneri: ['tutumlar'])
+2026-10-24 20:48:35,863 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'kullanıcı davranışı analizi' <- 'arama etkileşimleri' (ilk öneri: ['kullanıcı davranışı analizi'])
+2026-10-24 20:48:57,408 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'bilgi teknolojileri' <- 'bilgi mimarisi' (ilk öneri: -)
+2026-10-24 20:48:57,410 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'bilgi teknolojileri' <- 'bütünleşik sistemler' (ilk öneri: ['bilgi teknolojileri'])
+2026-10-24 20:48:57,410 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'bilgi teknolojileri' <- 'mobil sağlık uygulamaları' (ilk öneri: ['bilgi teknolojileri'])
+2026-10-24 20:48:57,410 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'tutumlar' <- 'teknoloji kabulü' (ilk öneri: ['tutumlar'])
+2026-10-24 20:48:57,410 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'tutumlar' <- 'teknolojiye karşı tutum' (ilk öneri: ['tutumlar'])
+2026-10-24 20:49:16,417 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'eğitim' <- 'hizmet içi eğitim' (ilk öneri: ['eğitim'])
+2026-10-24 20:49:16,420 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'eğitim' <- 'kullanıcı eğitimleri' (ilk öneri: ['eğitim'])
+2026-10-24 20:49:16,421 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'beceriler ve yetkinlikler' <- 'personel yetkinliği' (ilk öneri: ['beceriler ve yetkinlikler'])
+2026-10-24 20:49:57,654 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'araştırma yöntemleri' <- 'eylem araştırması' (ilk öneri: ['araştırma yöntemleri'])
+2026-10-24 20:50:00,892 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'stratejik yönetim' -> broader of 'bütçeleme planlaması'
+2026-10-24 20:50:00,892 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'stratejik yönetim' -> broader of 'stratejik karar alma'
+2026-10-24 20:50:00,892 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'stratejik yönetim' -> broader of 'stratejik planlar'
+2026-10-24 20:50:04,245 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'araştırma kullanımı' -> broader of 'araştırma uygulama boşluğu'
+2026-10-24 20:50:04,245 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'araştırma kullanımı' -> broader of 'araştırmacı uygulayıcı iş birliği'
+2026-10-24 20:50:11,335 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'yayıncılık' -> broader of 'interdisipliner yayın kalıpları'
+2026-10-24 20:50:19,175 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'araştırma türleri' <- 'güncel araştırmalar' (ilk öneri: ['araştırma türleri'])
+2026-10-24 20:50:19,207 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'araştırma alanları' <- 'ilahiyat araştırmaları' (ilk öneri: ['araştırma alanları'])
+2026-10-24 20:50:19,207 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'araştırma türleri' <- 'kuramsal araştırmalar' (ilk öneri: ['araştırma türleri'])
+2026-10-24 20:50:22,293 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'araştırma alanları' -> broader of 'felsefe'
+2026-10-24 20:50:22,294 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'araştırma alanları' -> broader of 'pozitif bilim'
+2026-10-24 20:50:25,580 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'belgeler' -> broader of 'arşiv belgeleri'
+2026-10-24 20:50:28,711 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'araştırma kullanımı' -> broader of 'veri olarak koleksiyonlar'
+2026-10-24 20:50:31,829 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'araştırma alanları' -> broader of 'arşiv araştırmaları'
+2026-10-24 20:50:41,251 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'siyasal ideolojiler' <- 'nazizm ideolojisi' (ilk öneri: ['siyasal ideolojiler'])
+2026-10-24 20:50:44,617 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'belgeler' -> broader of 'şûra kararları'
+2026-10-24 20:50:58,051 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'bilgi arama davranışı' <- 'bilgi erişim davranışları' (ilk öneri: ['bilgi arama davranışı'])
+2026-10-24 20:50:58,053 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'bilgi erişim sistemleri' <- 'erişim algoritmaları' (ilk öneri: ['bilgi erişim sistemleri'])
+2026-10-24 20:51:16,209 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'yayıncılık' <- 'açık erişim yayıncılığı' (ilk öneri: ['yayıncılık'])
+2026-10-24 20:51:23,369 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'çevrimiçi uygulamalar' <- 'google haritalar' (ilk öneri: ['çevrimiçi uygulamalar'])
+2026-10-24 20:51:29,779 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'tasarım' <- 'web mimarisi' (ilk öneri: ['tasarım'])
+2026-10-24 20:51:37,667 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'eğitim' <- 'intihal eğitimi' (ilk öneri: ['eğitim'])
+2026-10-24 20:51:45,106 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'eğitim' <- 'uzaktan eğitim' (ilk öneri: ['eğitim'])
+2026-10-24 20:51:45,106 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'eğitim teknolojileri' <- 'uzaktan eğitim sistemleri' (ilk öneri: ['eğitim teknolojileri'])
+2026-10-24 20:51:53,428 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'tutumlar' <- 'yapay zekâ tutumları' (ilk öneri: ['tutumlar'])
+2026-10-24 20:51:56,741 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'konferans etkinlikleri' -> broader of 'açılış konuşması'
+2026-10-24 20:51:56,742 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'konferans etkinlikleri' -> broader of 'konferans programı'
+2026-10-24 20:52:14,117 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'tutumlar' <- 'personel tutumları' (ilk öneri: ['tutumlar'])
+2026-10-24 20:52:17,571 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'beceriler ve yetkinlikler' -> broader of 'beceri geliştirme'
+2026-10-24 20:52:17,571 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'beceriler ve yetkinlikler' -> broader of 'sosyal duygusal kazanımlar'
+2026-10-24 20:52:23,024 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'tutumlar' <- 'bilgi uzmanı tutumları' (ilk öneri: ['tutumlar'])
+2026-10-24 20:52:35,134 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'e-kaynak yönetimi' -> broader of 'elektronik kaynak paylaşımı'
+2026-10-24 20:52:35,136 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'e-kaynak yönetimi' -> broader of 'elektronik kaynak yönetimi'
+2026-10-24 20:52:41,398 - ontology_pipeline - INFO - Yeni üst kavram eşlendi (embedding): 'kartografik materyaller' -> 'kartografik materyal'
+2026-10-24 20:52:45,210 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'araştırma türleri' -> broader of 'bibliyografik inceleme'
+2026-10-24 20:52:45,211 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'araştırma türleri' -> broader of 'sistematik derleme perspektifi'
+2026-10-24 20:52:52,211 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'yaşam anlatıları' <- 'biyografik kaynaklar' (ilk öneri: ['yaşam anlatıları'])
+2026-10-24 20:52:52,212 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'tarih' <- 'karolenj rönesansı' (ilk öneri: ['tarih'])
+2026-10-24 20:53:01,323 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'entelektüel kontrol' <- 'otorite kontrolü' (ilk öneri: -)
+2026-10-24 20:53:19,171 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'diplomasi' -> broader of 'kamu diplomasisi'
+2026-10-24 20:53:19,172 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'diplomasi' -> broader of 'kültürel diplomasi'
+2026-10-24 20:53:42,161 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'eğitim' -> broader of 'bütünleştirilmiş ders eğitimi'
+2026-10-24 20:53:42,161 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'eğitim' -> broader of 'ders kitabı etkinlikleri'
+2026-10-24 20:53:42,162 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'eğitim' -> broader of 'eğitsel öğeler'
+2026-10-24 20:53:42,162 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'eğitim' -> broader of 'öğrenci merkezli eğitim'
+2026-10-24 20:53:49,965 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'eğitim' <- 'yaşam boyu öğrenme' (ilk öneri: ['eğitim'])
+2026-10-24 20:53:49,967 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'beceriler ve yetkinlikler' <- 'öğrenmeyi öğrenme' (ilk öneri: ['eğitim'])
+2026-10-24 20:53:53,227 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'öğrenciler' -> broader of 'ortaokul öğrencileri'
+2026-10-24 20:53:59,712 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'tutumlar' <- 'öğrenci tutumları' (ilk öneri: ['tutumlar'])
+2026-10-24 20:54:15,728 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'toplumsal cinsiyet' <- 'toplumsal cinsiyet rolleri' (ilk öneri: ['toplumsal cinsiyet'])
+2026-10-24 20:54:24,043 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'belgeler' <- 'halk kütüphanesi bildirgesi' (ilk öneri: ['belgeler'])
+2026-10-24 20:54:30,890 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'kütüphane personeli' <- 'hafızı kütüb' (ilk öneri: ['kütüphane personeli'])
+2026-10-24 20:54:39,694 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'dil ve yazı işlemleri' <- 'çeviri' (ilk öneri: ['dil ve yazı işlemleri'])
+2026-10-24 20:54:39,694 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'dil ve yazı işlemleri' <- 'çeviri yazı' (ilk öneri: ['dil ve yazı işlemleri'])
+2026-10-24 20:54:42,881 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'dil ve yazı işlemleri' -> broader of 'düzeltme'
+2026-10-24 20:54:42,882 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'dil ve yazı işlemleri' -> broader of 'metin aktarımı'
+2026-10-24 20:54:42,882 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'dil ve yazı işlemleri' -> broader of 'çeviri sorunları'
+2026-10-24 20:54:46,237 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'tutumlar' -> broader of 'kütüphane algısı'
+2026-10-24 20:54:46,238 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'tutumlar' -> broader of 'kütüphane eleştirileri'
+2026-10-24 20:54:46,238 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'tutumlar' -> broader of 'kütüphane metaforları'
+2026-10-24 20:54:46,238 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'tutumlar' -> broader of 'kütüphane sevgisi'
+2026-10-24 20:54:49,570 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'tasarım' -> broader of 'kütüphane tasarım ölçütleri'
+2026-10-24 20:54:49,572 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'tasarım' -> broader of 'kütüphane tasarımı'
+2026-10-24 20:54:49,572 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'tasarım' -> broader of 'kütüphane yeniden yapılandırma'
+2026-10-24 20:54:59,065 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'stratejik yönetim' <- 'kütüphane kararları' (ilk öneri: ['stratejik yönetim'])
+2026-10-24 20:55:06,090 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'okuma etkileşimi' <- 'ebeveyn bebek kitap etkileşimi' (ilk öneri: ['okuma etkileşimi'])
+2026-10-24 20:55:12,931 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'okuma etkileşimi' <- 'e kitap okuma' (ilk öneri: ['okuma etkileşimi'])
+2026-10-24 20:55:12,932 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'e-kaynak yönetimi' <- 'e kitap sağlama' (ilk öneri: ['e-kaynak yönetimi'])
+2026-10-24 20:55:16,283 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'yayıncılık' -> broader of 'kitap eleştirisi'
+2026-10-24 20:55:16,283 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'yayıncılık' -> broader of 'kitap incelemesi'
+2026-10-24 20:55:19,382 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'okuma etkileşimi' -> broader of 'kitap tanıtımı'
+2026-10-24 20:55:19,382 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'okuma etkileşimi' -> broader of 'kitap önerisi ölçütleri'
+2026-10-24 20:55:33,141 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'kitap edinimi' <- 'kitap bağışı' (ilk öneri: ['kitap edinimi'])
+2026-10-24 20:55:33,171 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'mülkiyet' <- 'kitap sahipliği' (ilk öneri: ['mülkiyet'])
+2026-10-24 20:55:56,434 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'tarih' <- 'kültür tarihi' (ilk öneri: ['tarih'])
+2026-10-24 20:56:02,310 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'tutumlar' -> broader of 'okuma duyguları'
+2026-10-24 20:56:02,311 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'tutumlar' -> broader of 'okumaya dair duyguların gelişimi'
+2026-10-24 20:56:29,417 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'meslek etiği' -> broader of 'etik algıları'
+2026-10-24 20:56:29,418 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'meslek etiği' -> broader of 'meslek etiği ilkeleri'
+2026-10-24 20:56:36,055 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'tutumlar' <- 'iş tatmini' (ilk öneri: ['tutumlar'])
+2026-10-24 20:56:39,247 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'yaşam anlatıları' -> broader of 'meslek yaşamı'
+2026-10-24 20:56:39,248 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'yaşam anlatıları' -> broader of 'mesleki deneyim'
+2026-10-24 20:56:54,418 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'konu analizi' <- 'film çözümlemesi' (ilk öneri: ['konu analizi'])
+2026-10-24 20:56:54,419 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'konu analizi' <- 'iktidar analizi' (ilk öneri: ['konu analizi'])
+2026-10-24 20:56:54,420 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'konu analizi' <- 'söylem çözümlemesi' (ilk öneri: ['konu analizi'])
+2026-10-24 20:56:57,564 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'tutumlar' -> broader of 'metafor analizi'
+2026-10-24 20:56:57,564 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'tutumlar' -> broader of 'metaforik algılar'
+2026-10-24 20:57:12,317 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'belgeler' <- 'osmanlı arşivleri' (ilk öneri: ['belgeler'])
+2026-10-24 20:57:12,318 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'yayıncılık' <- 'osmanlı matbaacılığı' (ilk öneri: ['yayıncılık'])
+2026-10-24 20:57:12,318 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'belgeler' <- 'osmanlı süreli yayınları' (ilk öneri: ['belgeler'])
+2026-10-24 20:57:15,881 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'ölçek çalışmaları' -> broader of 'ölçek geliştirme'
+2026-10-24 20:57:15,881 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'ölçek çalışmaları' -> broader of 'ölçek uyarlama'
+2026-10-24 20:57:26,193 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'bilgi gereksinimleri' <- 'geçici bilgi ihtiyacı' (ilk öneri: ['bilgi gereksinimleri'])
+2026-10-24 20:57:29,518 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'tutumlar' -> broader of 'işletmeci perspektifi'
+2026-10-24 20:57:29,519 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'tutumlar' -> broader of 'tanıtım perspektifi'
+2026-10-24 20:57:45,339 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'tutumlar' <- 'haber algısı' (ilk öneri: ['tutumlar'])
+2026-10-24 20:57:45,340 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'eğitim' <- 'haber eğitimi' (ilk öneri: ['eğitim'])
+2026-10-24 20:57:51,627 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'araştırma türleri' <- 'hemşirelik tezleri' (ilk öneri: ['araştırma türleri'])
+2026-10-24 20:57:51,628 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'araştırma alanları' <- 'kadın sağlığı hemşireliği' (ilk öneri: ['araştırma alanları'])
+2026-10-24 20:57:58,075 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'öğrenciler' <- 'hemşirelik öğrencileri' (ilk öneri: ['öğrenciler'])
+2026-10-24 20:57:58,076 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'beceriler ve yetkinlikler' <- 'sağlıkta dijital okuryazarlık' (ilk öneri: ['beceriler ve yetkinlikler'])
+2026-10-24 20:58:01,482 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'görsel arşiv koleksiyonları' -> broader of 'karikatür arşivleri'
+2026-10-24 20:58:01,483 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'görsel arşiv koleksiyonları' -> broader of 'karikatür koleksiyonları'
+2026-10-24 20:58:32,342 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'tutumlar' -> broader of 'kurumsal benimseme'
+2026-10-24 20:58:38,835 - ontology_pipeline - INFO - Yeni üst kavram OTOMATİK kabul (theme_count='single'): 'tutumlar' -> broader of 'kütüphane farkındalığı'
+2026-10-24 20:58:58,420 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'psikolojik destek' <- 'psikolojik ilk yardım' (ilk öneri: ['psikolojik destek'])
+2026-10-24 20:58:58,451 - ontology_pipeline - INFO - Yeniden değerlendirme KABUL: 'ruhsal travmalar' <- 'psikolojik travma' (ilk öneri: ['ruhsal travmalar'])
+2026-10-24 20:59:29,219 - ontology_pipeline - INFO - İkinci katman: {'yeni_ust_kavram': 36, 'ebeveynsiz': 36, 'hedef_sayisi': 109, 'llm_cagrisi': 2, 'bos_birakildi': 19, 'baglandi': 6, 'gecersiz_hedef': 11}
+2026-10-24 20:59:29,227 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/turetilmis_iliskiler.json
+2026-10-24 20:59:29,231 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/yeni_kavram_incelemesi.json
+2026-10-24 20:59:29,232 - ontology_pipeline - INFO - Türetilen kayıt: 223 | derived confidence: {'approved_new_concept': 152, 'llm_existing_label': 65, 'second_layer': 6}
+2026-10-24 20:59:29,232 - ontology_pipeline - INFO - Review (manuel onay): 107 | review confidence: {'rejected_after_recheck': 107}
+2026-10-24 20:59:29,232 - ontology_pipeline - INFO - derived -> outputs/mayisv3/turetilmis_iliskiler.json
+2026-10-24 20:59:29,232 - ontology_pipeline - INFO - review  -> outputs/mayisv3/yeni_kavram_incelemesi.json
+2026-10-24 20:59:29,240 - ontology_pipeline - INFO - Run manifest saved to outputs/mayisv3/hiyerarsi_disi_ust_konular_kunyesi.json
+2026-10-24 20:59:30,525 - ontology_pipeline - INFO - iliski_birlestirme başlıyor (ontology=outputs/mayisv3/ontoloji_iliskileri.json, derived=outputs/mayisv3/turetilmis_iliskiler.json, output=outputs/mayisv3/ontoloji_iliskileri_birlesik.json)
+2026-10-24 20:59:30,527 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'beceriler ve yetkinlikler'
+2026-10-24 20:59:30,527 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'eğitim'
+2026-10-24 20:59:30,527 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'yayıncılık'
+2026-10-24 20:59:30,527 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'tarih'
+2026-10-24 20:59:30,527 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'tutumlar'
+2026-10-24 20:59:30,527 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'kütüphane afetleri'
+2026-10-24 20:59:30,527 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'öneri sistemleri'
+2026-10-24 20:59:30,527 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'konu analizi'
+2026-10-24 20:59:30,528 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'e-kaynak yönetimi'
+2026-10-24 20:59:30,528 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'bibliyometrik analiz'
+2026-10-24 20:59:30,528 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'basımlar'
+2026-10-24 20:59:30,528 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'yaşam anlatıları'
+2026-10-24 20:59:30,528 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'müzecilik'
+2026-10-24 20:59:30,528 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'siyasal ideolojiler'
+2026-10-24 20:59:30,528 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'oyunlar'
+2026-10-24 20:59:30,528 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'tasarım'
+2026-10-24 20:59:30,529 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'stratejik yönetim'
+2026-10-24 20:59:30,529 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'araştırma kullanımı'
+2026-10-24 20:59:30,529 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'araştırma türleri'
+2026-10-24 20:59:30,529 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'araştırma alanları'
+2026-10-24 20:59:30,529 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'belgeler'
+2026-10-24 20:59:30,529 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'bilgi arama davranışı'
+2026-10-24 20:59:30,530 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'konferans etkinlikleri'
+2026-10-24 20:59:30,530 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'diplomasi'
+2026-10-24 20:59:30,531 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'öğrenciler'
+2026-10-24 20:59:30,531 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'toplumsal cinsiyet'
+2026-10-24 20:59:30,531 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'dil ve yazı işlemleri'
+2026-10-24 20:59:30,531 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'okuma etkileşimi'
+2026-10-24 20:59:30,532 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'kitap edinimi'
+2026-10-24 20:59:30,532 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'mülkiyet'
+2026-10-24 20:59:30,532 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'meslek etiği'
+2026-10-24 20:59:30,532 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'ölçek çalışmaları'
+2026-10-24 20:59:30,533 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'bilgi gereksinimleri'
+2026-10-24 20:59:30,533 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'görsel arşiv koleksiyonları'
+2026-10-24 20:59:30,533 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'psikolojik destek'
+2026-10-24 20:59:30,533 - ontology_pipeline - INFO - Yeni üst kavram havuza eklendi (approved_new_concept): 'ruhsal travmalar'
+2026-10-24 20:59:30,578 - ontology_pipeline - INFO - K6 eşanlamlı: 'bilgiye erişim' -> 'bilgi erişimi'
+2026-10-24 20:59:30,578 - ontology_pipeline - INFO - K6 eşanlamlı: 'dijital insani bilimler' -> 'dijital beşerî bilimler'
+2026-10-24 20:59:30,578 - ontology_pipeline - INFO - K6 eşanlamlı: 'katılımcı elektronik sözlükler' -> 'dijital katılımcı sözlükler'
+2026-10-24 20:59:30,578 - ontology_pipeline - INFO - K6 eşanlamlı: 'kütüphane enformasyon bilimi' -> 'kütüphanecilik ve bilgi bilim'
+2026-10-24 20:59:30,579 - ontology_pipeline - INFO - SKOS disjointness: 61 'related' kenarı düştü (aynı çift için 'broader' mevcut).
+2026-10-24 20:59:30,579 - ontology_pipeline - INFO -   drop related: 'dijital dönüşüm' <-> 'dijital dönüşüm yönetimi'
+2026-10-24 20:59:30,579 - ontology_pipeline - INFO -   drop related: 'kütüphane müfettişliği' <-> 'kütüphanecilik mesleği'
+2026-10-24 20:59:30,579 - ontology_pipeline - INFO -   drop related: 'kütüphanecilik' <-> 'kütüphanecilik mesleği'
+2026-10-24 20:59:30,579 - ontology_pipeline - INFO -   drop related: 'kütüphanecilik hizmetleri' <-> 'kütüphanecilik'
+2026-10-24 20:59:30,579 - ontology_pipeline - INFO -   drop related: 'kütüphanecilik ve bilgi bilim' <-> 'kütüphanecilik eğitimi'
+2026-10-24 20:59:30,579 - ontology_pipeline - INFO -   ... ve 56 diğer related kayıt daha düştü.
+2026-10-24 20:59:30,579 - ontology_pipeline - INFO - Transitive reduction: 11 gereksiz broader kenarı kaldırıldı (broaderTransitive kapanışı değişmez).
+2026-10-24 20:59:30,579 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/anlamsal_esanlamlilar.json
+2026-10-24 20:59:30,583 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/ontoloji_iliskileri_birlesik.json
+2026-10-24 20:59:30,583 - ontology_pipeline - INFO - Merge tamamlandı: 223 eklendi ({'approved_new_concept': 152, 'llm_existing_label': 65, 'second_layer': 6}); 0 duplicate, 0 cycle, 0 etiket eksik, 0 geçersiz.
+2026-10-24 20:59:30,583 - ontology_pipeline - INFO - Birleşik graf: 0 adımda yeni çoklu-ebeveyn yaratıldı; final çoklu-ebeveyn target sayısı: 31.
+2026-10-24 20:59:30,583 - ontology_pipeline - INFO - Toplam ilişki (merged): 835 | toplam etiket (merged): 741 (yeni eklenen etiket: 36)
+2026-10-24 20:59:30,583 - ontology_pipeline - INFO - SKOS disjointness: related 460 -> 399 (düşen: 61).
+2026-10-24 20:59:30,583 - ontology_pipeline - INFO - Run manifest saved to outputs/mayisv3/iliski_birlestirme_kunyesi.json
+2026-10-24 20:59:31,112 - ontology_pipeline - INFO - Starting ontology schema creation (publication-centric model)...
+2026-10-24 20:59:31,113 - ontology_pipeline - INFO - Creating classes...
+2026-10-24 20:59:31,113 - ontology_pipeline - INFO - Creating ontology classes (publication-centric)...
+2026-10-24 20:59:31,114 - ontology_pipeline - INFO - Created 21 classes with 11 local and 13 external subClassOf axioms
+2026-10-24 20:59:31,114 - ontology_pipeline - INFO - Creating datatype properties...
+2026-10-24 20:59:31,114 - ontology_pipeline - INFO - Creating datatype properties...
+2026-10-24 20:59:31,114 - ontology_pipeline - INFO - Created 25 datatype properties
+2026-10-24 20:59:31,114 - ontology_pipeline - INFO - Creating object properties...
+2026-10-24 20:59:31,114 - ontology_pipeline - INFO - Creating object properties...
+2026-10-24 20:59:31,115 - ontology_pipeline - INFO - Created 20 object properties and 10 inverse pairs
+2026-10-24 20:59:31,115 - ontology_pipeline - INFO - Adding ontology metadata...
+2026-10-24 20:59:31,115 - ontology_pipeline - INFO - Added ontology metadata
+2026-10-24 20:59:31,115 - ontology_pipeline - INFO - Adding constraints...
+2026-10-24 20:59:31,115 - ontology_pipeline - INFO - Added ontology constraints
+2026-10-24 20:59:31,115 - ontology_pipeline - INFO - Schema validation passed
+2026-10-24 20:59:31,120 - ontology_pipeline - INFO - Schema saved to outputs/mayisv3/bilim_ontolojisi_sema.owl
+2026-10-24 20:59:31,120 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/bilim_ontolojisi_sema_istatistikler.json
+2026-10-24 20:59:31,120 - ontology_pipeline - INFO - Ontology schema creation completed successfully
+2026-10-24 20:59:31,121 - ontology_pipeline - INFO - Run manifest saved to outputs/mayisv3/owl_sema_olustur_kunyesi.json
+2026-10-24 20:59:31,635 - ontology_pipeline - INFO - Starting ontology population (publication-centric model)...
+2026-10-24 20:59:31,643 - ontology_pipeline - INFO - Loaded schema with 374 triples
+2026-10-24 20:59:31,655 - ontology_pipeline - INFO - Loaded 256 article-topic records for provenance (evidence).
+2026-10-24 20:59:31,656 - ontology_pipeline - INFO - Anlamsal eşanlamlılar (K6) yüklendi: 4 varyant.
+2026-10-24 20:59:31,657 - ontology_pipeline - INFO - Yazımsal varyantlar yüklendi: 13 varyant, 12 kavram.
+2026-10-24 20:59:31,657 - ontology_pipeline - INFO - Loaded 254 publications and 741 topic labels
+2026-10-24 20:59:31,657 - ontology_pipeline - INFO - Creating SKOS concept scheme + topic individuals...
+2026-10-24 20:59:31,662 - ontology_pipeline - INFO - Provenance derlendi: 741 etiket (705 extraction, 36 llm_derived, 0 unknown).
+2026-10-24 20:59:31,698 - ontology_pipeline - INFO - Created 741 topic individuals
+2026-10-24 20:59:31,698 - ontology_pipeline - INFO - Adding topic relationships (broader/narrower/related)...
+2026-10-24 20:59:31,706 - ontology_pipeline - INFO - Topic relationships: added=835, skipped_unknown_type=0, skipped_unknown_endpoints=0. Breakdown={'related': 399, 'broader': 436}
+2026-10-24 20:59:31,706 - ontology_pipeline - INFO - Populating ontology with 254 publications...
+2026-10-24 20:59:31,763 - ontology_pipeline - INFO - Computing SKOS broader/narrower transitive closure...
+2026-10-24 20:59:31,768 - ontology_pipeline - INFO - Added 1224 transitive SKOS triples
+2026-10-24 20:59:31,782 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/tam_bilim_ontolojisi_dogrulama.json
+2026-10-24 20:59:31,974 - ontology_pipeline - INFO - Ontology saved to outputs/mayisv3/tam_bilim_ontolojisi.owl
+2026-10-24 20:59:31,974 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/tam_bilim_ontolojisi_istatistikler.json
+2026-10-24 20:59:31,974 - ontology_pipeline - INFO - Ontology population completed successfully
+2026-10-24 20:59:31,977 - ontology_pipeline - INFO - Run manifest saved to outputs/mayisv3/owl_sema_doldur_kunyesi.json
+2026-10-25 15:28:10,022 - ontology_pipeline - INFO - Starting data integration process...
+2026-10-25 15:28:10,032 - ontology_pipeline - INFO - Loaded 256 rows from main CSV
+2026-10-25 15:28:10,044 - ontology_pipeline - INFO - Loaded 256 article topics
+2026-10-25 15:28:10,048 - ontology_pipeline - INFO - Merged data: 256 articles
+2026-10-25 15:28:10,065 - ontology_pipeline - WARNING - Article 1180073 has no authors
+2026-10-25 15:28:10,066 - ontology_pipeline - WARNING - Article 1180594 has no authors
+2026-10-25 15:28:10,070 - ontology_pipeline - INFO - Successfully processed 254 articles
+2026-10-25 15:28:10,070 - ontology_pipeline - WARNING - Failed to process 2 articles
+2026-10-25 15:28:10,071 - ontology_pipeline - INFO - Data saved to veri_birlestirme_hatalari.json
+2026-10-25 15:28:10,080 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/nihai_veri_seti.json
+2026-10-25 15:28:10,081 - ontology_pipeline - INFO - Saved integrated data to outputs/mayisv3/nihai_veri_seti.json
+2026-10-25 15:28:10,081 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/nihai_veri_seti_istatistikler.json
+2026-10-25 15:28:10,081 - ontology_pipeline - INFO - Saved statistics to outputs/mayisv3/nihai_veri_seti_istatistikler.json
+2026-10-25 15:28:24,614 - ontology_pipeline - INFO - Starting ontology population (publication-centric model)...
+2026-10-25 15:28:24,621 - ontology_pipeline - INFO - Loaded schema with 374 triples
+2026-10-25 15:28:24,636 - ontology_pipeline - INFO - Loaded 256 article-topic records for provenance (evidence).
+2026-10-25 15:28:24,637 - ontology_pipeline - INFO - Anlamsal eşanlamlılar (K6) yüklendi: 4 varyant.
+2026-10-25 15:28:24,639 - ontology_pipeline - INFO - Yazımsal varyantlar yüklendi: 13 varyant, 12 kavram.
+2026-10-25 15:28:24,639 - ontology_pipeline - INFO - Loaded 254 publications and 741 topic labels
+2026-10-25 15:28:24,639 - ontology_pipeline - INFO - Creating SKOS concept scheme + topic individuals...
+2026-10-25 15:28:24,644 - ontology_pipeline - INFO - Provenance derlendi: 741 etiket (705 extraction, 36 llm_derived, 0 unknown).
+2026-10-25 15:28:24,684 - ontology_pipeline - INFO - Created 741 topic individuals
+2026-10-25 15:28:24,684 - ontology_pipeline - INFO - Adding topic relationships (broader/narrower/related)...
+2026-10-25 15:28:24,693 - ontology_pipeline - INFO - Topic relationships: added=835, skipped_unknown_type=0, skipped_unknown_endpoints=0. Breakdown={'related': 399, 'broader': 436}
+2026-10-25 15:28:24,693 - ontology_pipeline - INFO - Populating ontology with 254 publications...
+2026-10-25 15:28:24,767 - ontology_pipeline - INFO - Computing SKOS broader/narrower transitive closure...
+2026-10-25 15:28:24,773 - ontology_pipeline - INFO - Added 1224 transitive SKOS triples
+2026-10-25 15:28:24,788 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/tam_bilim_ontolojisi_dogrulama.json
+2026-10-25 15:28:25,004 - ontology_pipeline - INFO - Ontology saved to outputs/mayisv3/tam_bilim_ontolojisi.owl
+2026-10-25 15:28:25,008 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/tam_bilim_ontolojisi_istatistikler.json
+2026-10-25 15:28:25,008 - ontology_pipeline - INFO - Ontology population completed successfully
+2026-10-25 15:28:25,011 - ontology_pipeline - INFO - Run manifest saved to outputs/mayisv3/owl_sema_doldur_kunyesi.json
+2026-10-25 15:53:26,733 - ontology_pipeline - INFO - Starting ontology schema creation (publication-centric model)...
+2026-10-25 15:53:26,734 - ontology_pipeline - INFO - Creating classes...
+2026-10-25 15:53:26,734 - ontology_pipeline - INFO - Creating ontology classes (publication-centric)...
+2026-10-25 15:53:26,735 - ontology_pipeline - INFO - Created 21 classes with 11 local and 13 external subClassOf axioms
+2026-10-25 15:53:26,735 - ontology_pipeline - INFO - Creating datatype properties...
+2026-10-25 15:53:26,735 - ontology_pipeline - INFO - Creating datatype properties...
+2026-10-25 15:53:26,736 - ontology_pipeline - INFO - Created 25 datatype properties
+2026-10-25 15:53:26,736 - ontology_pipeline - INFO - Creating object properties...
+2026-10-25 15:53:26,736 - ontology_pipeline - INFO - Creating object properties...
+2026-10-25 15:53:26,737 - ontology_pipeline - INFO - Created 20 object properties and 10 inverse pairs
+2026-10-25 15:53:26,737 - ontology_pipeline - INFO - Adding ontology metadata...
+2026-10-25 15:53:26,738 - ontology_pipeline - INFO - Added ontology metadata
+2026-10-25 15:53:26,738 - ontology_pipeline - INFO - Adding constraints...
+2026-10-25 15:53:26,738 - ontology_pipeline - INFO - Added ontology constraints
+2026-10-25 15:53:26,739 - ontology_pipeline - INFO - Schema validation passed
+2026-10-25 15:53:26,744 - ontology_pipeline - INFO - Schema saved to outputs/mayisv3/bilim_ontolojisi_sema.owl
+2026-10-25 15:53:26,745 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/bilim_ontolojisi_sema_istatistikler.json
+2026-10-25 15:53:26,745 - ontology_pipeline - INFO - Ontology schema creation completed successfully
+2026-10-25 15:53:26,745 - ontology_pipeline - INFO - Run manifest saved to outputs/mayisv3/owl_sema_olustur_kunyesi.json
+2026-10-25 15:53:27,616 - ontology_pipeline - INFO - Starting data integration process...
+2026-10-25 15:53:27,623 - ontology_pipeline - INFO - Loaded 256 rows from main CSV
+2026-10-25 15:53:27,635 - ontology_pipeline - INFO - Loaded 256 article topics
+2026-10-25 15:53:27,638 - ontology_pipeline - INFO - Merged data: 256 articles
+2026-10-25 15:53:27,655 - ontology_pipeline - WARNING - Article 1180073 has no authors
+2026-10-25 15:53:27,655 - ontology_pipeline - WARNING - Article 1180594 has no authors
+2026-10-25 15:53:27,660 - ontology_pipeline - INFO - Successfully processed 254 articles
+2026-10-25 15:53:27,660 - ontology_pipeline - WARNING - Failed to process 2 articles
+2026-10-25 15:53:27,660 - ontology_pipeline - INFO - Data saved to veri_birlestirme_hatalari.json
+2026-10-25 15:53:27,670 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/nihai_veri_seti.json
+2026-10-25 15:53:27,670 - ontology_pipeline - INFO - Saved integrated data to outputs/mayisv3/nihai_veri_seti.json
+2026-10-25 15:53:27,671 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/nihai_veri_seti_istatistikler.json
+2026-10-25 15:53:27,671 - ontology_pipeline - INFO - Saved statistics to outputs/mayisv3/nihai_veri_seti_istatistikler.json
+2026-10-25 15:53:28,323 - ontology_pipeline - INFO - Starting ontology population (publication-centric model)...
+2026-10-25 15:53:28,330 - ontology_pipeline - INFO - Loaded schema with 374 triples
+2026-10-25 15:53:28,346 - ontology_pipeline - INFO - Loaded 256 article-topic records for provenance (evidence).
+2026-10-25 15:53:28,347 - ontology_pipeline - INFO - Anlamsal eşanlamlılar (K6) yüklendi: 4 varyant.
+2026-10-25 15:53:28,349 - ontology_pipeline - INFO - Yazımsal varyantlar yüklendi: 13 varyant, 12 kavram.
+2026-10-25 15:53:28,349 - ontology_pipeline - INFO - Loaded 254 publications and 741 topic labels
+2026-10-25 15:53:28,349 - ontology_pipeline - INFO - Creating SKOS concept scheme + topic individuals...
+2026-10-25 15:53:28,355 - ontology_pipeline - INFO - Provenance derlendi: 741 etiket (705 extraction, 36 llm_derived, 0 unknown).
+2026-10-25 15:53:28,395 - ontology_pipeline - INFO - Created 741 topic individuals
+2026-10-25 15:53:28,395 - ontology_pipeline - INFO - Adding topic relationships (broader/narrower/related)...
+2026-10-25 15:53:28,404 - ontology_pipeline - INFO - Topic relationships: added=835, skipped_unknown_type=0, skipped_unknown_endpoints=0. Breakdown={'related': 399, 'broader': 436}
+2026-10-25 15:53:28,404 - ontology_pipeline - INFO - Populating ontology with 254 publications...
+2026-10-25 15:53:28,475 - ontology_pipeline - INFO - Computing SKOS broader/narrower transitive closure...
+2026-10-25 15:53:28,481 - ontology_pipeline - INFO - Added 1224 transitive SKOS triples
+2026-10-25 15:53:28,495 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/tam_bilim_ontolojisi_dogrulama.json
+2026-10-25 15:53:28,711 - ontology_pipeline - INFO - Ontology saved to outputs/mayisv3/tam_bilim_ontolojisi.owl
+2026-10-25 15:53:28,712 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/tam_bilim_ontolojisi_istatistikler.json
+2026-10-25 15:53:28,712 - ontology_pipeline - INFO - Ontology population completed successfully
+2026-10-25 15:53:28,716 - ontology_pipeline - INFO - Run manifest saved to outputs/mayisv3/owl_sema_doldur_kunyesi.json
+2026-10-25 16:11:44,420 - ontology_pipeline - INFO - Starting data integration process...
+2026-10-25 16:11:44,427 - ontology_pipeline - INFO - Loaded 256 rows from main CSV
+2026-10-25 16:11:44,438 - ontology_pipeline - INFO - Loaded 256 article topics
+2026-10-25 16:11:44,442 - ontology_pipeline - INFO - Merged data: 256 articles
+2026-10-25 16:11:44,449 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 669, ORCID (1/2)
+2026-10-25 16:11:44,454 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1317784, ORCID (1/4)
+2026-10-25 16:11:44,454 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1317784, kurum (3/4)
+2026-10-25 16:11:44,455 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1355409, ORCID (1/2)
+2026-10-25 16:11:44,455 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1444338, ORCID (2/3)
+2026-10-25 16:11:44,456 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1444752, ORCID (1/2)
+2026-10-25 16:11:44,458 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1317445, ORCID (1/2)
+2026-10-25 16:11:44,459 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1323453, ORCID (1/2)
+2026-10-25 16:11:44,459 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1356841, ORCID (1/2)
+2026-10-25 16:11:44,460 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1009254, ORCID (1/2)
+2026-10-25 16:11:44,462 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1087448, kurum (1/2)
+2026-10-25 16:11:44,463 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1144164, ORCID (1/2)
+2026-10-25 16:11:44,463 - ontology_pipeline - WARNING - Article 1180073 has no authors
+2026-10-25 16:11:44,463 - ontology_pipeline - WARNING - Article 1180594 has no authors
+2026-10-25 16:11:44,466 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 923450, kurum (2/3)
+2026-10-25 16:11:44,468 - ontology_pipeline - INFO - Successfully processed 254 articles
+2026-10-25 16:11:44,469 - ontology_pipeline - WARNING - Failed to process 2 articles
+2026-10-25 16:11:44,469 - ontology_pipeline - INFO - Data saved to veri_birlestirme_hatalari.json
+2026-10-25 16:11:44,470 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/yazar_alan_uyumsuzluklari.json
+2026-10-25 16:11:44,479 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/nihai_veri_seti.json
+2026-10-25 16:11:44,480 - ontology_pipeline - INFO - Saved integrated data to outputs/mayisv3/nihai_veri_seti.json
+2026-10-25 16:11:44,480 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/nihai_veri_seti_istatistikler.json
+2026-10-25 16:11:44,480 - ontology_pipeline - INFO - Saved statistics to outputs/mayisv3/nihai_veri_seti_istatistikler.json
+2026-10-25 16:12:00,755 - ontology_pipeline - INFO - Starting ontology population (publication-centric model)...
+2026-10-25 16:12:00,763 - ontology_pipeline - INFO - Loaded schema with 374 triples
+2026-10-25 16:12:00,778 - ontology_pipeline - INFO - Loaded 256 article-topic records for provenance (evidence).
+2026-10-25 16:12:00,779 - ontology_pipeline - INFO - Anlamsal eşanlamlılar (K6) yüklendi: 4 varyant.
+2026-10-25 16:12:00,780 - ontology_pipeline - INFO - Yazımsal varyantlar yüklendi: 13 varyant, 12 kavram.
+2026-10-25 16:12:00,781 - ontology_pipeline - INFO - Loaded 254 publications and 741 topic labels
+2026-10-25 16:12:00,781 - ontology_pipeline - INFO - Creating SKOS concept scheme + topic individuals...
+2026-10-25 16:12:00,787 - ontology_pipeline - INFO - Provenance derlendi: 741 etiket (705 extraction, 36 llm_derived, 0 unknown).
+2026-10-25 16:12:00,824 - ontology_pipeline - INFO - Created 741 topic individuals
+2026-10-25 16:12:00,824 - ontology_pipeline - INFO - Adding topic relationships (broader/narrower/related)...
+2026-10-25 16:12:00,832 - ontology_pipeline - INFO - Topic relationships: added=835, skipped_unknown_type=0, skipped_unknown_endpoints=0. Breakdown={'related': 399, 'broader': 436}
+2026-10-25 16:12:00,833 - ontology_pipeline - INFO - Populating ontology with 254 publications...
+2026-10-25 16:12:00,905 - ontology_pipeline - INFO - Computing SKOS broader/narrower transitive closure...
+2026-10-25 16:12:00,910 - ontology_pipeline - INFO - Added 1224 transitive SKOS triples
+2026-10-25 16:12:00,924 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/tam_bilim_ontolojisi_dogrulama.json
+2026-10-25 16:12:01,143 - ontology_pipeline - INFO - Ontology saved to outputs/mayisv3/tam_bilim_ontolojisi.owl
+2026-10-25 16:12:01,144 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/tam_bilim_ontolojisi_istatistikler.json
+2026-10-25 16:12:01,144 - ontology_pipeline - INFO - Ontology population completed successfully
+2026-10-25 16:12:01,148 - ontology_pipeline - INFO - Run manifest saved to outputs/mayisv3/owl_sema_doldur_kunyesi.json
+2026-10-25 16:47:17,285 - ontology_pipeline - INFO - Starting data integration process...
+2026-10-25 16:47:17,293 - ontology_pipeline - INFO - Loaded 256 rows from main CSV
+2026-10-25 16:47:17,305 - ontology_pipeline - INFO - Loaded 256 article topics
+2026-10-25 16:47:17,308 - ontology_pipeline - INFO - Merged data: 256 articles
+2026-10-25 16:47:17,314 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 669, ORCID (1/2)
+2026-10-25 16:47:17,319 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1317784, ORCID (1/4)
+2026-10-25 16:47:17,319 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1317784, kurum (3/4)
+2026-10-25 16:47:17,320 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1355409, ORCID (1/2)
+2026-10-25 16:47:17,320 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1444338, ORCID (2/3)
+2026-10-25 16:47:17,320 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1444752, ORCID (1/2)
+2026-10-25 16:47:17,323 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1317445, ORCID (1/2)
+2026-10-25 16:47:17,323 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1323453, ORCID (1/2)
+2026-10-25 16:47:17,324 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1356841, ORCID (1/2)
+2026-10-25 16:47:17,324 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1009254, ORCID (1/2)
+2026-10-25 16:47:17,326 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1087448, kurum (1/2)
+2026-10-25 16:47:17,328 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1144164, ORCID (1/2)
+2026-10-25 16:47:17,329 - ontology_pipeline - WARNING - Article 1180073 has no authors
+2026-10-25 16:47:17,329 - ontology_pipeline - WARNING - Article 1180594 has no authors
+2026-10-25 16:47:17,332 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 923450, kurum (2/3)
+2026-10-25 16:47:17,334 - ontology_pipeline - INFO - Successfully processed 254 articles
+2026-10-25 16:47:17,334 - ontology_pipeline - WARNING - Failed to process 2 articles
+2026-10-25 16:47:17,334 - ontology_pipeline - INFO - Data saved to veri_birlestirme_hatalari.json
+2026-10-25 16:47:17,335 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/yazar_alan_uyumsuzluklari.json
+2026-10-25 16:47:17,344 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/nihai_veri_seti.json
+2026-10-25 16:47:17,344 - ontology_pipeline - INFO - Saved integrated data to outputs/mayisv3/nihai_veri_seti.json
+2026-10-25 16:47:17,345 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/nihai_veri_seti_istatistikler.json
+2026-10-25 16:47:17,345 - ontology_pipeline - INFO - Saved statistics to outputs/mayisv3/nihai_veri_seti_istatistikler.json
+2026-10-25 16:47:27,021 - ontology_pipeline - INFO - Starting ontology population (publication-centric model)...
+2026-10-25 16:47:27,028 - ontology_pipeline - INFO - Loaded schema with 374 triples
+2026-10-25 16:47:27,042 - ontology_pipeline - INFO - Loaded 256 article-topic records for provenance (evidence).
+2026-10-25 16:47:27,043 - ontology_pipeline - INFO - Anlamsal eşanlamlılar (K6) yüklendi: 4 varyant.
+2026-10-25 16:47:27,045 - ontology_pipeline - INFO - Yazımsal varyantlar yüklendi: 13 varyant, 12 kavram.
+2026-10-25 16:47:27,045 - ontology_pipeline - INFO - Loaded 254 publications and 741 topic labels
+2026-10-25 16:47:27,045 - ontology_pipeline - INFO - Creating SKOS concept scheme + topic individuals...
+2026-10-25 16:47:27,050 - ontology_pipeline - INFO - Provenance derlendi: 741 etiket (705 extraction, 36 llm_derived, 0 unknown).
+2026-10-25 16:47:27,087 - ontology_pipeline - INFO - Created 741 topic individuals
+2026-10-25 16:47:27,087 - ontology_pipeline - INFO - Adding topic relationships (broader/narrower/related)...
+2026-10-25 16:47:27,096 - ontology_pipeline - INFO - Topic relationships: added=835, skipped_unknown_type=0, skipped_unknown_endpoints=0. Breakdown={'related': 399, 'broader': 436}
+2026-10-25 16:47:27,096 - ontology_pipeline - INFO - Populating ontology with 254 publications...
+2026-10-25 16:47:27,164 - ontology_pipeline - INFO - Computing SKOS broader/narrower transitive closure...
+2026-10-25 16:47:27,170 - ontology_pipeline - INFO - Added 1224 transitive SKOS triples
+2026-10-25 16:47:27,182 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/tam_bilim_ontolojisi_dogrulama.json
+2026-10-25 16:47:27,399 - ontology_pipeline - INFO - Ontology saved to outputs/mayisv3/tam_bilim_ontolojisi.owl
+2026-10-25 16:47:27,400 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/tam_bilim_ontolojisi_istatistikler.json
+2026-10-25 16:47:27,401 - ontology_pipeline - INFO - Ontology population completed successfully
+2026-10-25 16:47:27,404 - ontology_pipeline - INFO - Run manifest saved to outputs/mayisv3/owl_sema_doldur_kunyesi.json
+2026-10-25 16:55:31,252 - ontology_pipeline - INFO - Starting data integration process...
+2026-10-25 16:55:31,259 - ontology_pipeline - INFO - Loaded 256 rows from main CSV
+2026-10-25 16:55:31,271 - ontology_pipeline - INFO - Loaded 256 article topics
+2026-10-25 16:55:31,275 - ontology_pipeline - INFO - Merged data: 256 articles
+2026-10-25 16:55:31,284 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 669, ORCID (1/2)
+2026-10-25 16:55:31,290 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1317784, ORCID (1/4)
+2026-10-25 16:55:31,290 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1317784, kurum (3/4)
+2026-10-25 16:55:31,291 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1355409, ORCID (1/2)
+2026-10-25 16:55:31,291 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1444338, ORCID (2/3)
+2026-10-25 16:55:31,292 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1444752, ORCID (1/2)
+2026-10-25 16:55:31,295 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1317445, ORCID (1/2)
+2026-10-25 16:55:31,295 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1323453, ORCID (1/2)
+2026-10-25 16:55:31,296 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1356841, ORCID (1/2)
+2026-10-25 16:55:31,297 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1009254, ORCID (1/2)
+2026-10-25 16:55:31,299 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1087448, kurum (1/2)
+2026-10-25 16:55:31,303 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1144164, ORCID (1/2)
+2026-10-25 16:55:31,303 - ontology_pipeline - WARNING - Article 1180073 has no authors
+2026-10-25 16:55:31,303 - ontology_pipeline - WARNING - Article 1180594 has no authors
+2026-10-25 16:55:31,306 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 923450, kurum (2/3)
+2026-10-25 16:55:31,309 - ontology_pipeline - INFO - Successfully processed 254 articles
+2026-10-25 16:55:31,310 - ontology_pipeline - WARNING - Failed to process 2 articles
+2026-10-25 16:55:31,310 - ontology_pipeline - INFO - Data saved to veri_birlestirme_hatalari.json
+2026-10-25 16:55:31,311 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/yazar_alan_uyumsuzluklari.json
+2026-10-25 16:55:31,321 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/nihai_veri_seti.json
+2026-10-25 16:55:31,321 - ontology_pipeline - INFO - Saved integrated data to outputs/mayisv3/nihai_veri_seti.json
+2026-10-25 16:55:31,322 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/nihai_veri_seti_istatistikler.json
+2026-10-25 16:55:31,322 - ontology_pipeline - INFO - Saved statistics to outputs/mayisv3/nihai_veri_seti_istatistikler.json
+2026-10-25 18:01:10,394 - ontology_pipeline - INFO - Starting data integration process...
+2026-10-25 18:01:10,403 - ontology_pipeline - INFO - Loaded 256 rows from main CSV
+2026-10-25 18:01:10,414 - ontology_pipeline - INFO - Loaded 256 article topics
+2026-10-25 18:01:10,418 - ontology_pipeline - INFO - Merged data: 256 articles
+2026-10-25 18:01:10,425 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 669, ORCID (1/2)
+2026-10-25 18:01:10,430 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1317784, ORCID (1/4)
+2026-10-25 18:01:10,431 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1317784, kurum (3/4)
+2026-10-25 18:01:10,431 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1355409, ORCID (1/2)
+2026-10-25 18:01:10,432 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1444338, ORCID (2/3)
+2026-10-25 18:01:10,432 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1444752, ORCID (1/2)
+2026-10-25 18:01:10,434 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1317445, ORCID (1/2)
+2026-10-25 18:01:10,435 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1323453, ORCID (1/2)
+2026-10-25 18:01:10,435 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1356841, ORCID (1/2)
+2026-10-25 18:01:10,436 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1009254, ORCID (1/2)
+2026-10-25 18:01:10,438 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1087448, kurum (1/2)
+2026-10-25 18:01:10,441 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 1144164, ORCID (1/2)
+2026-10-25 18:01:10,441 - ontology_pipeline - INFO - Makale 1180073 yazar bilgisi içermiyor
+2026-10-25 18:01:10,442 - ontology_pipeline - INFO - Makale 1180594 yazar bilgisi içermiyor
+2026-10-25 18:01:10,444 - ontology_pipeline - WARNING - Yazar alan uyumsuz: makale 923450, kurum (2/3)
+2026-10-25 18:01:10,447 - ontology_pipeline - INFO - Successfully processed 256 articles
+2026-10-25 18:01:10,448 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/yazar_alan_uyumsuzluklari.json
+2026-10-25 18:01:10,457 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/nihai_veri_seti.json
+2026-10-25 18:01:10,457 - ontology_pipeline - INFO - Saved integrated data to outputs/mayisv3/nihai_veri_seti.json
+2026-10-25 18:01:10,458 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/nihai_veri_seti_istatistikler.json
+2026-10-25 18:01:10,458 - ontology_pipeline - INFO - Saved statistics to outputs/mayisv3/nihai_veri_seti_istatistikler.json
+2026-10-25 18:01:11,144 - ontology_pipeline - INFO - Starting ontology population (publication-centric model)...
+2026-10-25 18:01:11,152 - ontology_pipeline - INFO - Loaded schema with 374 triples
+2026-10-25 18:01:11,166 - ontology_pipeline - INFO - Loaded 256 article-topic records for provenance (evidence).
+2026-10-25 18:01:11,167 - ontology_pipeline - INFO - Anlamsal eşanlamlılar (K6) yüklendi: 4 varyant.
+2026-10-25 18:01:11,169 - ontology_pipeline - INFO - Yazımsal varyantlar yüklendi: 13 varyant, 12 kavram.
+2026-10-25 18:01:11,169 - ontology_pipeline - INFO - Loaded 256 publications and 741 topic labels
+2026-10-25 18:01:11,169 - ontology_pipeline - INFO - Creating SKOS concept scheme + topic individuals...
+2026-10-25 18:01:11,174 - ontology_pipeline - INFO - Provenance derlendi: 741 etiket (705 extraction, 36 llm_derived, 0 unknown).
+2026-10-25 18:01:11,212 - ontology_pipeline - INFO - Created 741 topic individuals
+2026-10-25 18:01:11,212 - ontology_pipeline - INFO - Adding topic relationships (broader/narrower/related)...
+2026-10-25 18:01:11,221 - ontology_pipeline - INFO - Topic relationships: added=835, skipped_unknown_type=0, skipped_unknown_endpoints=0. Breakdown={'related': 399, 'broader': 436}
+2026-10-25 18:01:11,221 - ontology_pipeline - INFO - Populating ontology with 256 publications...
+2026-10-25 18:01:11,291 - ontology_pipeline - INFO - Computing SKOS broader/narrower transitive closure...
+2026-10-25 18:01:11,296 - ontology_pipeline - INFO - Added 1224 transitive SKOS triples
+2026-10-25 18:01:11,310 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/tam_bilim_ontolojisi_dogrulama.json
+2026-10-25 18:01:11,525 - ontology_pipeline - INFO - Ontology saved to outputs/mayisv3/tam_bilim_ontolojisi.owl
+2026-10-25 18:01:11,526 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/tam_bilim_ontolojisi_istatistikler.json
+2026-10-25 18:01:11,526 - ontology_pipeline - INFO - Ontology population completed successfully
+2026-10-25 18:01:11,529 - ontology_pipeline - INFO - Run manifest saved to outputs/mayisv3/owl_sema_doldur_kunyesi.json
+2026-10-28 04:53:16,828 - ontology_pipeline - INFO - Starting ontology schema creation (publication-centric model)...
+2026-10-28 04:53:16,829 - ontology_pipeline - INFO - Creating classes...
+2026-10-28 04:53:16,829 - ontology_pipeline - INFO - Creating ontology classes (publication-centric)...
+2026-10-28 04:53:16,830 - ontology_pipeline - INFO - Created 21 classes with 11 local and 13 external subClassOf axioms
+2026-10-28 04:53:16,830 - ontology_pipeline - INFO - Creating datatype properties...
+2026-10-28 04:53:16,831 - ontology_pipeline - INFO - Creating datatype properties...
+2026-10-28 04:53:16,832 - ontology_pipeline - INFO - Created 25 datatype properties
+2026-10-28 04:53:16,832 - ontology_pipeline - INFO - Creating object properties...
+2026-10-28 04:53:16,832 - ontology_pipeline - INFO - Creating object properties...
+2026-10-28 04:53:16,833 - ontology_pipeline - INFO - Created 20 object properties and 10 inverse pairs
+2026-10-28 04:53:16,834 - ontology_pipeline - INFO - Adding ontology metadata...
+2026-10-28 04:53:16,835 - ontology_pipeline - INFO - Added ontology metadata
+2026-10-28 04:53:16,835 - ontology_pipeline - INFO - Adding constraints...
+2026-10-28 04:53:16,835 - ontology_pipeline - INFO - Added ontology constraints
+2026-10-28 04:53:16,836 - ontology_pipeline - INFO - Schema validation passed
+2026-10-28 04:53:16,844 - ontology_pipeline - INFO - Schema saved to outputs/mayisv3/bilim_ontolojisi_sema.owl
+2026-10-28 04:53:16,846 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/bilim_ontolojisi_sema_istatistikler.json
+2026-10-28 04:53:16,846 - ontology_pipeline - INFO - Ontology schema creation completed successfully
+2026-10-28 04:53:16,847 - ontology_pipeline - INFO - Run manifest saved to outputs/mayisv3/owl_sema_olustur_kunyesi.json
+2026-10-28 04:53:16,938 - ontology_pipeline - INFO - Starting ontology population (publication-centric model)...
+2026-10-28 04:53:16,956 - ontology_pipeline - INFO - Loaded schema with 374 triples
+2026-10-28 04:53:16,987 - ontology_pipeline - INFO - Loaded 256 article-topic records for provenance (evidence).
+2026-10-28 04:53:16,996 - ontology_pipeline - INFO - Anlamsal eşanlamlılar (K6) yüklendi: 4 varyant.
+2026-10-28 04:53:17,004 - ontology_pipeline - INFO - Yazımsal varyantlar yüklendi: 13 varyant, 12 kavram.
+2026-10-28 04:53:17,005 - ontology_pipeline - INFO - Loaded 256 publications and 741 topic labels
+2026-10-28 04:53:17,006 - ontology_pipeline - INFO - Creating SKOS concept scheme + topic individuals...
+2026-10-28 04:53:17,035 - ontology_pipeline - INFO - Provenance derlendi: 741 etiket (705 extraction, 36 llm_derived, 0 unknown).
+2026-10-28 04:53:17,108 - ontology_pipeline - INFO - Created 741 topic individuals
+2026-10-28 04:53:17,108 - ontology_pipeline - INFO - Adding topic relationships (broader/narrower/related)...
+2026-10-28 04:53:17,121 - ontology_pipeline - INFO - Topic relationships: added=835, skipped_unknown_type=0, skipped_unknown_endpoints=0. Breakdown={'related': 399, 'broader': 436}
+2026-10-28 04:53:17,121 - ontology_pipeline - INFO - Populating ontology with 256 publications...
+2026-10-28 04:53:17,246 - ontology_pipeline - INFO - Computing SKOS broader/narrower transitive closure...
+2026-10-28 04:53:17,253 - ontology_pipeline - INFO - Added 1224 transitive SKOS triples
+2026-10-28 04:53:17,273 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/tam_bilim_ontolojisi_dogrulama.json
+2026-10-28 04:53:17,706 - ontology_pipeline - INFO - Ontology saved to outputs/mayisv3/tam_bilim_ontolojisi.owl
+2026-10-28 04:53:17,707 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/tam_bilim_ontolojisi_istatistikler.json
+2026-10-28 04:53:17,707 - ontology_pipeline - INFO - Ontology population completed successfully
+2026-10-28 04:53:17,710 - ontology_pipeline - INFO - Run manifest saved to outputs/mayisv3/owl_sema_doldur_kunyesi.json
+2026-10-30 02:01:11,745 - ontology_pipeline - INFO - Starting ontology schema creation (publication-centric model)...
+2026-10-30 02:01:11,746 - ontology_pipeline - INFO - Creating classes...
+2026-10-30 02:01:11,746 - ontology_pipeline - INFO - Creating ontology classes (publication-centric)...
+2026-10-30 02:01:11,747 - ontology_pipeline - INFO - Created 22 classes with 11 local and 14 external subClassOf axioms
+2026-10-30 02:01:11,747 - ontology_pipeline - INFO - Creating datatype properties...
+2026-10-30 02:01:11,747 - ontology_pipeline - INFO - Creating datatype properties...
+2026-10-30 02:01:11,748 - ontology_pipeline - INFO - Created 25 datatype properties
+2026-10-30 02:01:11,749 - ontology_pipeline - INFO - Creating object properties...
+2026-10-30 02:01:11,749 - ontology_pipeline - INFO - Creating object properties...
+2026-10-30 02:01:11,750 - ontology_pipeline - INFO - Created 20 object properties and 10 inverse pairs
+2026-10-30 02:01:11,750 - ontology_pipeline - INFO - Adding ontology metadata...
+2026-10-30 02:01:11,751 - ontology_pipeline - INFO - Added ontology metadata
+2026-10-30 02:01:11,751 - ontology_pipeline - INFO - Adding constraints...
+2026-10-30 02:01:11,752 - ontology_pipeline - INFO - Added ontology constraints
+2026-10-30 02:01:11,752 - ontology_pipeline - INFO - Schema validation passed
+2026-10-30 02:01:11,761 - ontology_pipeline - INFO - Schema saved to outputs/mayisv3/bilim_ontolojisi_sema.owl
+2026-10-30 02:01:11,762 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/bilim_ontolojisi_sema_istatistikler.json
+2026-10-30 02:01:11,762 - ontology_pipeline - INFO - Ontology schema creation completed successfully
+2026-10-30 02:01:11,763 - ontology_pipeline - INFO - Run manifest saved to outputs/mayisv3/owl_sema_olustur_kunyesi.json
+2026-10-30 02:01:11,841 - ontology_pipeline - INFO - Starting ontology population (publication-centric model)...
+2026-10-30 02:01:11,851 - ontology_pipeline - INFO - Loaded schema with 380 triples
+2026-10-30 02:01:11,866 - ontology_pipeline - INFO - Loaded 256 article-topic records for provenance (evidence).
+2026-10-30 02:01:11,866 - ontology_pipeline - INFO - Anlamsal eşanlamlılar (K6) yüklendi: 4 varyant.
+2026-10-30 02:01:11,868 - ontology_pipeline - INFO - Yazımsal varyantlar yüklendi: 13 varyant, 12 kavram.
+2026-10-30 02:01:11,868 - ontology_pipeline - INFO - Loaded 256 publications and 741 topic labels
+2026-10-30 02:01:11,869 - ontology_pipeline - INFO - Creating SKOS concept scheme + topic individuals...
+2026-10-30 02:01:11,876 - ontology_pipeline - INFO - Provenance derlendi: 741 etiket (705 extraction, 36 llm_derived, 0 unknown).
+2026-10-30 02:01:11,934 - ontology_pipeline - INFO - Created 741 topic individuals
+2026-10-30 02:01:11,934 - ontology_pipeline - INFO - Adding topic relationships (broader/narrower/related)...
+2026-10-30 02:01:11,946 - ontology_pipeline - INFO - Topic relationships: added=835, skipped_unknown_type=0, skipped_unknown_endpoints=0. Breakdown={'related': 399, 'broader': 436}
+2026-10-30 02:01:11,947 - ontology_pipeline - INFO - Populating ontology with 256 publications...
+2026-10-30 02:01:12,068 - ontology_pipeline - INFO - Computing SKOS broader/narrower transitive closure...
+2026-10-30 02:01:12,075 - ontology_pipeline - INFO - Added 1224 transitive SKOS triples
+2026-10-30 02:01:12,095 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/tam_bilim_ontolojisi_dogrulama.json
+2026-10-30 02:01:12,484 - ontology_pipeline - INFO - Ontology saved to outputs/mayisv3/tam_bilim_ontolojisi.owl
+2026-10-30 02:01:12,484 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/tam_bilim_ontolojisi_istatistikler.json
+2026-10-30 02:01:12,485 - ontology_pipeline - INFO - Ontology population completed successfully
+2026-10-30 02:01:12,488 - ontology_pipeline - INFO - Run manifest saved to outputs/mayisv3/owl_sema_doldur_kunyesi.json
+2026-11-01 17:06:13,592 - ontology_pipeline - INFO - Starting ontology population (publication-centric model)...
+2026-11-01 17:06:13,603 - ontology_pipeline - INFO - Loaded schema with 380 triples
+2026-11-01 17:06:13,616 - ontology_pipeline - INFO - Loaded 256 article-topic records for provenance (evidence).
+2026-11-01 17:06:13,618 - ontology_pipeline - INFO - Anlamsal eşanlamlılar (K6) yüklendi: 4 varyant.
+2026-11-01 17:06:13,619 - ontology_pipeline - INFO - Yazımsal varyantlar yüklendi: 13 varyant, 12 kavram.
+2026-11-01 17:06:13,620 - ontology_pipeline - INFO - Loaded 256 publications and 741 topic labels
+2026-11-01 17:06:13,620 - ontology_pipeline - INFO - Creating SKOS concept scheme + topic individuals...
+2026-11-01 17:06:13,627 - ontology_pipeline - INFO - Provenance derlendi: 741 etiket (705 extraction, 36 llm_derived, 0 unknown).
+2026-11-01 17:06:13,708 - ontology_pipeline - INFO - Created 741 topic individuals
+2026-11-01 17:06:13,708 - ontology_pipeline - INFO - Adding topic relationships (broader/narrower/related)...
+2026-11-01 17:06:13,720 - ontology_pipeline - INFO - Topic relationships: added=835, skipped_unknown_type=0, skipped_unknown_endpoints=0. Breakdown={'related': 399, 'broader': 436}
+2026-11-01 17:06:13,721 - ontology_pipeline - INFO - Populating ontology with 256 publications...
+2026-11-01 17:06:13,836 - ontology_pipeline - INFO - Computing SKOS broader/narrower transitive closure...
+2026-11-01 17:06:13,843 - ontology_pipeline - INFO - Added 1224 transitive SKOS triples
+2026-11-01 17:06:13,891 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/tam_bilim_ontolojisi_dogrulama.json
+2026-11-01 17:06:14,276 - ontology_pipeline - INFO - Ontology saved to outputs/mayisv3/tam_bilim_ontolojisi.owl
+2026-11-01 17:06:14,277 - ontology_pipeline - INFO - Data saved to outputs/mayisv3/tam_bilim_ontolojisi_istatistikler.json
+2026-11-01 17:06:14,277 - ontology_pipeline - INFO - Ontology population completed successfully
+2026-11-01 17:06:14,280 - ontology_pipeline - INFO - Run manifest saved to outputs/mayisv3/owl_sema_doldur_kunyesi.json

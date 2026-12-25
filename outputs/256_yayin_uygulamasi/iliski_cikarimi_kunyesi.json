@@ -1,0 +1,79 @@
+{
+  "step_name": "iliski_cikarimi",
+  "timestamp": "2026-10-24T17:39:02.916747Z",
+  "provider": "openai",
+  "model": "gpt-5.4",
+  "temperature": 0.1,
+  "input_files": [
+    {
+      "path": "outputs/mayisv3/tekil_konu_basliklari.json",
+      "sha256": "5cc6531ec0c4d888e7aeb7bb39631ecb09ecaf234fe8648532728b4f5632b4d3",
+      "size_bytes": 19886
+    }
+  ],
+  "output_files": [
+    {
+      "path": "outputs/mayisv3/ontoloji_iliskileri.json",
+      "sha256": "108bb4c696258aebb127e005e079427cd1d686c039ff026603d72668cc2a1ca6",
+      "size_bytes": 156120
+    },
+    {
+      "path": "outputs/mayisv3/ontoloji_iliskileri_istatistikler.json",
+      "sha256": "d7a80c31d07ab237e83fcd1e458ef3e098c22b15665deecd8c78eee75cad4d53",
+      "size_bytes": 590
+    },
+    {
+      "path": "outputs/mayisv3/hiyerarsi_dogrulama_esanlamli.json",
+      "sha256": "c7773e8b668057c4f5e4108ff015dcbe6fe9f5d97a140eef92d0401c666cb370",
+      "size_bytes": 66553
+    }
+  ],
+  "counts": {
+    "total_labels": 709,
+    "total_clusters": 69,
+    "total_relationships": 578,
+    "type.related": 433,
+    "type.broader": 145,
+    "priors_loaded": 270,
+    "priors_nudge_applied": 0,
+    "priors_injected_post_llm": 18,
+    "priors_skipped_label_missing": 185,
+    "priors_skipped_already_exists": 12,
+    "priors_skipped_cycle": 0,
+    "prior_dogrulama.karar.related": 51,
+    "prior_dogrulama.karar.broader": 18,
+    "prior_dogrulama.karar.ters": 1,
+    "prior_dogrulama.karar.yok": 4,
+    "prior_dogrulama.uygulanan.broader": 18,
+    "prior_dogrulama.aday": 74,
+    "esanlamli_taramasi.enabled": true,
+    "esanlamli_taramasi.esik": 0.85,
+    "esanlamli_taramasi.esik_ustu_cift": 137,
+    "esanlamli_taramasi.aday": 137,
+    "esanlamli_taramasi.cift_cos_ge_0.80": 303,
+    "esanlamli_taramasi.cift_cos_ge_0.85": 137,
+    "esanlamli_taramasi.cift_cos_ge_0.90": 46,
+    "esanlamli_taramasi.cift_cos_ge_0.95": 1,
+    "esanlamli_taramasi.karar.related": 88,
+    "esanlamli_taramasi.karar.broader": 37,
+    "esanlamli_taramasi.karar.yok": 8,
+    "esanlamli_taramasi.karar.es_anlamli": 3,
+    "esanlamli_taramasi.karar.ters": 1
+  },
+  "script": "iliski_cikarimi.py",
+  "ontology_namespace": "http://bilim.ontolojisi.org/turkce#",
+  "notes": "İlişki türleri broader+related ile sınırlı. Promt güçlendirildi (karar testi, yön kuralı, öncelik kuralı). Etiketler evidence bağlamı ile zenginleştirildi. Konu çıkarımı aşamasındaki high-confidence hierarchy priors (similarity>=0.70) LLM sonrası post-injection ile entegre edildi. Üçlü ablation (off / nudge=0.30 / nudge=0) sonucu nudge=0 optimal bulundu; varsayılan değer 0.0 olarak ayarlandı (env: USE_HIERARCHY_PRIORS, PRIOR_SIMILARITY_THRESHOLD, PRIOR_NUDGE_WEIGHT).",
+  "extra_config": {
+    "clustering_config": {
+      "algorithm": "kmeans",
+      "min_cluster_size": 10,
+      "random_state": 42,
+      "n_init": 10,
+      "cross_cluster_pass": false,
+      "use_hierarchy_priors": true,
+      "prior_similarity_threshold": 0.7,
+      "prior_nudge_weight": 0.0
+    },
+    "verify_priors": true
+  }
+}

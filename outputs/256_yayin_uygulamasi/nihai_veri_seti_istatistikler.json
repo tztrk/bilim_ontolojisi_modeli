@@ -1,0 +1,16 @@
+{
+  "total_articles": 256,
+  "articles_with_topics": 248,
+  "articles_with_keywords": 255,
+  "articles_with_doi": 256,
+  "total_authors": 408,
+  "unique_journals": 2,
+  "year_distribution": {
+    "2025": 55,
+    "2024": 38,
+    "2023": 39,
+    "2022": 49,
+    "2021": 69,
+    "2026": 6
+  }
+}

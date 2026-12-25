@@ -1,0 +1,5010 @@
+{
+  "labels": [
+    "21. yüzyıl becerileri",
+    "afet kütüphaneciliği",
+    "aile eğitimi",
+    "akademik dil eğitimi",
+    "akademik etik",
+    "akademik görünürlük",
+    "akademik hareketlilik",
+    "akademik kütüphaneler",
+    "akademik sosyal ağ kullanımı",
+    "akademik sosyal ağ platformları",
+    "akademik sosyal ağlar",
+    "akademik teşvik sistemleri",
+    "akademik yayıncılık",
+    "akademik yazma teknikleri",
+    "akademik yazım süreci",
+    "akademik yolculuk",
+    "akademisyen tutumları",
+    "akran makale atıf etkisi",
+    "akran makaleler",
+    "aktif yaşlanma yaklaşımı",
+    "alman eğitimi",
+    "altıncı basım",
+    "anahtar kelime ataması",
+    "anı",
+    "anı yazımı",
+    "anı yazısı",
+    "anıtkabir anı defteri",
+    "arama etkileşimleri",
+    "araştırma değerlendirme",
+    "araştırma değerlendirme sistemleri",
+    "araştırma kalitesi",
+    "araştırma kütüphaneleri",
+    "araştırma makalesi",
+    "araştırma metodolojisi",
+    "araştırma planlaması",
+    "araştırma uygulama boşluğu",
+    "araştırma yöntemleri",
+    "araştırmacı uygulayıcı iş birliği",
+    "arşiv araştırmaları",
+    "arşiv belge özetleri",
+    "arşiv belgeleri",
+    "arşiv kayıt sayısı",
+    "arşiv materyaline erişim",
+    "arşiv stajları",
+    "arşiv standartları",
+    "arşivcilik",
+    "arşivcilik tarihi",
+    "arşivsel tanımlama",
+    "atıf analizi",
+    "aydınlanma felsefesi",
+    "açık atıf verisi",
+    "açık bilim",
+    "açık bilim uygulamaları",
+    "açık erişim politikaları",
+    "açık erişim yayıncılığı",
+    "açık eğitim kaynakları",
+    "açıklanabilir yapay zekâ",
+    "açılış konuşması",
+    "bakış açıları",
+    "batılılaşma",
+    "beceri geliştirme",
+    "belediye kütüphaneleri",
+    "belge düzeyinde tanımlama",
+    "belge yönetimi",
+    "belge yönetimi sistemleri",
+    "belge özetleri",
+    "bibliyografik denetim",
+    "bibliyografik inceleme",
+    "bibliyografik tanımlama",
+    "bibliyometri",
+    "bilgelik ölçeği",
+    "bilgi doğrulama",
+    "bilgi ekonomisi",
+    "bilgi erişim davranışları",
+    "bilgi erişim sistemleri",
+    "bilgi erişimi",
+    "bilgi güvenliği",
+    "bilgi güvenliği yönetimi",
+    "bilgi hizmetleri",
+    "bilgi iktidar ilişkisi",
+    "bilgi kaynakları",
+    "bilgi kaynağı türleri",
+    "bilgi merkezi türleri",
+    "bilgi merkezleri",
+    "bilgi merkezlerinde yönetim",
+    "bilgi mimarisi",
+    "bilgi okuryazarlığı",
+    "bilgi okuryazarlığı becerileri",
+    "bilgi okuryazarlığı programları",
+    "bilgi organizasyonu",
+    "bilgi teknolojileri",
+    "bilgi teknolojileri becerileri",
+    "bilgi toplumu",
+    "bilgi uzmanlarının teknoloji kabulü",
+    "bilgi uzmanı tutumları",
+    "bilgi ve belge yönetimi",
+    "bilgi ve iletişim teknolojileri",
+    "bilgi yönetim sistemleri",
+    "bilgi yönetimi",
+    "bilgibilim makaleleri",
+    "bilginin toplumsallaşması",
+    "bilgiye erişim",
+    "bilimde kadınlar",
+    "bilimsel dergiler",
+    "bilimsel iletişim",
+    "bilimsel yazı",
+    "biyografik kaynaklar",
+    "biçimlendirme ve sunum",
+    "bütçe yetersizliği",
+    "bütçeleme planlaması",
+    "bütünleşik sistemler",
+    "bütünleştirilmiş ders eğitimi",
+    "büyük veri yönetimi",
+    "cinsiyet eşitliği planları",
+    "covid 19 etkisi",
+    "covid 19 pandemisi",
+    "covid 19 salgını",
+    "cumhuriyet dönemi kütüphaneleri",
+    "davranışsal izleme",
+    "demografik değişkenler",
+    "dergi editörlüğü",
+    "dergi etki faktörü",
+    "dergi içeriği tanıtımı",
+    "dergi sayısı tanıtımı",
+    "ders kitabı etkinlikleri",
+    "değerlendirme perspektifi",
+    "dijital beşerî bilimler",
+    "dijital dönüşüm",
+    "dijital dönüşüm yönetimi",
+    "dijital erişilebilirlik",
+    "dijital eğitim",
+    "dijital eşitsizlik",
+    "dijital insani bilimler",
+    "dijital katılımcı sözlükler",
+    "dijital kütüphaneler",
+    "dijital müzecilik",
+    "dijital okuryazarlık becerisi",
+    "dijital okuryazarlık eğitimi",
+    "dijital savunuculuk",
+    "dijital yetkinlik düzeyi",
+    "dijital çocuk kitaplığı",
+    "dijital şeffaflık",
+    "dijital şikâyet yönetimi",
+    "disiplinler arası yaklaşım",
+    "disiplinlerarası araştırmalar",
+    "disiplinlerarası çalışmalar",
+    "doküman türleri",
+    "doküman türü tutarlılığı",
+    "duygusal perspektif",
+    "dünya kütüphaneleri",
+    "düzeltme",
+    "düşünme",
+    "e kitap okuma",
+    "e kitap sağlama",
+    "e kitap uygulamaları",
+    "ebeveyn bebek etkileşimi",
+    "ebeveyn bebek kitap etkileşimi",
+    "ebys benimsemesi",
+    "editoryal değişim",
+    "editoryal içerik",
+    "editoryal sunuş",
+    "editör değişikliği",
+    "editörden yazısı",
+    "editöre mektup",
+    "ekoterapötik mekânlar",
+    "elektronik belge yönetim sistemi",
+    "elektronik belge yönetimi",
+    "elektronik belgelerde risk",
+    "elektronik kaynak paylaşımı",
+    "elektronik kaynak yönetimi",
+    "eleştirel okuma becerisi",
+    "eleştirel perspektif",
+    "enformasyon toplumu",
+    "engelli bireyler",
+    "engelliler için erişim",
+    "engellilik ve kütüphanecilik",
+    "entelektüel kontrol",
+    "erasmus bip",
+    "erasmus hareketliliği",
+    "erişilebilirlik sorunları",
+    "erişim algoritmaları",
+    "erişim kontrol listesi",
+    "erişim sorunları",
+    "erken cumhuriyet dönemi",
+    "erken çocukluk dönemi",
+    "erken çocukluk eğitimi",
+    "erken çocukluk yaşam becerileri",
+    "eser öneri sistemi",
+    "etik algıları",
+    "etik farkındalığı",
+    "etkileşimli kitap okuma",
+    "etkileşimli oyunlar",
+    "etkileşimli platformlar",
+    "etkileşimli web platformu",
+    "eylem araştırması",
+    "eğitim değerlendirmesi",
+    "eğitim etkililiği",
+    "eğitim politikaları",
+    "eğitim teknolojileri",
+    "eğitimde dijitalleşme",
+    "eğitimde yapay zeka",
+    "eğitsel öğeler",
+    "eşekli kütüphane",
+    "felsefe",
+    "film çözümlemesi",
+    "fiziksel engelli öğrenciler",
+    "geleneksel kütüphanecilik",
+    "geri çekilen makaleler",
+    "geri çekilme oranları",
+    "geçici barınma merkezi kütüphaneleri",
+    "geçici bilgi ihtiyacı",
+    "giriş mekânı",
+    "gizlilik dereceli belgeler",
+    "google haritalar",
+    "görsel kültür mirası",
+    "güncel araştırmalar",
+    "güncel arşiv konuları",
+    "güncel yaklaşım",
+    "güvenirlik analizi",
+    "güvenlik riskleri",
+    "haber algısı",
+    "haber eğitimi",
+    "haber kullanıcıları",
+    "haber okuryazarlığı",
+    "haber tanımlama",
+    "haber tüketimi",
+    "hafızı kütüb",
+    "halk kütüphaneleri",
+    "halk kütüphanesi bildirgesi",
+    "halk kütüphanesi etkinlikleri",
+    "halk kütüphanesi hizmetleri",
+    "halk kütüphanesi çalışanları",
+    "halk sağlığı kütüphaneciliği",
+    "halkevi kütüphaneleri",
+    "harf dönüşümü",
+    "hemşirelik tezleri",
+    "hemşirelik öğrencileri",
+    "hibrit eğitimde eşitsizlik",
+    "hibrit konferanslar",
+    "hizmet dönüşümü",
+    "hizmet içi eğitim",
+    "hukuk bilgisi",
+    "ideolojik posterler",
+    "ihale iptal nedenleri",
+    "ihale süreçleri",
+    "ikinci hayat",
+    "iktidar analizi",
+    "iktidar ilişkileri",
+    "il halk kütüphaneleri",
+    "ilahiyat araştırmaları",
+    "iletişim mahremiyeti",
+    "ilgi sıralamaları",
+    "ingilizce akademik yazma",
+    "insan kaynakları analitiği",
+    "insan kaynakları yönetimi",
+    "insan robot etkileşimi",
+    "interdisipliner araştırma",
+    "interdisipliner yayın kalıpları",
+    "internet araçları",
+    "intihal eğitimi",
+    "ispanyolca öğretimi",
+    "iç kapak",
+    "iç mekân pazarlaması",
+    "içerik analizi",
+    "iş tatmini",
+    "iş yeri örgüt kültürü",
+    "işe angaje olma",
+    "işletmeci perspektifi",
+    "kadın algısı",
+    "kadın sağlığı hemşireliği",
+    "kadınların deneyimleri",
+    "kalkınma hedefleri",
+    "kampüs alanları",
+    "kamu diplomasisi",
+    "kamu yönetimi",
+    "kamusal yaşam perspektifi",
+    "kapsayıcı çocuk kütüphanesi",
+    "karakter özellikleri",
+    "karikatür arşivleri",
+    "karikatür koleksiyonları",
+    "karolenj rönesansı",
+    "kartografik materyal",
+    "karşılaştırmalı tanıtım",
+    "kataloglama",
+    "kataloglama kuralları",
+    "katılımcı elektronik sözlükler",
+    "kavramsal yaklaşım",
+    "kaynak seçim kriterleri",
+    "kaynak tanımlama erişim",
+    "kaynakça analizi",
+    "kaçış odası oyunu",
+    "kirkpatrick modeli",
+    "kitap bağışı",
+    "kitap eleştirisi",
+    "kitap incelemesi",
+    "kitap kıyımı",
+    "kitap mühürleri",
+    "kitap okuma kültürü",
+    "kitap sahipliği",
+    "kitap tanıtımı",
+    "kitap tarihi",
+    "kitap ticareti",
+    "kitap önerisi ölçütleri",
+    "kişilik kültü",
+    "kişisel hakların korunması",
+    "kişisel veri farkındalığı",
+    "kişisel verilerin korunması",
+    "klinik kütüphane hizmetleri",
+    "koleksiyon yönetimi",
+    "kolektif hafıza",
+    "konferans programı",
+    "konu erişimi",
+    "konu indeksleme",
+    "konu kategorizasyonu",
+    "kronik bilgi yoksulluğu",
+    "kullanıcı davranışı analizi",
+    "kullanıcı deneyimi tasarımı",
+    "kullanıcı eğitimleri",
+    "kullanıcı memnuniyeti",
+    "kullanıcı odaklı koleksiyon geliştirme",
+    "kullanıcı perspektifi",
+    "kullanıcı çalışmaları",
+    "kullanılabilirlik kontrol listesi",
+    "kullanılabilirlik kriterleri",
+    "kuramsal araştırmalar",
+    "kurum kültürü",
+    "kurum yönetimi",
+    "kurumsal benimseme",
+    "kurumsal değerlendirme",
+    "kurumsal eğitim değerlendirmesi",
+    "kurumsal sistem yönetimi",
+    "kurumsal süreçler",
+    "kültür kurumları",
+    "kültür politikası",
+    "kültür tarihi",
+    "kültür verisi yönetimi",
+    "kültüre hizmet ödülleri",
+    "kültürel bellek çalışmaları",
+    "kültürel diplomasi",
+    "kültürel miras koleksiyonları",
+    "kültürel mirasa erişim",
+    "kültürel programlama",
+    "küresel kuruluşlar",
+    "küreselleşme",
+    "kütüphane algısı",
+    "kütüphane bilgi hizmetleri",
+    "kütüphane bilişimi",
+    "kütüphane binaları",
+    "kütüphane eleştirileri",
+    "kütüphane enformasyon bilimi",
+    "kütüphane farkındalığı",
+    "kütüphane haftası",
+    "kütüphane haftası tarihi",
+    "kütüphane hizmetleri",
+    "kütüphane ihaleleri",
+    "kütüphane inovasyonu",
+    "kütüphane kafeler",
+    "kütüphane kararları",
+    "kütüphane kaynakları",
+    "kütüphane konsorsiyumları",
+    "kütüphane kuruluşu",
+    "kütüphane mekânları",
+    "kütüphane metaforları",
+    "kütüphane müfettişliği",
+    "kütüphane mühürleri",
+    "kütüphane personeli",
+    "kütüphane programları",
+    "kütüphane sevgisi",
+    "kütüphane talanı",
+    "kütüphane tarihi",
+    "kütüphane tasarım ölçütleri",
+    "kütüphane tasarımı",
+    "kütüphane tasfiyesi",
+    "kütüphane teknolojileri",
+    "kütüphane türleri",
+    "kütüphane uygulamaları",
+    "kütüphane web siteleri",
+    "kütüphane yangınları",
+    "kütüphane yeniden yapılandırma",
+    "kütüphane yönetimi",
+    "kütüphane çalışanları etiği",
+    "kütüphaneci eğitimi",
+    "kütüphanecilik",
+    "kütüphanecilik aktivizmi",
+    "kütüphanecilik etiği",
+    "kütüphanecilik etkinlikleri",
+    "kütüphanecilik eğitimi",
+    "kütüphanecilik hizmetleri",
+    "kütüphanecilik mesleği",
+    "kütüphanecilik ve bilgi bilim",
+    "kütüphaneler",
+    "kütüphanelerde yapay zekâ",
+    "kütüphanelerin rolü",
+    "kütüphanelerin toplumsal rolü",
+    "lda algoritması",
+    "lisans anlaşmaları",
+    "literatür taraması",
+    "makerspace",
+    "makinece okunabilir veri",
+    "manastır kütüphaneleri",
+    "marc formatı",
+    "marksist leninist kitaplar",
+    "materyal kataloglama",
+    "materyal talep süreçleri",
+    "medya temsilleri",
+    "mekân tasarımı",
+    "mekânsal erişilebilirlik",
+    "mentor rolü",
+    "mentorluk",
+    "mentörlük metodolojisi",
+    "meslek etiği ilkeleri",
+    "meslek yaşamı",
+    "mesleki deneyim",
+    "mesleki etik ilkeleri",
+    "mesleki eğitim",
+    "mesleki savunuculuk",
+    "mesleki yaşam",
+    "metafor analizi",
+    "metaforik algılar",
+    "metaverse",
+    "metin aktarımı",
+    "metin madenciliği",
+    "mobil sağlık uygulamaları",
+    "model lisanslar",
+    "modern edebiyat",
+    "modern kütüphanecilik",
+    "mühür kullanım alanları",
+    "mühür tarihçesi",
+    "mülteci entegrasyonu",
+    "müzakere süreci",
+    "müze deneyimi",
+    "müze sergileri",
+    "müzecilik etiği",
+    "nazizm ideolojisi",
+    "nesnelerin interneti",
+    "nicel araştırmalar",
+    "nicel içerik analizi",
+    "nitel değerlendirme",
+    "niyet eylem uyumu",
+    "normalleşme süreci",
+    "nöro bilgi bilimi",
+    "okul dışı eğitim",
+    "okul kütüphane yönetimi",
+    "okul kütüphaneciliği",
+    "okul kütüphaneleri",
+    "okul öncesi eğitim",
+    "okul öncesi hizmetler",
+    "okul öncesi kitapları",
+    "okul öncesi çocuklar",
+    "okuma algısı",
+    "okuma amacı",
+    "okuma becerileri",
+    "okuma duyguları",
+    "okuma etkinlikleri",
+    "okuma eğitimi",
+    "okuma kulüpleri",
+    "okuma kültürü",
+    "okuma kültürü edinimi",
+    "okuma projeleri",
+    "okumaya dair duyguların gelişimi",
+    "okunma oranı analizi",
+    "okuryazarlık kampanyası",
+    "olasılıksal konu modellemesi",
+    "olumlu okuma duyguları",
+    "olumsuz tavır nedenleri",
+    "ortaokul kütüphaneleri",
+    "ortaokul öğrencileri",
+    "osmanlı arşivleri",
+    "osmanlı kütüphaneciliği",
+    "osmanlı matbaacılığı",
+    "osmanlı süreli yayınları",
+    "otizm spektrum bozukluğu",
+    "otorite kaydı",
+    "otorite kontrolü",
+    "oyun tasarımı",
+    "pandemi döneminde uzaktan eğitim",
+    "pandemi etkileri",
+    "pandemi sürecinde kütüphanecilik",
+    "panel veri analizi",
+    "paydaş işbirliği",
+    "paydaş perspektifi",
+    "pazarlama stratejileri",
+    "persona vektörleri",
+    "personel değişim programı",
+    "personel eğitim hareketliliği",
+    "personel hareketliliği",
+    "personel tutumları",
+    "personel yetkinliği",
+    "pozitif bilim",
+    "proje yönetimi yazılımı",
+    "psikolojik ilk yardım",
+    "psikolojik travma",
+    "qs dünya sıralamaları",
+    "rdaya geçiş",
+    "resim ögeleri",
+    "resimli çocuk kitapları",
+    "risk yönetimi",
+    "sahaflar ve kitapçılar",
+    "sahaflık geleneği",
+    "sanat arşivleri",
+    "saray kütüphaneleri",
+    "savaş arşivleri",
+    "savaş materyali",
+    "savaş posterleri",
+    "savaş psikolojisi",
+    "savaşı arşivleme",
+    "savunuculuk becerileri",
+    "sayısal uçurum",
+    "sağlama modelleri",
+    "sağlık bilişimi",
+    "sağlıkta dijital okuryazarlık",
+    "serbest erişimli kaynaklar",
+    "serbest erişimli makaleler",
+    "sessizlik nedenleri",
+    "sinema göstergebilimi",
+    "sistem kullanılabilirlik ölçeği",
+    "sistematik derleme perspektifi",
+    "sistematik literatür değerlendirmesi",
+    "sistematik literatür taraması",
+    "sivil toplum aktivistliği",
+    "siyasi tercihler",
+    "sosyal duygusal kazanımlar",
+    "sosyal medya",
+    "sosyal medya analitiği",
+    "sosyal medya arşivleme",
+    "sosyal medya erişimi",
+    "sosyal medya koruma",
+    "sosyal medyayı arşivleme sorunları",
+    "sovyet revizyonizmi",
+    "staj",
+    "staj değerlendirmesi",
+    "staj programı değerlendirmesi",
+    "standart entegrasyonu",
+    "stratejik karar alma",
+    "stratejik planlar",
+    "söylem çözümlemesi",
+    "sözleşmeli kütüphaneciler",
+    "sözleşmeli statü",
+    "süper akıllı toplumlar",
+    "sürdürülebilir kalkınma",
+    "sürdürülebilir kalkınma amaçları",
+    "sürdürülebilir kalkınma hedefleri",
+    "sürdürülebilir kütüphane",
+    "sürdürülebilir kütüphanecilik",
+    "sürdürülebilir okuma kültürü",
+    "sürdürülebilirlik",
+    "süreli yayıncılık",
+    "süreli yayınlar",
+    "sınıflama",
+    "sıralama kriterleri",
+    "tanımlama ve erişim",
+    "tanıtım perspektifi",
+    "tarihi kütüphaneler",
+    "tarihi yapılarda kütüphane işlevi",
+    "tarihsel perspektif",
+    "tasarım odaklı düşünme",
+    "teknoloji kabulü",
+    "teknoloji tabanlı çözümler",
+    "teknolojiye karşı tutum",
+    "teknostres",
+    "tekrarlanabilirlik",
+    "terapötik kütüphaneler",
+    "tez atıf analizi",
+    "tez yazımı",
+    "tezhip eserleri",
+    "toplumsal cinsiyet rolleri",
+    "toplumsal etkileşim",
+    "toplumsal kütüphane algısı",
+    "transhümanizm",
+    "türk arşivciliği",
+    "türk dili öğretimi",
+    "türk kütüphanecilik tarihi",
+    "türk kütüphaneciliği",
+    "türklerde kitap",
+    "türkçe anahtar kelime çıkarımı",
+    "türkçe ders kitapları",
+    "türkçe öğretim programı",
+    "tıp müzeciliği",
+    "tıp müzesi sergileri",
+    "ulusal lisans ilkeleri",
+    "uluslararası deneyim paylaşımı",
+    "unutulma hakkı farkındalığı",
+    "uygulama örnekleri",
+    "uygulayıcı makale yazarlığı",
+    "uzaktan eğitim",
+    "uzaktan eğitim sistemleri",
+    "uzaktan eğitim teknolojileri",
+    "uzman perspektifi",
+    "vakıf kütüphaneleri",
+    "vakıf üniversite kütüphaneleri",
+    "vefat",
+    "veri madenciliği",
+    "veri okuryazarlığı",
+    "veri okuryazarlığı becerileri",
+    "veri olarak koleksiyonlar",
+    "veri sürtünmesi",
+    "veri tabanları",
+    "veri yönetimi politikaları",
+    "veri yönetişimi politikaları",
+    "veri yönetişimi yaklaşımları",
+    "web alıntısı erişilebilirliği",
+    "web erişilebilirliği",
+    "web mimarisi",
+    "yanal okuma",
+    "yapay zekâ",
+    "yapay zekâ güvenliği",
+    "yapay zekâ kullanımı",
+    "yapay zekâ okuryazarlık düzeyleri",
+    "yapay zekâ okuryazarlığı",
+    "yapay zekâ teknolojileri",
+    "yapay zekâ tutumları",
+    "yapay zekâ uygulamaları",
+    "yapay zekâ ölçeği",
+    "yapılandırma süreci",
+    "yayımlanmamış belge",
+    "yayıncılık perspektifi",
+    "yayıncılık tarihi",
+    "yazar adları",
+    "yazar giriş tutarlılığı",
+    "yazar otorite dizini",
+    "yazarlık analizi",
+    "yaşam becerileri programı",
+    "yaşam boyu öğrenme",
+    "yaşam hikayesi",
+    "yaşam öyküleri",
+    "yaşlı dostu kütüphaneler",
+    "yaşlı kullanıcılar",
+    "yedinci basım",
+    "yenilikçi hizmetler",
+    "yetkinlik değerlendirmesi",
+    "yeşil kütüphane bileşenleri",
+    "yeşil kütüphaneler",
+    "yurttaş odaklı şeffaflık",
+    "yönetim",
+    "yöntemsel yeniden üretilebilirlik",
+    "yüksek lisans tezleri",
+    "yüksek çözünürlüklü belgeler",
+    "yükseköğretim yönetimi",
+    "yükseköğretimde sürdürülebilirlik",
+    "ziyaretçi tahminleme",
+    "çalışan sessizliği",
+    "çalışma psikolojisi",
+    "çeviri",
+    "çeviri sistemleri",
+    "çeviri sorunları",
+    "çeviri yazı",
+    "çeviri çocuk kitapları",
+    "çevrim içi eğitim",
+    "çevrim içi kullanıcı davranışı",
+    "çevrim içi staj",
+    "çevrim içi şikâyetler",
+    "çevrimiçi değerlendirme",
+    "çevrimiçi güvenlik",
+    "çevrimiçi hazırlık",
+    "çevrimiçi mahremiyet",
+    "çevrimiçi mahremiyet bilgisi",
+    "çevrimiçi mahremiyet farkındalığı",
+    "çevrimiçi toplantılar",
+    "çevrimiçi uygulamalar",
+    "çin sovyet ayrılığı",
+    "çocuk bölümleri",
+    "çocuk e kitapları",
+    "çocuk edebiyatı",
+    "çocuk hizmetleri",
+    "çocuk kitapları",
+    "çocuk kullanıcı hizmetleri",
+    "çocuk kütüphane bölümleri",
+    "çocuk kütüphaneciliği",
+    "çocuk kütüphaneleri",
+    "çocuk kütüphanesi tasarımı",
+    "çocuk yayınları",
+    "çoğaltılabilirlik",
+    "ödüllü kütüphane projeleri",
+    "ölçek geliştirme",
+    "ölçek uyarlama",
+    "ölçme değerlendirme",
+    "ölçüm yöntemleri",
+    "ölüm",
+    "önemli kütüphaneler",
+    "örgüt kültürü",
+    "örgüt kültürü beklentileri",
+    "örgütsel davranış",
+    "örgütsel sessizlik",
+    "öykü türü",
+    "özel arşivler",
+    "özel defter yazısı",
+    "özel gereksinimli çocuklar",
+    "özel üniversite kütüphaneleri",
+    "özyaşam",
+    "öğrenci değerlendirmesi",
+    "öğrenci merkezli eğitim",
+    "öğrenci perspektifi",
+    "öğrenci tutumları",
+    "öğrenci öğrenme stratejileri",
+    "öğrenme stratejileri",
+    "öğrenmeyi öğrenme",
+    "öğretmen ölçekleri",
+    "üniversite açık erişim arşivleri",
+    "üniversite kütüphane web sitesi",
+    "üniversite kütüphaneciliği",
+    "üniversite kütüphaneleri",
+    "üniversite sıralamaları",
+    "üniversitelerde veri yönetişimi",
+    "üretken dil modelleri",
+    "ürün yaşam döngüsü yönetimi",
+    "üst veri yönetimi",
+    "şeffaflık",
+    "şehir planı katalogları",
+    "şûra kararları"
+  ],
+  "relationships": [
+    {
+      "source": "dijital dönüşüm",
+      "type": "related",
+      "target": "dijital dönüşüm yönetimi",
+      "rationale": "Biri dönüşüm süreci, diğeri bu sürecin başarılı yönetimidir."
+    },
+    {
+      "source": "dijital eğitim",
+      "type": "related",
+      "target": "dijital eşitsizlik",
+      "rationale": "Bağlamda hibrit eğitimde dijital eşitsizlik birlikte anılıyor."
+    },
+    {
+      "source": "dijital eğitim",
+      "type": "related",
+      "target": "eğitimde dijitalleşme",
+      "rationale": "Her ikisi eğitim bağlamında dijitalleşme süreçlerine odaklanır."
+    },
+    {
+      "source": "dijital eşitsizlik",
+      "type": "related",
+      "target": "eğitimde dijitalleşme",
+      "rationale": "Eğitimde dijitalleşmenin yaygınlaşması dijital eşitsizlikle ilişkilidir."
+    },
+    {
+      "source": "dijital okuryazarlık becerisi",
+      "type": "related",
+      "target": "dijital okuryazarlık eğitimi",
+      "rationale": "Eğitim, bağlamda ölçülen dijital okuryazarlık becerisini geliştirmeye yöneliktir."
+    },
+    {
+      "source": "21. yüzyıl becerileri",
+      "type": "related",
+      "target": "dijital okuryazarlık becerisi",
+      "rationale": "Dijital okuryazarlık, ölçülen 21. yüzyıl becerileriyle tematik olarak bağlantılıdır."
+    },
+    {
+      "source": "21. yüzyıl becerileri",
+      "type": "related",
+      "target": "dijital yetkinlik düzeyi",
+      "rationale": "Her ikisi bireylerin beceri ve yetkinlik düzeylerinin belirlenmesine odaklanır."
+    },
+    {
+      "source": "dijital yetkinlik düzeyi",
+      "type": "related",
+      "target": "dijital dönüşüm",
+      "rationale": "Dijital dönüşüm bağlamında çalışanların dijital yetkinlik düzeyleri önemlidir."
+    },
+    {
+      "source": "dijital erişilebilirlik",
+      "type": "related",
+      "target": "dijital eşitsizlik",
+      "rationale": "Erişilebilirlik sorunları dijital eşitsizlikle yakından ilişkilidir."
+    },
+    {
+      "source": "dijital savunuculuk",
+      "type": "related",
+      "target": "dijital erişilebilirlik",
+      "rationale": "Dijital dünyada savunuculuk, erişilebilirlik konularında etkin kullanılabilir."
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "afet kütüphaneciliği",
+      "rationale": "Deprem bölgesinde kütüphane hizmeti sunumu, kütüphaneciliğin özel uygulamasıdır."
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "okul kütüphaneciliği",
+      "rationale": "Evidence doğrudan okul kütüphaneleri bağlamında özel bir alanı gösteriyor."
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "üniversite kütüphaneciliği",
+      "rationale": "Evidence, üniversite kütüphaneciliğini alanın özel bir kolu olarak sunuyor."
+    },
+    {
+      "source": "kütüphane personeli",
+      "type": "broader",
+      "target": "sözleşmeli kütüphaneciler",
+      "rationale": "Evidence, çalışan kütüphanecilerin sözleşmeli statüde özel bir grubunu anlatıyor."
+    },
+    {
+      "source": "kütüphanecilik etiği",
+      "type": "broader",
+      "target": "kütüphane çalışanları etiği",
+      "rationale": "Çalışanların meslek etiği algısı, genel kütüphanecilik etiğinin özel görünümüdür."
+    },
+    {
+      "source": "koleksiyon yönetimi",
+      "type": "related",
+      "target": "kütüphanecilik hizmetleri",
+      "rationale": "Kaynak seçim kriterleri ve erişimler, hizmetlerin yürütülmesiyle bağlantılıdır."
+    },
+    {
+      "source": "kütüphane kuruluşu",
+      "type": "related",
+      "target": "kütüphanecilik hizmetleri",
+      "rationale": "Kütüphane ihtiyacı doğrultusunda kuruluş, hizmet sunum bağlamıyla ilişkilidir."
+    },
+    {
+      "source": "kütüphane müfettişliği",
+      "type": "related",
+      "target": "kütüphanecilik mesleği",
+      "rationale": "Müfettişlik, evidence'da mesleki görev deneyimi olarak geçiyor."
+    },
+    {
+      "source": "kütüphane personeli",
+      "type": "related",
+      "target": "kütüphane çalışanları etiği",
+      "rationale": "Çalışanların etik algısı doğrudan personel bağlamında ele alınıyor."
+    },
+    {
+      "source": "kütüphaneci eğitimi",
+      "type": "related",
+      "target": "kütüphane personeli",
+      "rationale": "Evidence, üniversite kütüphanelerinde çalışan kütüphanecilerin gelişimine odaklanıyor."
+    },
+    {
+      "source": "kütüphaneci eğitimi",
+      "type": "related",
+      "target": "kütüphanecilik eğitimi",
+      "rationale": "Her ikisi de kütüphanecilerin eğitimine odaklanır; bağlamları yakın ama IS-A değil."
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "related",
+      "target": "kütüphanecilik ve bilgi bilim",
+      "rationale": "Evidence, kütüphaneciliği bilgi bilim ile disiplinlerarası bağlamda birlikte veriyor."
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "related",
+      "target": "kütüphanecilik mesleği",
+      "rationale": "Evidence, kütüphaneciliği mesleki kimlik ve alan bağlamında ilişkilendiriyor."
+    },
+    {
+      "source": "kütüphanecilik etkinlikleri",
+      "type": "related",
+      "target": "kütüphanecilik mesleği",
+      "rationale": "Kütüphane Haftası ve dernek etkinlikleri mesleki alanla bağlantılıdır."
+    },
+    {
+      "source": "kütüphanecilik eğitimi",
+      "type": "related",
+      "target": "kütüphanecilik mesleği",
+      "rationale": "Bölümde tamamlanan eğitim, mesleğe hazırlık bağlamı taşır."
+    },
+    {
+      "source": "kütüphanecilik hizmetleri",
+      "type": "related",
+      "target": "kütüphanecilik",
+      "rationale": "Hizmetlerin nasıl yapıldığı, alanın uygulama boyutunu gösterir."
+    },
+    {
+      "source": "kütüphanecilik ve bilgi bilim",
+      "type": "related",
+      "target": "kütüphanecilik eğitimi",
+      "rationale": "Disiplinlerarası alan, bölüm ve eğitim bağlamıyla ilişkilidir."
+    },
+    {
+      "source": "erken çocukluk dönemi",
+      "type": "broader",
+      "target": "okul öncesi çocuklar",
+      "rationale": "Bağlamda okul öncesi çocuklar, erken çocukluk 0-8 yaş aralığındadır."
+    },
+    {
+      "source": "erken çocukluk eğitimi",
+      "type": "broader",
+      "target": "okul öncesi eğitim",
+      "rationale": "Bağlamda okul öncesi döneme yönelik bir eğitim programı olarak geçiyor."
+    },
+    {
+      "source": "aile eğitimi",
+      "type": "related",
+      "target": "okul öncesi hizmetler",
+      "rationale": "Bağlamda ailelere yönelik sunulan hizmetlerle aile eğitimi örtüşür."
+    },
+    {
+      "source": "aile eğitimi",
+      "type": "related",
+      "target": "okul öncesi çocuklar",
+      "rationale": "Bağlamda çocuklarını desteklemeye yönelik aile eğitimi vurgulanıyor."
+    },
+    {
+      "source": "aktif yaşlanma yaklaşımı",
+      "type": "related",
+      "target": "yaşlı kullanıcılar",
+      "rationale": "Bağlamda aktif yaşlanma yaklaşımı, yaşlı kullanıcılara hizmetlerle ilişkilidir."
+    },
+    {
+      "source": "ebeveyn bebek etkileşimi",
+      "type": "related",
+      "target": "aile eğitimi",
+      "rationale": "Bağlamda ebeveyn-bebek etkileşimi, aileyi destekleyen eğitimle bağlantılıdır."
+    },
+    {
+      "source": "erken çocukluk dönemi",
+      "type": "related",
+      "target": "erken çocukluk eğitimi",
+      "rationale": "Bağlamda eğitim, erken çocukluk döneminde deneyimlenmektedir."
+    },
+    {
+      "source": "erken çocukluk dönemi",
+      "type": "related",
+      "target": "erken çocukluk yaşam becerileri",
+      "rationale": "Bağlamda yaşam becerileri doğrudan erken çocuklukla ilişkilidir."
+    },
+    {
+      "source": "erken çocukluk dönemi",
+      "type": "related",
+      "target": "okul öncesi hizmetler",
+      "rationale": "Bağlamda okul öncesi hizmetler, erken çocukluk dönemindeki çocuklara yöneliktir."
+    },
+    {
+      "source": "erken çocukluk eğitimi",
+      "type": "related",
+      "target": "okul öncesi hizmetler",
+      "rationale": "Bağlamda eğitim programı ve okul öncesi hizmetler aynı hedef gruba yöneliktir."
+    },
+    {
+      "source": "erken çocukluk yaşam becerileri",
+      "type": "related",
+      "target": "okul öncesi eğitim",
+      "rationale": "Bağlamda yaşam becerileri, okul öncesi eğitim bağlamında geliştirilebilir."
+    },
+    {
+      "source": "okul öncesi eğitim",
+      "type": "related",
+      "target": "okul öncesi hizmetler",
+      "rationale": "Bağlamda ikisi de okul öncesi dönem çocukları ve ailelerine yöneliktir."
+    },
+    {
+      "source": "okul öncesi eğitim",
+      "type": "related",
+      "target": "okul öncesi çocuklar",
+      "rationale": "Bağlamda eğitim programı okul öncesi çocuklar tarafından deneyimlenmektedir."
+    },
+    {
+      "source": "okul öncesi hizmetler",
+      "type": "related",
+      "target": "okul öncesi çocuklar",
+      "rationale": "Bağlamda hizmetler okul öncesi dönem çocuklarına yöneliktir."
+    },
+    {
+      "source": "akademik hareketlilik",
+      "type": "broader",
+      "target": "erasmus hareketliliği",
+      "rationale": "Evidence'da Erasmus Personel Öğretim Hareketliliği geçiyor; Erasmus hareketliliği, akademik hareketliliğin türüdür."
+    },
+    {
+      "source": "akademik sosyal ağlar",
+      "type": "broader",
+      "target": "akademik sosyal ağ platformları",
+      "rationale": "Google Scholar, ResearchGate, Academia.edu akademik sosyal ağ örnekleri olarak verilmiştir."
+    },
+    {
+      "source": "akademik sosyal ağlar",
+      "type": "broader",
+      "target": "akademik sosyal ağ kullanımı",
+      "rationale": "Bağlamda akademik sosyal ağları kullanma eylemi, bu alanın özel görünümüdür."
+    },
+    {
+      "source": "akademik dil eğitimi",
+      "type": "broader",
+      "target": "ingilizce akademik yazma",
+      "rationale": "İngilizce akademik yazma, akademik dil eğitiminin özel bir uygulama alanıdır."
+    },
+    {
+      "source": "erasmus hareketliliği",
+      "type": "broader",
+      "target": "erasmus bip",
+      "rationale": "Erasmus+BIP ifadesi, Erasmus hareketliliği kapsamındaki özel bir programı gösterir."
+    },
+    {
+      "source": "akademik etik",
+      "type": "related",
+      "target": "akademik yazma teknikleri",
+      "rationale": "Evidence'da akademik dürüstlük ile akademik yazma becerileri birlikte anılmıştır."
+    },
+    {
+      "source": "akademik etik",
+      "type": "related",
+      "target": "akademik yayıncılık",
+      "rationale": "Akademik dürüstlük ve intihal, akademik yayıncılık bağlamıyla yakından ilişkilidir."
+    },
+    {
+      "source": "akademik görünürlük",
+      "type": "related",
+      "target": "akademik sosyal ağlar",
+      "rationale": "Akademik sosyal ağlar görünür kılınmada önemli rol oynayan platformlardır."
+    },
+    {
+      "source": "akademik görünürlük",
+      "type": "related",
+      "target": "üniversite sıralamaları",
+      "rationale": "Uluslararası görünürlük, üniversite sıralamalarıyla tematik olarak ilişkilidir."
+    },
+    {
+      "source": "akademik sosyal ağ kullanımı",
+      "type": "related",
+      "target": "akademisyen tutumları",
+      "rationale": "Tutumlar, akademik sosyal ağlara ilişkin kullanım davranışıyla birlikte ele alınmıştır."
+    },
+    {
+      "source": "akademik sosyal ağ platformları",
+      "type": "related",
+      "target": "akademisyen tutumları",
+      "rationale": "Akademik sosyal ağlara yönelik tutumlar, bu platformlarla ilişkilidir."
+    },
+    {
+      "source": "akademik teşvik sistemleri",
+      "type": "related",
+      "target": "akademik görünürlük",
+      "rationale": "Teşvik sistemleri, uluslararası platformlarda görünür olmayı etkileyebilir."
+    },
+    {
+      "source": "akademik yazma teknikleri",
+      "type": "related",
+      "target": "akademik yazım süreci",
+      "rationale": "Akademik yazma teknikleri, yazım sürecinin uygulama boyutuyla ilişkilidir."
+    },
+    {
+      "source": "akademik yazma teknikleri",
+      "type": "related",
+      "target": "ingilizce akademik yazma",
+      "rationale": "İngilizce akademik yazma ödevlerinde yazma teknikleri doğrudan uygulanır."
+    },
+    {
+      "source": "akademik yolculuk",
+      "type": "related",
+      "target": "akademik hareketlilik",
+      "rationale": "Akademik yolculuk bağlamı, hareketlilik deneyimleriyle tematik yakınlık taşır."
+    },
+    {
+      "source": "yükseköğretim yönetimi",
+      "type": "related",
+      "target": "üniversite açık erişim arşivleri",
+      "rationale": "Üniversite arşivlerinin mevcut durumu, kurumsal yönetim bağlamında değerlendirilir."
+    },
+    {
+      "source": "yükseköğretim yönetimi",
+      "type": "related",
+      "target": "üniversite sıralamaları",
+      "rationale": "Üniversite sıralamaları, yükseköğretim kurumlarının yönetim gündemiyle ilişkilidir."
+    },
+    {
+      "source": "yüksek lisans tezleri",
+      "type": "related",
+      "target": "akademik yayıncılık",
+      "rationale": "Tezlerin atıf analizi, akademik yayıncılık ve atıf pratikleriyle ilişkilidir."
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "akademik kütüphaneler",
+      "rationale": "Başlık, akademik bağlamdaki bir kütüphane türünü gösteriyor."
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "araştırma kütüphaneleri",
+      "rationale": "Başlık, araştırma odaklı kütüphane türünü belirtir."
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "belediye kütüphaneleri",
+      "rationale": "Bağlamda belediye halk kütüphaneleri bir kütüphane türüdür."
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "geçici barınma merkezi kütüphaneleri",
+      "rationale": "Bağlam, geçici barınma merkezindeki kütüphane türünü gösteriyor."
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "manastır kütüphaneleri",
+      "rationale": "Bağlamda manastır kütüphaneleri ayrı bir kütüphane türüdür."
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "okul kütüphaneleri",
+      "rationale": "Başlık, okul bağlamındaki kütüphane türünü ifade eder."
+    },
+    {
+      "source": "okul kütüphaneleri",
+      "type": "broader",
+      "target": "ortaokul kütüphaneleri",
+      "rationale": "Bağlamdaki okul kütüphanesi, ortaokul düzeyinde özelleşmiştir."
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "saray kütüphaneleri",
+      "rationale": "Bağlamda saray kütüphaneleri oluşturulduğu belirtiliyor."
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "tarihi kütüphaneler",
+      "rationale": "Başlık, tarihsel niteliğe sahip kütüphane türünü gösterir."
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "terapötik kütüphaneler",
+      "rationale": "Ekoterapötik bağlam, terapötik kütüphane türünü ima ediyor."
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "üniversite kütüphaneleri",
+      "rationale": "Bağlam, üniversitede eğitimi ve araştırmayı destekleyen kütüphaneleri tanımlar."
+    },
+    {
+      "source": "üniversite kütüphaneleri",
+      "type": "broader",
+      "target": "vakıf üniversite kütüphaneleri",
+      "rationale": "Başlık, üniversite kütüphanelerinin vakıf türünü belirtir."
+    },
+    {
+      "source": "üniversite kütüphaneleri",
+      "type": "broader",
+      "target": "özel üniversite kütüphaneleri",
+      "rationale": "Başlık, özel üniversite bağlamındaki kütüphane türünü gösterir."
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "yaşlı dostu kütüphaneler",
+      "rationale": "Bağlam, yaşlıları destekleyici kütüphane türünü anlatıyor."
+    },
+    {
+      "source": "üniversite kütüphaneleri",
+      "type": "broader",
+      "target": "akademik kütüphaneler",
+      "rationale": "Akademik bağlam, üniversite kütüphaneleriyle örtüşen daha özel kullanım gösteriyor."
+    },
+    {
+      "source": "kütüphane haftası",
+      "type": "related",
+      "target": "kütüphane haftası tarihi",
+      "rationale": "Bağlamda Kütüphane Haftası'nın tarihi doğrudan ele alınıyor."
+    },
+    {
+      "source": "kütüphane tarihi",
+      "type": "related",
+      "target": "tarihi kütüphaneler",
+      "rationale": "Tarihsel kütüphaneler, kütüphane tarihi çalışmalarının konusudur."
+    },
+    {
+      "source": "kütüphanelerin rolü",
+      "type": "related",
+      "target": "kütüphanelerin toplumsal rolü",
+      "rationale": "Toplumsal rol, genel rol tartışmasının özel bir boyutudur."
+    },
+    {
+      "source": "okul kütüphaneleri",
+      "type": "related",
+      "target": "okul kütüphane yönetimi",
+      "rationale": "Bağlamda okul kütüphanelerinin yönetimi birlikte anılıyor."
+    },
+    {
+      "source": "kütüphane mekânları",
+      "type": "related",
+      "target": "terapötik kütüphaneler",
+      "rationale": "Ekoterapötik mekânlar bağlamı iki kavramı birlikte bağlıyor."
+    },
+    {
+      "source": "kütüphane binaları",
+      "type": "related",
+      "target": "kütüphane mekânları",
+      "rationale": "Her ikisi de kütüphanelerin fiziksel çevresi bağlamındadır."
+    },
+    {
+      "source": "tarihi yapılarda kütüphane işlevi",
+      "type": "related",
+      "target": "tarihi kütüphaneler",
+      "rationale": "Her ikisi de tarihsel yapı ve kütüphane işlevi ekseninde ilişkilidir."
+    },
+    {
+      "source": "üniversite kütüphaneleri",
+      "type": "related",
+      "target": "üniversite kütüphane web sitesi",
+      "rationale": "Web sitesi, üniversite kütüphaneleri bağlamında erişilebilirlik konusu taşır."
+    },
+    {
+      "source": "akademik kütüphaneler",
+      "type": "related",
+      "target": "kütüphane konsorsiyumları",
+      "rationale": "Bağlamda akademik kütüphane konsorsiyumları açıkça birlikte geçiyor."
+    },
+    {
+      "source": "kütüphane talanı",
+      "type": "related",
+      "target": "kütüphane tasfiyesi",
+      "rationale": "Her ikisi de kütüphanede yaşanan yıkıcı süreçleri anlatır."
+    },
+    {
+      "source": "kütüphane yangınları",
+      "type": "related",
+      "target": "kütüphane talanı",
+      "rationale": "İkisi de kütüphanelere zarar veren olaylar bağlamındadır."
+    },
+    {
+      "source": "atıf analizi",
+      "type": "broader",
+      "target": "tez atıf analizi",
+      "rationale": "Bağlamda doğrudan 'tezlerin atıf analizi' deniyor."
+    },
+    {
+      "source": "içerik analizi",
+      "type": "broader",
+      "target": "nicel içerik analizi",
+      "rationale": "Bağlamda 'nicel içerik analizi' içerik analizinin türüdür."
+    },
+    {
+      "source": "lisans anlaşmaları",
+      "type": "broader",
+      "target": "ulusal lisans ilkeleri",
+      "rationale": "Bağlamda ulusal lisans ilkeleri, lisanslama çerçevesinde özel bir ilke kümesidir."
+    },
+    {
+      "source": "atıf analizi",
+      "type": "related",
+      "target": "açık atıf verisi",
+      "rationale": "Açık atıf verisi, atıf analizinin veri temelini oluşturur."
+    },
+    {
+      "source": "atıf analizi",
+      "type": "related",
+      "target": "kaynakça analizi",
+      "rationale": "Kaynakça bölümünden toplanan atıf verisi, atıf analiziyle yakından ilişkilidir."
+    },
+    {
+      "source": "atıf analizi",
+      "type": "related",
+      "target": "geri çekilen makaleler",
+      "rationale": "Geri çekilen makaleler bibliyometrik incelemede atıf örüntüleriyle değerlendirilebilir."
+    },
+    {
+      "source": "açık atıf verisi",
+      "type": "related",
+      "target": "kaynakça analizi",
+      "rationale": "Her ikisi de atıf verisinin derlenmesi ve kullanımıyla ilgilidir."
+    },
+    {
+      "source": "akran makale atıf etkisi",
+      "type": "related",
+      "target": "atıf analizi",
+      "rationale": "Akranlara göre atıf sayısı, atıf analizi kapsamında değerlendirilir."
+    },
+    {
+      "source": "eser öneri sistemi",
+      "type": "related",
+      "target": "ilgi sıralamaları",
+      "rationale": "Öneri sistemleri benzer eserleri ilgi sıralamalarıyla öne çıkarır."
+    },
+    {
+      "source": "ilgi sıralamaları",
+      "type": "related",
+      "target": "olasılıksal konu modellemesi",
+      "rationale": "Bağlamda iki kavram anahtar kelimelerde birlikte verilmiştir."
+    },
+    {
+      "source": "konu indeksleme",
+      "type": "related",
+      "target": "konu kategorizasyonu",
+      "rationale": "Her ikisi de konuların düzenlenmesi ve atanmasıyla ilgilidir."
+    },
+    {
+      "source": "konu indeksleme",
+      "type": "related",
+      "target": "sınıflama",
+      "rationale": "Konu erişimi bağlamında anahtar kelime atama ile sınıflama ilişkilidir."
+    },
+    {
+      "source": "konu kategorizasyonu",
+      "type": "related",
+      "target": "sınıflama",
+      "rationale": "Kategorizasyon ve sınıflama, bilgi kaynaklarını düzenleme süreçleridir."
+    },
+    {
+      "source": "kaynak seçim kriterleri",
+      "type": "related",
+      "target": "lisans anlaşmaları",
+      "rationale": "Bağlamda e-kaynak seçiminde lisans anlaşmalarıyla birlikte anılıyor."
+    },
+    {
+      "source": "lisans anlaşmaları",
+      "type": "related",
+      "target": "ulusal lisans ilkeleri",
+      "rationale": "Ulusal ilkeler, lisans anlaşmalarının oluşturulmasına yön verir."
+    },
+    {
+      "source": "qs dünya sıralamaları",
+      "type": "related",
+      "target": "sıralama kriterleri",
+      "rationale": "Bağlamda QS sıralamalarında kullanılan kriterler incelenmektedir."
+    },
+    {
+      "source": "bilimsel yazı",
+      "type": "broader",
+      "target": "araştırma makalesi",
+      "rationale": "Bağlamda araştırma makalesi bir yazı türü olarak etiketleniyor."
+    },
+    {
+      "source": "bilimsel yazı",
+      "type": "broader",
+      "target": "tez yazımı",
+      "rationale": "Bağlamda tez, bilimsel ve akademik yazı kapsamında sayılıyor."
+    },
+    {
+      "source": "literatür taraması",
+      "type": "broader",
+      "target": "sistematik literatür taraması",
+      "rationale": "Bağlamda systematic literature review, taramanın sistematik türünü gösteriyor."
+    },
+    {
+      "source": "süreli yayınlar",
+      "type": "broader",
+      "target": "bilimsel dergiler",
+      "rationale": "Bağlamda bilimsel dergi, süreli yayın türü olarak okunur."
+    },
+    {
+      "source": "editoryal içerik",
+      "type": "broader",
+      "target": "editoryal sunuş",
+      "rationale": "Bağlamda Editörden ifadesi editoryal sunuşun içerik türü olduğunu gösteriyor."
+    },
+    {
+      "source": "bilimsel dergiler",
+      "type": "related",
+      "target": "dergi etki faktörü",
+      "rationale": "Etki faktörü bağlamda dergileri değerlendiren bir ölçüt olarak geçiyor."
+    },
+    {
+      "source": "dergi içeriği tanıtımı",
+      "type": "related",
+      "target": "araştırma makalesi",
+      "rationale": "Bağlamda sayıda iki araştırma makalesi bulunduğu tanıtılıyor."
+    },
+    {
+      "source": "dergi sayısı tanıtımı",
+      "type": "related",
+      "target": "editoryal içerik",
+      "rationale": "Sayıya ilişkin Editörden bölümü editoryal içerik bağlamı kuruyor."
+    },
+    {
+      "source": "dergi sayısı tanıtımı",
+      "type": "related",
+      "target": "editoryal sunuş",
+      "rationale": "Cilt ve sayıya ilişkin metin, Editörden sunuş biçiminde verilmiş."
+    },
+    {
+      "source": "bilimsel yazı",
+      "type": "related",
+      "target": "uygulayıcı makale yazarlığı",
+      "rationale": "Makale yazarlığı, bilimsel yazı pratiğiyle doğrudan ilişkilidir."
+    },
+    {
+      "source": "bilimsel yazı",
+      "type": "related",
+      "target": "araştırma makalesi",
+      "rationale": "Araştırma makalesi, bilimsel yazı üretim bağlamında anılıyor."
+    },
+    {
+      "source": "bilimsel yazı",
+      "type": "related",
+      "target": "tez yazımı",
+      "rationale": "Bağlamda tez yazımı bilimsel ve akademik yazıyla birlikte geçiyor."
+    },
+    {
+      "source": "literatür taraması",
+      "type": "related",
+      "target": "sistematik literatür değerlendirmesi",
+      "rationale": "Her ikisi de literatürü inceleme yaklaşımı bağlamında kullanılıyor."
+    },
+    {
+      "source": "sistematik literatür değerlendirmesi",
+      "type": "related",
+      "target": "sistematik literatür taraması",
+      "rationale": "İki kavram bağlamca çok yakın, sistematik inceleme sürecinde birlikte kullanılır."
+    },
+    {
+      "source": "süreli yayıncılık",
+      "type": "related",
+      "target": "süreli yayınlar",
+      "rationale": "Yayıncılık faaliyeti ile onun ürünü olan süreli yayınlar ilişkilidir."
+    },
+    {
+      "source": "yayıncılık tarihi",
+      "type": "related",
+      "target": "süreli yayıncılık",
+      "rationale": "Bağlamda matbaacılık ve matbuatın tarihsel görünümü yayıncılıkla ilişkilidir."
+    },
+    {
+      "source": "bilgibilim makaleleri",
+      "type": "related",
+      "target": "araştırma makalesi",
+      "rationale": "Bilgibilim makaleleri, araştırma makalesi bağlamında değerlendirilebilir."
+    },
+    {
+      "source": "serbest erişimli makaleler",
+      "type": "related",
+      "target": "bilgibilim makaleleri",
+      "rationale": "Her ikisi de makale kümesi bağlamında erişim ve alan açısından ilişkilidir."
+    },
+    {
+      "source": "akran makaleler",
+      "type": "related",
+      "target": "bilimsel dergiler",
+      "rationale": "Bağlamda akran makaleler aynı dergi sayısında yayımlanan makaleler olarak geçiyor."
+    },
+    {
+      "source": "covid 19 pandemisi",
+      "type": "related",
+      "target": "pandemi döneminde uzaktan eğitim",
+      "rationale": "Bağlamda uzaktan eğitim doğrudan pandemi döneminde ele alınıyor."
+    },
+    {
+      "source": "covid 19 pandemisi",
+      "type": "related",
+      "target": "pandemi etkileri",
+      "rationale": "Bağlamda COVID-19 pandemisinin yaşamları dramatik değiştirdiği belirtiliyor."
+    },
+    {
+      "source": "covid 19 pandemisi",
+      "type": "related",
+      "target": "pandemi sürecinde kütüphanecilik",
+      "rationale": "Kütüphanecilik teması doğrudan pandemi süreci bağlamında geçiyor."
+    },
+    {
+      "source": "pandemi etkileri",
+      "type": "related",
+      "target": "pandemi döneminde uzaktan eğitim",
+      "rationale": "Uzaktan eğitim, bağlamda pandeminin ortaya çıkardığı bir durum olarak geçiyor."
+    },
+    {
+      "source": "pandemi etkileri",
+      "type": "related",
+      "target": "pandemi sürecinde kütüphanecilik",
+      "rationale": "Pandemi süreci, kütüphanecilik uygulamalarındaki etkilerle ilişkilidir."
+    },
+    {
+      "source": "dergi editörlüğü",
+      "type": "related",
+      "target": "editör değişikliği",
+      "rationale": "Editör kurulu bağlamı, editör değişikliği tartışmasıyla doğrudan ilişkilidir."
+    },
+    {
+      "source": "dergi editörlüğü",
+      "type": "related",
+      "target": "editörden yazısı",
+      "rationale": "\"Editörden\" bölümü, derginin editoryal sunuş işleviyle bağlantılıdır."
+    },
+    {
+      "source": "dergi editörlüğü",
+      "type": "related",
+      "target": "editöre mektup",
+      "rationale": "Editöre mektup, dergi editoryal iletişim bağlamında yer alır."
+    },
+    {
+      "source": "kitap mühürleri",
+      "type": "related",
+      "target": "mühür tarihçesi",
+      "rationale": "Kitap mühürlerinin kullanımı, mühürün tarihçesi ve önemi bağlamıyla ilişkilidir."
+    },
+    {
+      "source": "yazar adları",
+      "type": "related",
+      "target": "yazar giriş tutarlılığı",
+      "rationale": "Yazar giriş tutarlılığı, yazar adlarının otorite kontrolünde değerlendirilmiştir."
+    },
+    {
+      "source": "yazar adları",
+      "type": "related",
+      "target": "yazarlık analizi",
+      "rationale": "Yazar adları, yazarlık analizinde temel tanımlayıcı unsur olarak ilişkilidir."
+    },
+    {
+      "source": "altıncı basım",
+      "type": "related",
+      "target": "yedinci basım",
+      "rationale": "Her ikisi de aynı eserin farklı basım durumlarını ifade eder."
+    },
+    {
+      "source": "anahtar kelime ataması",
+      "type": "related",
+      "target": "türkçe anahtar kelime çıkarımı",
+      "rationale": "Her ikisi de anahtar kelime işlemlerine odaklanır; bağlamda atama ve Türkçe özlerden çıkarım geçiyor."
+    },
+    {
+      "source": "türkçe ders kitapları",
+      "type": "related",
+      "target": "türkçe öğretim programı",
+      "rationale": "Ders kitapları, bağlamda öğretim programı doğrultusunda hazırlanmış içerikle ilişkilidir."
+    },
+    {
+      "source": "türk dili öğretimi",
+      "type": "related",
+      "target": "türkçe öğretim programı",
+      "rationale": "Bağlamda Türk Dili dersi müfredatı ve öğretim programı aynı öğretim bağlamını paylaşır."
+    },
+    {
+      "source": "metaverse",
+      "type": "related",
+      "target": "ebys benimsemesi",
+      "rationale": "Her ikisi de bilgi ortamlarında teknoloji kullanımına ilişkindir; bağlamlarda sistem ve dijital rol vurgulanır."
+    },
+    {
+      "source": "anı",
+      "type": "broader",
+      "target": "anı yazısı",
+      "rationale": "Bağlamda “kaleme aldığım anı yazısı” anının yazılı türünü gösterir."
+    },
+    {
+      "source": "öykü türü",
+      "type": "broader",
+      "target": "yaşam öyküleri",
+      "rationale": "Bağlam biyografik anlatı örneği verir; yaşam öyküleri bir öykü türüdür."
+    },
+    {
+      "source": "anı",
+      "type": "related",
+      "target": "anı yazımı",
+      "rationale": "“anılara dönük” ifade, anı ile yazım sürecini bağlar."
+    },
+    {
+      "source": "anı",
+      "type": "related",
+      "target": "özyaşam",
+      "rationale": "Anahtar kelimelerde birlikte, kişisel yaşam anlatısı bağlamında geçiyor."
+    },
+    {
+      "source": "yaşam hikayesi",
+      "type": "related",
+      "target": "yaşam öyküleri",
+      "rationale": "Her ikisi de yaşam anlatısı bağlamında kullanılmıştır."
+    },
+    {
+      "source": "ikinci hayat",
+      "type": "related",
+      "target": "yaşam hikayesi",
+      "rationale": "“Second Life” ve “yaşam” kavramları anlatı bağlamında tematik yakınlık taşır."
+    },
+    {
+      "source": "müze sergileri",
+      "type": "broader",
+      "target": "tıp müzesi sergileri",
+      "rationale": "Bağlamda tıp müzesinde gerçekleştirilen sergilerden söz ediliyor."
+    },
+    {
+      "source": "dijital müzecilik",
+      "type": "broader",
+      "target": "tıp müzeciliği",
+      "rationale": "Tıp müzeciliği müzeciliğin özel bir alanıdır; bağlam müze uygulamalarını anlatıyor."
+    },
+    {
+      "source": "covid 19 salgını",
+      "type": "related",
+      "target": "covid 19 etkisi",
+      "rationale": "Bağlamda salgın döneminin halk kütüphanelerine etkisi belirtiliyor."
+    },
+    {
+      "source": "dijital müzecilik",
+      "type": "related",
+      "target": "müze deneyimi",
+      "rationale": "Bağlamda dijital araçlarla müze deneyimini derinleştirme vurgulanıyor."
+    },
+    {
+      "source": "dijital müzecilik",
+      "type": "related",
+      "target": "müze sergileri",
+      "rationale": "Dijital müzecilik, sergilerin sunum ve deneyimlenmesiyle ilişkilidir."
+    },
+    {
+      "source": "dijital müzecilik",
+      "type": "related",
+      "target": "müzecilik etiği",
+      "rationale": "Bağlamda dijital müzecilik kapsamında etiğin kapsama alınması belirtiliyor."
+    },
+    {
+      "source": "müze deneyimi",
+      "type": "related",
+      "target": "müze sergileri",
+      "rationale": "Bağlamda sergiler, müze deneyimini oluşturan unsurlar arasında geçiyor."
+    },
+    {
+      "source": "tıp müzeciliği",
+      "type": "related",
+      "target": "tıp müzesi sergileri",
+      "rationale": "Bağlamda tıp müzesi tarihi, koleksiyonları ve sergileri birlikte anılıyor."
+    },
+    {
+      "source": "kişilik kültü",
+      "type": "related",
+      "target": "sovyet revizyonizmi",
+      "rationale": "Her ikisi Sovyet/Lenin bağlamlı ideolojik tartışma alanına aittir."
+    },
+    {
+      "source": "kişilik kültü",
+      "type": "related",
+      "target": "persona vektörleri",
+      "rationale": "Her ikisi de kişilik özelliklerinin temsiliyle kavramsal bağ kuruyor."
+    },
+    {
+      "source": "etkileşimli platformlar",
+      "type": "broader",
+      "target": "etkileşimli web platformu",
+      "rationale": "Bağlamda web platformu, etkileşimli platformun örnek türüdür."
+    },
+    {
+      "source": "kullanıcı çalışmaları",
+      "type": "broader",
+      "target": "kullanıcı davranışı analizi",
+      "rationale": "Okuma davranışlarını ortaya çıkarmak, kullanıcıları inceleyen çalışmaların özel biçimidir."
+    },
+    {
+      "source": "kullanıcı davranışı analizi",
+      "type": "broader",
+      "target": "çevrim içi kullanıcı davranışı",
+      "rationale": "Bağlam, kullanıcı davranışını çevrim içi ortamla sınırlar."
+    },
+    {
+      "source": "etkileşimli oyunlar",
+      "type": "related",
+      "target": "oyun tasarımı",
+      "rationale": "Bağlamda etkileşimli oyunlar ile oyun tasarlama doğrudan uygulama ilişkisi taşır."
+    },
+    {
+      "source": "arama etkileşimleri",
+      "type": "related",
+      "target": "çevrim içi kullanıcı davranışı",
+      "rationale": "Arama etkileşimleri, çevrim içi kullanıcı davranışının bir görünümüdür."
+    },
+    {
+      "source": "kullanıcı davranışı analizi",
+      "type": "related",
+      "target": "kullanıcı memnuniyeti",
+      "rationale": "Kullanıcı çalışmaları bağlamında davranış ve memnuniyet birlikte değerlendirilir."
+    },
+    {
+      "source": "kullanıcı davranışı analizi",
+      "type": "related",
+      "target": "çevrim içi şikâyetler",
+      "rationale": "Şikâyetlerin analizi, kullanıcı davranışlarını anlamaya katkı sağlar."
+    },
+    {
+      "source": "çevrim içi kullanıcı davranışı",
+      "type": "related",
+      "target": "çevrim içi şikâyetler",
+      "rationale": "Bağlamda kullanıcıların şikâyette bulunmadan önceki çevrim içi davranışı incelenir."
+    },
+    {
+      "source": "kullanıcı deneyimi tasarımı",
+      "type": "related",
+      "target": "kullanıcı memnuniyeti",
+      "rationale": "Kullanıcı uyumlu tasarım, memnuniyetle doğrudan ilişkilidir."
+    },
+    {
+      "source": "kullanıcı deneyimi tasarımı",
+      "type": "related",
+      "target": "etkileşimli web platformu",
+      "rationale": "Etkileşimli web platformu oluşturma, kullanıcı deneyimi tasarımıyla bağlantılıdır."
+    },
+    {
+      "source": "kullanıcı odaklı koleksiyon geliştirme",
+      "type": "related",
+      "target": "kullanıcı çalışmaları",
+      "rationale": "Kullanıcı odaklı geliştirme, kullanıcı algı ve değerlendirmelerine dayanır."
+    },
+    {
+      "source": "lda algoritması",
+      "type": "related",
+      "target": "çevrim içi şikâyetler",
+      "rationale": "Şikâyetlerin analizi için konu modelleme algoritmaları kullanılabilir."
+    },
+    {
+      "source": "tekrarlanabilirlik",
+      "type": "related",
+      "target": "yapılandırma süreci",
+      "rationale": "Yapılandırma sürecindeki unsurlar, bilimsel çalışmalarda tekrarlanabilirliği etkiler."
+    },
+    {
+      "source": "ziyaretçi tahminleme",
+      "type": "related",
+      "target": "çevrimiçi hazırlık",
+      "rationale": "Arşiv ziyareti öncesi çevrimiçi hazırlık, ziyaretçi sayılarıyla ilişkili kullanım örüntüleri doğurur."
+    },
+    {
+      "source": "ürün yaşam döngüsü yönetimi",
+      "type": "related",
+      "target": "yapılandırma süreci",
+      "rationale": "Ürün yaşam döngüsü yönetimi uygulamaları, yapılandırma süreçleriyle birlikte yürür."
+    },
+    {
+      "source": "araştırma değerlendirme",
+      "type": "broader",
+      "target": "araştırma değerlendirme sistemleri",
+      "rationale": "Bağlamda değerlendirme literatürü içinde sistemlerden söz ediliyor."
+    },
+    {
+      "source": "araştırma değerlendirme",
+      "type": "broader",
+      "target": "nitel değerlendirme",
+      "rationale": "Bağlamda hizmet başarısına yönelik bir değerlendirme türü olarak geçiyor."
+    },
+    {
+      "source": "araştırma değerlendirme",
+      "type": "broader",
+      "target": "çevrimiçi değerlendirme",
+      "rationale": "Bağlamda Google Haritalar üzerinden yapılan değerlendirmeler anlatılıyor."
+    },
+    {
+      "source": "araştırma metodolojisi",
+      "type": "broader",
+      "target": "araştırma yöntemleri",
+      "rationale": "Bağlamda metodoloji içinde strateji ve yöntemler birlikte anılıyor."
+    },
+    {
+      "source": "araştırma yöntemleri",
+      "type": "broader",
+      "target": "panel veri analizi",
+      "rationale": "Bağlamda panel veri analizi bir yöntem olarak belirtiliyor."
+    },
+    {
+      "source": "araştırma yöntemleri",
+      "type": "broader",
+      "target": "ölçüm yöntemleri",
+      "rationale": "Bağlamda kullanılan ölçüm yöntemleri, yöntemlerin özel bir türüdür."
+    },
+    {
+      "source": "nicel araştırmalar",
+      "type": "broader",
+      "target": "panel veri analizi",
+      "rationale": "Bağlamda nicel araştırmalarda uygulanabileceği ve panel veri analizi yöntemi belirtiliyor."
+    },
+    {
+      "source": "ölçme değerlendirme",
+      "type": "broader",
+      "target": "güvenirlik analizi",
+      "rationale": "Bağlamda geçerlilik ve güvenilirlik analizleri ölçme aracının değerlendirilmesinde kullanılıyor."
+    },
+    {
+      "source": "ölçme değerlendirme",
+      "type": "broader",
+      "target": "sistem kullanılabilirlik ölçeği",
+      "rationale": "Bağlamda geçerli ve güvenilir bir ölçme aracı olarak anılıyor."
+    },
+    {
+      "source": "araştırma değerlendirme sistemleri",
+      "type": "related",
+      "target": "araştırma kalitesi",
+      "rationale": "Bağlamda yeni değerlendirme sistemleri araştırmaların kalitesini öne çıkarıyor."
+    },
+    {
+      "source": "davranışsal izleme",
+      "type": "related",
+      "target": "araştırma değerlendirme sistemleri",
+      "rationale": "Bağlamda sistemlerin davranışlar üzerindeki etkileri değerlendirme bağlamına yakındır."
+    },
+    {
+      "source": "kullanılabilirlik kriterleri",
+      "type": "related",
+      "target": "sistem kullanılabilirlik ölçeği",
+      "rationale": "Bağlamda kriterlerin ve uygulamaların ortaya konulması ölçek uygulamasıyla ilişkilidir."
+    },
+    {
+      "source": "kullanılabilirlik kriterleri",
+      "type": "related",
+      "target": "ölçme değerlendirme",
+      "rationale": "Bağlamda kriterler, geçerli ve güvenilir ölçme aracı değerlendirmesiyle bağlantılıdır."
+    },
+    {
+      "source": "güvenirlik analizi",
+      "type": "related",
+      "target": "sistem kullanılabilirlik ölçeği",
+      "rationale": "Bağlamda ölçeğin geçerli ve güvenilir olduğu saptanmıştır."
+    },
+    {
+      "source": "nicel araştırmalar",
+      "type": "related",
+      "target": "araştırma metodolojisi",
+      "rationale": "Bağlamda bütünleşik metodolojinin nicel araştırmalarda uygulanması amaçlanıyor."
+    },
+    {
+      "source": "nicel araştırmalar",
+      "type": "related",
+      "target": "araştırma yöntemleri",
+      "rationale": "Bağlamda nicel araştırmalarda yöntemlerin uygulanmasından söz ediliyor."
+    },
+    {
+      "source": "çevrimiçi değerlendirme",
+      "type": "related",
+      "target": "nitel değerlendirme",
+      "rationale": "Bağlamda çevrimiçi değerlendirmelerin sonuçları nitel değerlendirme olarak ele alınıyor."
+    },
+    {
+      "source": "araştırma planlaması",
+      "type": "related",
+      "target": "eylem araştırması",
+      "rationale": "Eylem araştırması yaklaşımı, araştırma planlaması süreciyle doğrudan bağlantılıdır."
+    },
+    {
+      "source": "bütçeleme planlaması",
+      "type": "related",
+      "target": "stratejik planlar",
+      "rationale": "Stratejik planlar uzun dönemli hedefleri, bütçeleme planlaması uygulamayı destekler."
+    },
+    {
+      "source": "stratejik karar alma",
+      "type": "related",
+      "target": "stratejik planlar",
+      "rationale": "Stratejik planlar, stratejik karar alma mekanizmalarıyla yakından ilişkilidir."
+    },
+    {
+      "source": "açık bilim",
+      "type": "broader",
+      "target": "açık bilim uygulamaları",
+      "rationale": "Bağlamda açık bilimin hayata geçirilmiş uygulamalarından söz ediliyor."
+    },
+    {
+      "source": "disiplinlerarası araştırmalar",
+      "type": "broader",
+      "target": "interdisipliner araştırma",
+      "rationale": "İkisi de araştırmanın disiplinlerarası türünü ifade ediyor; İngilizce bağlam bunu destekliyor."
+    },
+    {
+      "source": "araştırma uygulama boşluğu",
+      "type": "related",
+      "target": "araştırmacı uygulayıcı iş birliği",
+      "rationale": "Bağlamda araştırma-uygulama boşluğu, araştırmacı-uygulayıcı iş birliğiyle bağlantılıdır."
+    },
+    {
+      "source": "açık bilim",
+      "type": "related",
+      "target": "bilimsel iletişim",
+      "rationale": "Açık atıf verisi ve bilimsel iletişim süreci bağlamca birlikte ilerliyor."
+    },
+    {
+      "source": "disiplinler arası yaklaşım",
+      "type": "related",
+      "target": "disiplinlerarası araştırmalar",
+      "rationale": "Yaklaşım, disiplinlerarası araştırma pratiğine bağlamsal temel sağlar."
+    },
+    {
+      "source": "disiplinler arası yaklaşım",
+      "type": "related",
+      "target": "disiplinlerarası çalışmalar",
+      "rationale": "Disiplinlerarası yaklaşımlar, çalışmaların yürütülme biçimiyle ilişkilidir."
+    },
+    {
+      "source": "disiplinlerarası araştırmalar",
+      "type": "related",
+      "target": "interdisipliner yayın kalıpları",
+      "rationale": "Yayın kalıpları, disiplinlerarası araştırmanın çıktı örüntülerini yansıtır."
+    },
+    {
+      "source": "interdisipliner araştırma",
+      "type": "related",
+      "target": "interdisipliner yayın kalıpları",
+      "rationale": "Bağlamda interdisciplinary publication patterns doğrudan araştırmayla ilişkilidir."
+    },
+    {
+      "source": "güncel araştırmalar",
+      "type": "related",
+      "target": "kuramsal araştırmalar",
+      "rationale": "Bağlamda güncel konuların kuramsal araştırmalarla desteklendiği belirtiliyor."
+    },
+    {
+      "source": "ilahiyat araştırmaları",
+      "type": "related",
+      "target": "güncel araştırmalar",
+      "rationale": "Her ikisi araştırma bağlamında geçiyor; veri taraması ve güncel araştırmalar tematik yakın."
+    },
+    {
+      "source": "felsefe",
+      "type": "related",
+      "target": "pozitif bilim",
+      "rationale": "Bağlamlarda felsefi sorgulama ile pozitif bilim karşılaştırmalı düşünsel çerçeve sunuyor."
+    },
+    {
+      "source": "bilimde kadınlar",
+      "type": "related",
+      "target": "bilimsel iletişim",
+      "rationale": "Bilimde kadınların görünürlüğü, bilimsel iletişim süreçleriyle tematik olarak bağlantılıdır."
+    },
+    {
+      "source": "belge özetleri",
+      "type": "broader",
+      "target": "arşiv belge özetleri",
+      "rationale": "Arşivlerde çıkarılan belge özetleri, belge özetlerinin arşiv bağlamındaki türüdür."
+    },
+    {
+      "source": "arşivcilik",
+      "type": "broader",
+      "target": "arşivcilik tarihi",
+      "rationale": "Bağlamda Türk arşivcilik tarihinin etkisinden söz edilir; alanın tarihsel alt konusudur."
+    },
+    {
+      "source": "arşivcilik",
+      "type": "broader",
+      "target": "türk arşivciliği",
+      "rationale": "Türk arşivciliği, arşivciliğin ülkesel bir türüdür."
+    },
+    {
+      "source": "arşiv belgeleri",
+      "type": "broader",
+      "target": "gizlilik dereceli belgeler",
+      "rationale": "Gizlilik dereceli belgeler, analiz edilen arşiv belgelerinin özel bir türüdür."
+    },
+    {
+      "source": "arşiv belgeleri",
+      "type": "broader",
+      "target": "yüksek çözünürlüklü belgeler",
+      "rationale": "Bağlamdaki yüksek çözünürlüklü belgeler, dijitalleştirilmiş arşiv belgeleri olarak geçer."
+    },
+    {
+      "source": "arşiv belge özetleri",
+      "type": "related",
+      "target": "arşiv materyaline erişim",
+      "rationale": "Belge özetleri, bağlamda arşivlerde bilgiye erişimi sağlamak için çıkarılır."
+    },
+    {
+      "source": "arşiv belgeleri",
+      "type": "related",
+      "target": "arşiv belge özetleri",
+      "rationale": "Özetlerin arşiv belgeleri için oluşturulduğu açıkça belirtilir."
+    },
+    {
+      "source": "arşivsel tanımlama",
+      "type": "related",
+      "target": "arşiv standartları",
+      "rationale": "Tanımlama süreçleri, bağlamdaki standartlaşma çalışmalarıyla yakından ilişkilidir."
+    },
+    {
+      "source": "arşiv araştırmaları",
+      "type": "related",
+      "target": "arşiv materyaline erişim",
+      "rationale": "Anahtar kelimelerde arşiv araştırması ve arşiv materyaline erişim birlikte verilir."
+    },
+    {
+      "source": "arşiv araştırmaları",
+      "type": "related",
+      "target": "güncel arşiv konuları",
+      "rationale": "Bağlamlarda güncel araştırmalar ve güncel arşiv konuları birlikte düşünülür."
+    },
+    {
+      "source": "arşiv stajları",
+      "type": "related",
+      "target": "arşivcilik",
+      "rationale": "Arşiv stajları, bilgi kurumlarında arşivcilik uygulamalarıyla ilişkilidir."
+    },
+    {
+      "source": "arşiv kayıt sayısı",
+      "type": "related",
+      "target": "arşivcilik",
+      "rationale": "Arşivlerdeki kayıt sayısındaki artış, arşivcilik uygulama bağlamında değerlendirilir."
+    },
+    {
+      "source": "veri olarak koleksiyonlar",
+      "type": "related",
+      "target": "arşiv materyaline erişim",
+      "rationale": "Koleksiyonlara veri olarak yönelik ihtiyaçlar, erişim ve kullanım beklentileriyle ilişkilidir."
+    },
+    {
+      "source": "özel arşivler",
+      "type": "related",
+      "target": "arşivcilik",
+      "rationale": "Özel arşivler, arşivcilik alanının uygulama bağlamında anahtar kelime olarak geçer."
+    },
+    {
+      "source": "bakış açıları",
+      "type": "broader",
+      "target": "değerlendirme perspektifi",
+      "rationale": "Değerlendirme, incelemede kullanılan bir bakış açısıdır."
+    },
+    {
+      "source": "bakış açıları",
+      "type": "broader",
+      "target": "duygusal perspektif",
+      "rationale": "Bağlamda içerik duygusal bir açıdan ele alınıyor."
+    },
+    {
+      "source": "bakış açıları",
+      "type": "broader",
+      "target": "eleştirel perspektif",
+      "rationale": "Bağlam, kitabın eleştirisiyle eleştirel bir açı gösteriyor."
+    },
+    {
+      "source": "bakış açıları",
+      "type": "broader",
+      "target": "kullanıcı perspektifi",
+      "rationale": "Kullanıcı ihtiyaçlarına odaklanma belirli bir bakış açısıdır."
+    },
+    {
+      "source": "bakış açıları",
+      "type": "broader",
+      "target": "paydaş perspektifi",
+      "rationale": "Paydaş görüşlerine dayalı inceleme bir bakış açısıdır."
+    },
+    {
+      "source": "bakış açıları",
+      "type": "broader",
+      "target": "tarihsel perspektif",
+      "rationale": "100. yıl vurgusu tarihsel bir bakış açısını gösterir."
+    },
+    {
+      "source": "bakış açıları",
+      "type": "broader",
+      "target": "uzman perspektifi",
+      "rationale": "Uzmanların yaklaşımı özel bir bakış açısıdır."
+    },
+    {
+      "source": "aydınlanma felsefesi",
+      "type": "related",
+      "target": "siyasi tercihler",
+      "rationale": "Aydınlanmanın siyasal boyutları, siyasi tercihlerle tematik bağ kurar."
+    },
+    {
+      "source": "nazizm ideolojisi",
+      "type": "related",
+      "target": "siyasi tercihler",
+      "rationale": "İdeoloji ile siyasi tercihler siyasal bağlamda birlikte ilişkilidir."
+    },
+    {
+      "source": "değerlendirme perspektifi",
+      "type": "related",
+      "target": "kullanıcı perspektifi",
+      "rationale": "Kullanıcı ihtiyaçları sistematik olarak değerlendirilir."
+    },
+    {
+      "source": "değerlendirme perspektifi",
+      "type": "related",
+      "target": "paydaş perspektifi",
+      "rationale": "Paydaş görüşlerine dayalı inceleme değerlendirme süreciyle bağlantılıdır."
+    },
+    {
+      "source": "değerlendirme perspektifi",
+      "type": "related",
+      "target": "uzman perspektifi",
+      "rationale": "Uzmanların yaklaşımını incelemek değerlendirme odaklıdır."
+    },
+    {
+      "source": "tarihsel perspektif",
+      "type": "related",
+      "target": "şûra kararları",
+      "rationale": "Kararların analiz edilmesi tarihsel inceleme bağlamında kullanılabilir."
+    },
+    {
+      "source": "rdaya geçiş",
+      "type": "related",
+      "target": "tanımlama ve erişim",
+      "rationale": "RDA ifadesi bağlamda doğrudan “Tanımlama ve Erişim”e karşılık gelir."
+    },
+    {
+      "source": "rdaya geçiş",
+      "type": "related",
+      "target": "standart entegrasyonu",
+      "rationale": "RDA’ya geçiş, bağlamdaki standartlarla entegrasyon süreciyle doğrudan ilişkilidir."
+    },
+    {
+      "source": "erişim algoritmaları",
+      "type": "related",
+      "target": "bilgi erişim davranışları",
+      "rationale": "Arama ve erişim süreçleri, kullanıcıların bilgi erişim davranışlarını etkileyen aynı bağlamdadır."
+    },
+    {
+      "source": "erişim kontrol listesi",
+      "type": "related",
+      "target": "güvenlik riskleri",
+      "rationale": "Checklist bağlamı, güvenlik ve risk unsurlarının denetimiyle tematik olarak ilişkilidir."
+    },
+    {
+      "source": "açık erişim politikaları",
+      "type": "related",
+      "target": "tanımlama ve erişim",
+      "rationale": "Açık erişim politikaları, erişim boyutuyla “Tanımlama ve Erişim” kavramına bağlanır."
+    },
+    {
+      "source": "bilgi erişimi",
+      "type": "broader",
+      "target": "konu erişimi",
+      "rationale": "'Konu Erişimi', bilgiye erişimin özel bir erişim yaklaşımıdır."
+    },
+    {
+      "source": "web erişilebilirliği",
+      "type": "broader",
+      "target": "web alıntısı erişilebilirliği",
+      "rationale": "Web alıntılarının erişilebilirliği, web erişilebilirliğinin özel bir görünümüdür."
+    },
+    {
+      "source": "bilgi erişimi",
+      "type": "related",
+      "target": "kaynak tanımlama erişim",
+      "rationale": "RDA, erişim işlemlerini düzenleyen kurallar bütünü olarak anılıyor."
+    },
+    {
+      "source": "bilgi erişimi",
+      "type": "related",
+      "target": "bilgiye erişim",
+      "rationale": "Her iki bağlam da kullanıcıların bilgiye erişimini doğrudan konu eder."
+    },
+    {
+      "source": "erişilebilirlik sorunları",
+      "type": "related",
+      "target": "web alıntısı erişilebilirliği",
+      "rationale": "Web alıntılarında erişilebilirlik sorunları ve artırma ihtiyacı birlikte geçiyor."
+    },
+    {
+      "source": "erişim sorunları",
+      "type": "related",
+      "target": "serbest erişimli kaynaklar",
+      "rationale": "Serbest erişim bağlamında deneme erişimleri ve erişim sorunları ilişkilidir."
+    },
+    {
+      "source": "google haritalar",
+      "type": "related",
+      "target": "mekânsal erişilebilirlik",
+      "rationale": "Google Haritalar, mekânsal erişilebilirliğin uygulama bağlamında kullanılabilir."
+    },
+    {
+      "source": "kullanılabilirlik kontrol listesi",
+      "type": "related",
+      "target": "web erişilebilirliği",
+      "rationale": "Kontrol kriter listesi, web erişilebilirliğini değerlendirmede kullanılabilir."
+    },
+    {
+      "source": "web mimarisi",
+      "type": "related",
+      "target": "web erişilebilirliği",
+      "rationale": "Web yapısının düzeni, erişilebilirlik uygulamalarını doğrudan etkiler."
+    },
+    {
+      "source": "çevrimiçi uygulamalar",
+      "type": "related",
+      "target": "google haritalar",
+      "rationale": "Google Haritalar, çevrimiçi uygulama bağlamında bir araç olarak geçer."
+    },
+    {
+      "source": "açık erişim yayıncılığı",
+      "type": "related",
+      "target": "serbest erişimli kaynaklar",
+      "rationale": "Açık erişimli yayın yaşamı, serbest erişimli bilgi kaynaklarıyla yakından ilişkilidir."
+    },
+    {
+      "source": "uzaktan eğitim",
+      "type": "broader",
+      "target": "çevrim içi eğitim",
+      "rationale": "Çevrim içi eğitime geçiş, uzaktan eğitimin bir biçimini gösterir."
+    },
+    {
+      "source": "uzaktan eğitim",
+      "type": "related",
+      "target": "uzaktan eğitim sistemleri",
+      "rationale": "Bağlamda uzaktan eğitime UES aracılığıyla devam edildiği belirtilir."
+    },
+    {
+      "source": "uzaktan eğitim",
+      "type": "related",
+      "target": "uzaktan eğitim teknolojileri",
+      "rationale": "Bağlamda uzaktan eğitimin teknolojik boyutu vurgulanır."
+    },
+    {
+      "source": "uzaktan eğitim sistemleri",
+      "type": "related",
+      "target": "uzaktan eğitim teknolojileri",
+      "rationale": "Sistemler, uzaktan eğitimin teknolojik altyapısıyla birlikte anılır."
+    },
+    {
+      "source": "açık eğitim kaynakları",
+      "type": "related",
+      "target": "uzaktan eğitim",
+      "rationale": "Açık eğitim kaynakları, eğitim erişimi bağlamında uzaktan eğitimle ilişkilidir."
+    },
+    {
+      "source": "açık eğitim kaynakları",
+      "type": "related",
+      "target": "çevrim içi eğitim",
+      "rationale": "Açık eğitim kaynakları, çevrim içi eğitim ortamlarında kullanılan içerikle ilişkilidir."
+    },
+    {
+      "source": "intihal eğitimi",
+      "type": "related",
+      "target": "çevrim içi eğitim",
+      "rationale": "Eğitim bağlamı, çevrim içi öğrenme ortamlarında intihal eğitimini ilgili kılar."
+    },
+    {
+      "source": "model lisanslar",
+      "type": "related",
+      "target": "açık eğitim kaynakları",
+      "rationale": "Lisanslama konusu, açık eğitim kaynaklarının kullanım koşullarıyla ilişkilidir."
+    },
+    {
+      "source": "yaşam becerileri programı",
+      "type": "related",
+      "target": "uzaktan eğitim",
+      "rationale": "Programlar, uzaktan eğitim bağlamında sunulabilecek eğitim etkinlikleriyle ilişkilidir."
+    },
+    {
+      "source": "yapay zekâ",
+      "type": "broader",
+      "target": "açıklanabilir yapay zekâ",
+      "rationale": "Bağlamda açıklanabilir yapay zekâ, yapay zekânın özel bir yaklaşımıdır."
+    },
+    {
+      "source": "yapay zekâ",
+      "type": "broader",
+      "target": "eğitimde yapay zeka",
+      "rationale": "Bağlamda yapay zekâ araştırmalarının eğitim bağlamındaki uygulama alanıdır."
+    },
+    {
+      "source": "yapay zekâ",
+      "type": "broader",
+      "target": "kütüphanelerde yapay zekâ",
+      "rationale": "Bağlamda yapay zekânın kütüphane ve bilgi merkezlerindeki alanıdır."
+    },
+    {
+      "source": "yapay zekâ",
+      "type": "broader",
+      "target": "yapay zekâ güvenliği",
+      "rationale": "Bağlamda güvenlik araştırmaları, yapay zekâ alanının özel odağıdır."
+    },
+    {
+      "source": "yapay zekâ",
+      "type": "broader",
+      "target": "yapay zekâ teknolojileri",
+      "rationale": "Bağlamda yapay zekâ teknolojileri, yapay zekâ alanının özel türüdür."
+    },
+    {
+      "source": "yapay zekâ",
+      "type": "broader",
+      "target": "yapay zekâ uygulamaları",
+      "rationale": "Bağlamda yapay zekâ uygulamaları, yapay zekânın özel uygulama türleridir."
+    },
+    {
+      "source": "yapay zekâ okuryazarlığı",
+      "type": "broader",
+      "target": "yapay zekâ okuryazarlık düzeyleri",
+      "rationale": "Bağlamda düzeyler, yapay zekâ okuryazarlığının ölçülen dereceleridir."
+    },
+    {
+      "source": "yapay zekâ",
+      "type": "related",
+      "target": "yapay zekâ kullanımı",
+      "rationale": "Bağlamda yapay zekânın kullanımına doğrudan atıf vardır."
+    },
+    {
+      "source": "yapay zekâ teknolojileri",
+      "type": "related",
+      "target": "yapay zekâ uygulamaları",
+      "rationale": "Bağlamda teknolojileri ve uygulamaları birlikte değerlendirilmektedir."
+    },
+    {
+      "source": "yapay zekâ okuryazarlığı",
+      "type": "related",
+      "target": "yapay zekâ teknolojileri",
+      "rationale": "Bağlamda teknolojileri tanımak ve anlamak okuryazarlıkla ilişkilidir."
+    },
+    {
+      "source": "yapay zekâ tutumları",
+      "type": "related",
+      "target": "yapay zekâ ölçeği",
+      "rationale": "Bağlamda genel tutumlar, tutum ölçeği ile değerlendirilmektedir."
+    },
+    {
+      "source": "yapay zekâ okuryazarlığı",
+      "type": "related",
+      "target": "yapay zekâ tutumları",
+      "rationale": "Bağlamda öğrencilerin yapay zekâya ilişkin değerlendirmeleriyle tematik olarak bağlantılıdır."
+    },
+    {
+      "source": "kütüphanelerde yapay zekâ",
+      "type": "related",
+      "target": "yapay zekâ uygulamaları",
+      "rationale": "Bağlamda üniversite kütüphanelerinde yapay zekâ uygulamalarının durumu incelenmektedir."
+    },
+    {
+      "source": "kütüphanelerde yapay zekâ",
+      "type": "related",
+      "target": "yapay zekâ teknolojileri",
+      "rationale": "Bağlamda kütüphanelerde yapay zekâ teknolojileri birlikte ele alınmaktadır."
+    },
+    {
+      "source": "konferans programı",
+      "type": "related",
+      "target": "açılış konuşması",
+      "rationale": "Açılış konuşması, konferans açılışında geçen program içeriğiyle bağlamsal ilişkilidir."
+    },
+    {
+      "source": "paydaş işbirliği",
+      "type": "related",
+      "target": "uluslararası deneyim paylaşımı",
+      "rationale": "Deneyimlerin etkinlik kapsamında paylaşılması, paydaşlarla iş birliği bağlamında sunuluyor."
+    },
+    {
+      "source": "çevrimiçi toplantılar",
+      "type": "related",
+      "target": "uluslararası deneyim paylaşımı",
+      "rationale": "Deneyim paylaşımı, çevrimiçi gerçekleştirilen toplantı bağlamıyla ilişkilidir."
+    },
+    {
+      "source": "personel hareketliliği",
+      "type": "broader",
+      "target": "personel eğitim hareketliliği",
+      "rationale": "“Eğitim Alma Hareketliliği”, personel hareketliliğinin özel bir türüdür."
+    },
+    {
+      "source": "personel hareketliliği",
+      "type": "broader",
+      "target": "personel değişim programı",
+      "rationale": "Değişim programı, personelin hareketliliğine dayalı özel bir uygulamadır."
+    },
+    {
+      "source": "çalışma psikolojisi",
+      "type": "broader",
+      "target": "işe angaje olma",
+      "rationale": "Bağlamda işe angaje olma, çalışma psikolojisi kavramları içinde ele alınıyor."
+    },
+    {
+      "source": "işe angaje olma",
+      "type": "related",
+      "target": "çalışma psikolojisi",
+      "rationale": "Bağlamda işe angaje olma, iş tatminiyle birlikte psikolojik kurguda geçiyor."
+    },
+    {
+      "source": "hizmet dönüşümü",
+      "type": "related",
+      "target": "materyal talep süreçleri",
+      "rationale": "Bağlamda materyal talep süreçleri, hizmet dönüşümü etkisiyle aynı hizmet bağlamında geçiyor."
+    },
+    {
+      "source": "mülteci entegrasyonu",
+      "type": "related",
+      "target": "normalleşme süreci",
+      "rationale": "Entegrasyon süreci, normalleşme için öneriler bağlamıyla tematik olarak bağlantılıdır."
+    },
+    {
+      "source": "personel tutumları",
+      "type": "related",
+      "target": "sözleşmeli statü",
+      "rationale": "Bağlamlar, sözleşmeli çalışan kütüphaneciler ve personel tutumlarını çalışma ortamında ilişkilendiriyor."
+    },
+    {
+      "source": "bilgi okuryazarlığı",
+      "type": "broader",
+      "target": "bilgi okuryazarlığı becerileri",
+      "rationale": "Bağlamda öğrencilerin bilgi okuryazarlığı becerileri, üst kavramın özel boyutu olarak geçiyor."
+    },
+    {
+      "source": "veri okuryazarlığı",
+      "type": "broader",
+      "target": "veri okuryazarlığı becerileri",
+      "rationale": "Bağlamda veri okuryazarlığı becerileri, veri okuryazarlığının ölçülen özel boyutudur."
+    },
+    {
+      "source": "beceri geliştirme",
+      "type": "related",
+      "target": "bilgi okuryazarlığı becerileri",
+      "rationale": "Müfredatın beceri geliştirmesi, öğrencilerin bilgi okuryazarlığı becerileriyle tematik olarak örtüşür."
+    },
+    {
+      "source": "beceri geliştirme",
+      "type": "related",
+      "target": "veri okuryazarlığı becerileri",
+      "rationale": "Beceri geliştirme ifadesi, ölçülen veri okuryazarlığı becerileriyle uygulama bağlamında ilişkilidir."
+    },
+    {
+      "source": "bilgi okuryazarlığı",
+      "type": "related",
+      "target": "bilgi okuryazarlığı programları",
+      "rationale": "Bağlamda bilgi okuryazarlığı programları, bilgi okuryazarlığının öğretim uygulaması olarak geçiyor."
+    },
+    {
+      "source": "bilgi okuryazarlığı",
+      "type": "related",
+      "target": "veri okuryazarlığı",
+      "rationale": "Her ikisi de okuryazarlık türleri olup akademik bilgi-veri kullanım bağlamında ilişkilidir."
+    },
+    {
+      "source": "veri okuryazarlığı",
+      "type": "related",
+      "target": "makinece okunabilir veri",
+      "rationale": "Veri okuryazarlığı, makinece okunabilir veri setlerine erişim ve işlemeyle yakından ilişkilidir."
+    },
+    {
+      "source": "okuryazarlık kampanyası",
+      "type": "related",
+      "target": "bilgi okuryazarlığı",
+      "rationale": "Okuryazarlık kampanyası, okuryazarlık odaklı toplumsal girişim olarak bilgi okuryazarlığıyla ilişkilidir."
+    },
+    {
+      "source": "enformasyon toplumu",
+      "type": "related",
+      "target": "bilgi okuryazarlığı",
+      "rationale": "Enformasyon toplumu bağlamı, bilgi okuryazarlığını gerekli toplumsal yetkinlik olarak çağrıştırır."
+    },
+    {
+      "source": "enformasyon toplumu",
+      "type": "related",
+      "target": "veri okuryazarlığı",
+      "rationale": "Enformasyon toplumu içinde veriyle çalışma yetkinliği olarak veri okuryazarlığı tematik bağlantılıdır."
+    },
+    {
+      "source": "bilgelik ölçeği",
+      "type": "related",
+      "target": "bilgi uzmanı tutumları",
+      "rationale": "Her ikisi de psikometrik değerlendirme ve tutum/özellik ölçümü bağlamında ilişkilidir."
+    },
+    {
+      "source": "sosyal duygusal kazanımlar",
+      "type": "related",
+      "target": "beceri geliştirme",
+      "rationale": "Kazanım ve göstergeler, müfredatla beceri geliştirme hedefleriyle eğitim bağlamında ilişkilidir."
+    },
+    {
+      "source": "belge yönetimi",
+      "type": "broader",
+      "target": "elektronik belge yönetimi",
+      "rationale": "Bağlamda EBYS, belge yönetiminin elektronik uygulamasını gösterir."
+    },
+    {
+      "source": "belge yönetimi sistemleri",
+      "type": "broader",
+      "target": "elektronik belge yönetim sistemi",
+      "rationale": "Bağlamda 'Elektronik Belge Yönetim Sistemi', sistemlerin özel bir türüdür."
+    },
+    {
+      "source": "belge yönetimi",
+      "type": "related",
+      "target": "bilgi ve belge yönetimi",
+      "rationale": "Bağlamda bilgi ve belge yönetimi, belge yönetimi alanıyla birlikte anılıyor."
+    },
+    {
+      "source": "belge yönetimi",
+      "type": "related",
+      "target": "belge düzeyinde tanımlama",
+      "rationale": "Bağlamlar belge işlemleri ve tanımlama uygulamalarında kesişiyor."
+    },
+    {
+      "source": "doküman türleri",
+      "type": "related",
+      "target": "doküman türü tutarlılığı",
+      "rationale": "Bağlamda doküman türlerinin doğruluk ve tutarlılığı birlikte analiz ediliyor."
+    },
+    {
+      "source": "elektronik belge yönetimi",
+      "type": "related",
+      "target": "elektronik belge yönetim sistemi",
+      "rationale": "Bağlamda EBYS'nin benimsenmesi elektronik belge yönetimiyle doğrudan bağlantılıdır."
+    },
+    {
+      "source": "elektronik belge yönetimi",
+      "type": "related",
+      "target": "elektronik belgelerde risk",
+      "rationale": "Bağlamda 'elektronik belge yönetiminde risk' açıkça birlikte geçiyor."
+    },
+    {
+      "source": "elektronik belge yönetim sistemi",
+      "type": "related",
+      "target": "elektronik belgelerde risk",
+      "rationale": "Anahtar kelimelerde EBYS ve risk birlikte verilmiştir."
+    },
+    {
+      "source": "elektronik kaynak paylaşımı",
+      "type": "related",
+      "target": "elektronik kaynak yönetimi",
+      "rationale": "Bağlamlar elektronik kaynakların paylaşımı ve yönetimini aynı uygulama alanında konumlar."
+    },
+    {
+      "source": "kataloglama",
+      "type": "broader",
+      "target": "materyal kataloglama",
+      "rationale": "Bağlamda materyalin kataloglanması, kataloglamanın özel uygulamasıdır."
+    },
+    {
+      "source": "bibliyografik denetim",
+      "type": "related",
+      "target": "bibliyometri",
+      "rationale": "Her ikisi de bağlamda bibliyografik kayıt/veri tabanlarıyla ilişkilidir."
+    },
+    {
+      "source": "bibliyografik tanımlama",
+      "type": "related",
+      "target": "kataloglama",
+      "rationale": "Bağlamda kataloglama, bilgi kaynaklarının tanımlanmasıyla birlikte verilmiştir."
+    },
+    {
+      "source": "kataloglama",
+      "type": "related",
+      "target": "kataloglama kuralları",
+      "rationale": "Bağlamda RDA, yeni kataloglama kuralı olarak kataloglamayı yönlendirir."
+    },
+    {
+      "source": "kartografik materyal",
+      "type": "related",
+      "target": "materyal kataloglama",
+      "rationale": "Bağlamda kartografik materyalin kataloglanmasından söz edilmektedir."
+    },
+    {
+      "source": "kartografik materyal",
+      "type": "related",
+      "target": "şehir planı katalogları",
+      "rationale": "Bağlamda şehir planları kataloğu, kartografik materyalle tematik olarak bağlantılıdır."
+    },
+    {
+      "source": "bibliyografik inceleme",
+      "type": "related",
+      "target": "sistematik derleme perspektifi",
+      "rationale": "Her ikisi de bağlamda bilimsel yayınların sistematik incelenmesine işaret eder."
+    },
+    {
+      "source": "karolenj rönesansı",
+      "type": "related",
+      "target": "biyografik kaynaklar",
+      "rationale": "Bağlamdaki Özyaşam türü kaynaklar, tarihsel dönem çalışmalarında ilişkili olabilir."
+    },
+    {
+      "source": "otorite kaydı",
+      "type": "related",
+      "target": "otorite kontrolü",
+      "rationale": "Anahtar kelimelerde birlikte geçiyor; kayıt, otorite kontrolü bağlamında anılıyor."
+    },
+    {
+      "source": "yazar otorite dizini",
+      "type": "related",
+      "target": "otorite kontrolü",
+      "rationale": "Yazar otorite dizinlerinin önemi, bibliyografik kontrol bağlamında otorite kontrolüyle ilişkilidir."
+    },
+    {
+      "source": "otorite kaydı",
+      "type": "related",
+      "target": "yazar otorite dizini",
+      "rationale": "Her ikisi de otorite yapılarıdır; evidence otorite dizinlerini bibliyografik kontrolle ilişkilendiriyor."
+    },
+    {
+      "source": "entelektüel kontrol",
+      "type": "related",
+      "target": "otorite kontrolü",
+      "rationale": "Her ikisi de bilgi düzenleme uygulamaları bağlamında kontrol süreçlerini ifade eder."
+    },
+    {
+      "source": "bilgi doğrulama",
+      "type": "related",
+      "target": "otorite kontrolü",
+      "rationale": "Fact-checking ve otorite kontrolü, doğruluk ve denetim odaklı bilgi süreçlerinde tematik yakınlık taşır."
+    },
+    {
+      "source": "bilgi kaynakları",
+      "type": "broader",
+      "target": "bilgi kaynağı türleri",
+      "rationale": "Bağlamda “bilgi kaynağı türleri” bilgi kaynaklarının alt sınıflarıdır."
+    },
+    {
+      "source": "bilgi merkezleri",
+      "type": "broader",
+      "target": "bilgi merkezi türleri",
+      "rationale": "“information center types” ifadesi bilgi merkezlerinin türlerini gösterir."
+    },
+    {
+      "source": "bilgi güvenliği",
+      "type": "related",
+      "target": "bilgi güvenliği yönetimi",
+      "rationale": "Bağlamda bilgi güvenliği ilkeleriyle bütünleşmeden söz edilir."
+    },
+    {
+      "source": "bilgi hizmetleri",
+      "type": "related",
+      "target": "bilgi merkezleri",
+      "rationale": "Bağlamlar kütüphane ve bilgi hizmetleri ile bilgi merkezlerini aynı alan içinde konumlar."
+    },
+    {
+      "source": "bilgi merkezleri",
+      "type": "related",
+      "target": "bilgi merkezlerinde yönetim",
+      "rationale": "Başlık ve bağlam, yönetimin bilgi merkezleri bağlamında ele alındığını gösterir."
+    },
+    {
+      "source": "bilgi mimarisi",
+      "type": "related",
+      "target": "bilgi yönetimi",
+      "rationale": "Bağlamda iki alan arasındaki bağlantıya değinilmektedir."
+    },
+    {
+      "source": "bilgi yönetim sistemleri",
+      "type": "related",
+      "target": "bilgi yönetimi",
+      "rationale": "Bağlamda bilgi yönetim sistemleri, bilgi yönetimiyle anahtar kelime düzeyinde ilişkilidir."
+    },
+    {
+      "source": "bilgi ekonomisi",
+      "type": "related",
+      "target": "bilgi toplumu",
+      "rationale": "Her ikisi de bilginin toplumsal ve ekonomik dönüşüm bağlamını ifade eder."
+    },
+    {
+      "source": "bilgi toplumu",
+      "type": "related",
+      "target": "bilginin toplumsallaşması",
+      "rationale": "Bağlamlar bilginin toplumla ilişkisini ortak eksende kuruyor."
+    },
+    {
+      "source": "iktidar ilişkileri",
+      "type": "broader",
+      "target": "bilgi iktidar ilişkisi",
+      "rationale": "Bağlamda bilginin iktidar ilişkileri çerçevesinde yönetimi anlatılıyor."
+    },
+    {
+      "source": "kamu diplomasisi",
+      "type": "related",
+      "target": "kültürel diplomasi",
+      "rationale": "Bağlamda birlikte, kamu ve kültürel diplomasi bağlamında temsil ediliyor."
+    },
+    {
+      "source": "bilgi iktidar ilişkisi",
+      "type": "related",
+      "target": "kamu yönetimi",
+      "rationale": "Bilginin yönetimi ve kamu yönetiminin bilgi toplumu niyeti tematik olarak bağlantılı."
+    },
+    {
+      "source": "bilgi teknolojileri",
+      "type": "broader",
+      "target": "eğitim teknolojileri",
+      "rationale": "Eğitim bağlamındaki teknoloji uygulamalarıdır; öğrenme biçimlerini değiştirdiği belirtiliyor."
+    },
+    {
+      "source": "bilgi teknolojileri",
+      "type": "broader",
+      "target": "bilgi teknolojileri becerileri",
+      "rationale": "Bağlamda bilgi teknolojileri kullanım becerilerinden söz ediliyor; teknoloji alanına özgü beceridir."
+    },
+    {
+      "source": "teknoloji kabulü",
+      "type": "broader",
+      "target": "bilgi uzmanlarının teknoloji kabulü",
+      "rationale": "Bilgi uzmanlarına yönelik Teknoloji Kabul Modeli ölçeği kullanılmış; kabulün özel bir örneği."
+    },
+    {
+      "source": "bilgi teknolojileri",
+      "type": "related",
+      "target": "bilgi ve iletişim teknolojileri",
+      "rationale": "Her iki bağlam da dijital teknolojilerdeki yenilik ve değişimi vurguluyor."
+    },
+    {
+      "source": "bilgi teknolojileri",
+      "type": "related",
+      "target": "teknolojiye karşı tutum",
+      "rationale": "Bağlamda bilgi teknolojileri karşısında sergilenen tutum ve davranışlar geçiyor."
+    },
+    {
+      "source": "bilgi teknolojileri",
+      "type": "related",
+      "target": "teknostres",
+      "rationale": "Dijital dönüşüm bağlamı, bilgi teknolojileri kullanımının stres boyutuyla ilişkilidir."
+    },
+    {
+      "source": "bilgi ve iletişim teknolojileri",
+      "type": "related",
+      "target": "eğitim teknolojileri",
+      "rationale": "Bağlamda BİT gelişiminin öğrencilerin öğrenme biçimlerini değiştirdiği belirtiliyor."
+    },
+    {
+      "source": "internet araçları",
+      "type": "related",
+      "target": "bilgi teknolojileri",
+      "rationale": "Arama motorları gibi internet tabanlı araçlar, bilgi teknolojileri kullanım bağlamındadır."
+    },
+    {
+      "source": "nesnelerin interneti",
+      "type": "related",
+      "target": "bilgi teknolojileri",
+      "rationale": "Nesnelerin interneti, teknoloji temelli bilgi hizmetleri bağlamında anılıyor."
+    },
+    {
+      "source": "süper akıllı toplumlar",
+      "type": "related",
+      "target": "nesnelerin interneti",
+      "rationale": "Aynı bağlamda Toplum 5.0 ve bilgi hizmetleriyle birlikte geçiyor."
+    },
+    {
+      "source": "teknoloji kabulü",
+      "type": "related",
+      "target": "teknolojiye karşı tutum",
+      "rationale": "Kabul ve tutum, teknolojilere yönelik davranışsal değerlendirme bağlamında birlikte düşünülür."
+    },
+    {
+      "source": "teknoloji kabulü",
+      "type": "related",
+      "target": "teknostres",
+      "rationale": "Teknoloji kullanımına ilişkin kabul süreçleri, dijital dönüşüm kaynaklı stresle etkileşebilir."
+    },
+    {
+      "source": "teknoloji tabanlı çözümler",
+      "type": "related",
+      "target": "süper akıllı toplumlar",
+      "rationale": "Toplumsal sorunlara teknoloji tabanlı çözümler, süper akıllı toplum hedefiyle uyumludur."
+    },
+    {
+      "source": "hibrit konferanslar",
+      "type": "related",
+      "target": "bilgi ve iletişim teknolojileri",
+      "rationale": "Hibrit katılım olanağı, iletişim teknolojileriyle mümkün olan bir etkinlik biçimidir."
+    },
+    {
+      "source": "yenilikçi hizmetler",
+      "type": "related",
+      "target": "teknoloji tabanlı çözümler",
+      "rationale": "Yenilikçi hizmetler, sorunlara teknoloji tabanlı çözüm üretme yaklaşımıyla ilişkilidir."
+    },
+    {
+      "source": "küreselleşme",
+      "type": "related",
+      "target": "bilgi ve iletişim teknolojileri",
+      "rationale": "Küreselleşme, bilgi ve iletişim teknolojilerindeki yeniliklerle yakından bağlantılıdır."
+    },
+    {
+      "source": "bütünleşik sistemler",
+      "type": "related",
+      "target": "bilgi teknolojileri",
+      "rationale": "Bütünleşik sistemler, kurumsal bilgi sistemleri bağlamında teknoloji altyapısıyla ilişkilidir."
+    },
+    {
+      "source": "kalkınma hedefleri",
+      "type": "broader",
+      "target": "sürdürülebilir kalkınma hedefleri",
+      "rationale": "Etiketteki niteleme, hedeflerin sürdürülebilir kalkınma türü olduğunu gösterir."
+    },
+    {
+      "source": "sürdürülebilirlik",
+      "type": "broader",
+      "target": "sürdürülebilir kalkınma",
+      "rationale": "Bağlamda sürdürülebilirlik anlayışı, kalkınma faaliyetlerinin üst çerçevesi gibi kullanılıyor."
+    },
+    {
+      "source": "sürdürülebilir kalkınma",
+      "type": "related",
+      "target": "sürdürülebilir kalkınma hedefleri",
+      "rationale": "Bağlamda kütüphaneler, sürdürülebilir kalkınma hedeflerinin doğal destekçisi olarak geçiyor."
+    },
+    {
+      "source": "sürdürülebilir kalkınma",
+      "type": "related",
+      "target": "sürdürülebilir kalkınma amaçları",
+      "rationale": "Bağlamda SKA kapsamında olası katkılar, sürdürülebilir kalkınma ile ilişkilendiriliyor."
+    },
+    {
+      "source": "sürdürülebilir kalkınma hedefleri",
+      "type": "related",
+      "target": "sürdürülebilirlik",
+      "rationale": "Hedefleri destekleyen faaliyetler, sürdürülebilirlik anlayışıyla uyumlu sunuluyor."
+    },
+    {
+      "source": "bütçe yetersizliği",
+      "type": "related",
+      "target": "sürdürülebilir kalkınma hedefleri",
+      "rationale": "Ekonomik nedenler, hedefleri destekleyen kütüphane faaliyetlerini etkileyebilir."
+    },
+    {
+      "source": "öğrenme stratejileri",
+      "type": "broader",
+      "target": "öğrenci öğrenme stratejileri",
+      "rationale": "Bağlamda öğrenme stratejilerinin öğrenciye özgü biçimi geçiyor."
+    },
+    {
+      "source": "bütünleştirilmiş ders eğitimi",
+      "type": "related",
+      "target": "öğrenci merkezli eğitim",
+      "rationale": "Her ikisi de eğitim etkinlikleri ve ders tasarımı bağlamında geçiyor."
+    },
+    {
+      "source": "bütünleştirilmiş ders eğitimi",
+      "type": "related",
+      "target": "öğrenmeyi öğrenme",
+      "rationale": "Ders eğitimi, öğrencinin öğrenme sürecine aktif katılımıyla ilişkilidir."
+    },
+    {
+      "source": "ders kitabı etkinlikleri",
+      "type": "related",
+      "target": "öğrenci merkezli eğitim",
+      "rationale": "Etkinlikler, öğrenci merkezli eğitim uygulamalarının parçası olarak kullanılabilir."
+    },
+    {
+      "source": "eğitsel öğeler",
+      "type": "related",
+      "target": "öğrenci merkezli eğitim",
+      "rationale": "Eğitsel öğeler, öğrenci merkezli eğitim etkinlikleriyle tematik olarak bağlantılıdır."
+    },
+    {
+      "source": "ortaokul öğrencileri",
+      "type": "related",
+      "target": "öğrenci öğrenme stratejileri",
+      "rationale": "Bağlamlar öğrenciler ve onların strateji kullanımları etrafında birleşiyor."
+    },
+    {
+      "source": "yaşam boyu öğrenme",
+      "type": "related",
+      "target": "öğrenmeyi öğrenme",
+      "rationale": "Her ikisi de sürekli öğrenme ve gelişim sürecini vurguluyor."
+    },
+    {
+      "source": "öğrenci değerlendirmesi",
+      "type": "related",
+      "target": "öğrenci tutumları",
+      "rationale": "Her ikisi de öğrenciler hakkında ölçme ve belirleme amacı taşır."
+    },
+    {
+      "source": "öğrenci değerlendirmesi",
+      "type": "related",
+      "target": "öğretmen ölçekleri",
+      "rationale": "Her ikisi de eğitimde ölçme-değerlendirme araçları bağlamında geçiyor."
+    },
+    {
+      "source": "öğrenci perspektifi",
+      "type": "related",
+      "target": "öğrenci tutumları",
+      "rationale": "Öğrenci açısından değerlendirme, tutumların incelenmesiyle yakından ilişkilidir."
+    },
+    {
+      "source": "öğrenci öğrenme stratejileri",
+      "type": "related",
+      "target": "öğrenmeyi öğrenme",
+      "rationale": "Öğrenme stratejileri, öğrenmeyi öğrenme sürecinde işlevseldir."
+    },
+    {
+      "source": "öğrenme stratejileri",
+      "type": "related",
+      "target": "öğrenmeyi öğrenme",
+      "rationale": "Strateji kullanımı, öğrenmeyi öğrenme sürecinin temel unsurudur."
+    },
+    {
+      "source": "veri yönetişimi politikaları",
+      "type": "broader",
+      "target": "üniversitelerde veri yönetişimi",
+      "rationale": "Bağlamda üniversitelerde veri yönetişimi, data governance policies ile birlikte verilir."
+    },
+    {
+      "source": "veri yönetişimi politikaları",
+      "type": "related",
+      "target": "veri yönetişimi yaklaşımları",
+      "rationale": "Bağlamda yaklaşımların, kurumların geliştirdikleri yönetişimle yakından ilişkili olduğu belirtilir."
+    },
+    {
+      "source": "veri yönetimi politikaları",
+      "type": "related",
+      "target": "veri yönetişimi politikaları",
+      "rationale": "Her ikisi de politika çerçevesinde veri yönetimi/yönetişimi bağlamında geçer."
+    },
+    {
+      "source": "büyük veri yönetimi",
+      "type": "related",
+      "target": "veri tabanları",
+      "rationale": "Büyük veri yönetimi, veri tabanlarıyla uygulama bağlamında yakından ilişkilidir."
+    },
+    {
+      "source": "üst veri yönetimi",
+      "type": "related",
+      "target": "veri tabanları",
+      "rationale": "Üst veri yönetimi, veri tabanlarında tanımlama ve düzenleme bağlamıyla ilişkilidir."
+    },
+    {
+      "source": "küresel kuruluşlar",
+      "type": "related",
+      "target": "veri yönetimi politikaları",
+      "rationale": "Küresel kuruluşlar, bilgi hizmetlerine yönelik politika oluşturma bağlamıyla ilişkilidir."
+    },
+    {
+      "source": "kadın algısı",
+      "type": "related",
+      "target": "toplumsal cinsiyet rolleri",
+      "rationale": "Kadına bakış açısı, toplumsal cinsiyet rolleri bağlamıyla tematik olarak ilişkilidir."
+    },
+    {
+      "source": "kadınların deneyimleri",
+      "type": "related",
+      "target": "toplumsal cinsiyet rolleri",
+      "rationale": "Kadınların mücadele deneyimleri, toplumsal cinsiyet rolleriyle ilişkili bir toplumsal bağlam taşır."
+    },
+    {
+      "source": "cinsiyet eşitliği planları",
+      "type": "related",
+      "target": "toplumsal cinsiyet rolleri",
+      "rationale": "Eşitlik planları, toplumsal cinsiyet rolleri kaynaklı eşitsizliklere karşı uygulama bağlamı taşır."
+    },
+    {
+      "source": "kadın algısı",
+      "type": "related",
+      "target": "kadınların deneyimleri",
+      "rationale": "Kadına ilişkin bakış açısı, kadınların aktardığı bireysel deneyimlerle tematik olarak bağlantılıdır."
+    },
+    {
+      "source": "halk kütüphaneleri",
+      "type": "broader",
+      "target": "il halk kütüphaneleri",
+      "rationale": "\"Batman İl Halk Kütüphanesi\" halk kütüphanesinin il düzeyi türünü gösterir."
+    },
+    {
+      "source": "halk kütüphaneleri",
+      "type": "broader",
+      "target": "halkevi kütüphaneleri",
+      "rationale": "Bağlamda \"gerçek anlamda bir halk kütüphanesi işlevi\" gördüğü belirtilir."
+    },
+    {
+      "source": "halk kütüphaneleri",
+      "type": "related",
+      "target": "halk kütüphanesi bildirgesi",
+      "rationale": "Bildirge doğrudan halk kütüphanesini konu alan normatif çerçevedir."
+    },
+    {
+      "source": "halk kütüphaneleri",
+      "type": "related",
+      "target": "halk kütüphanesi etkinlikleri",
+      "rationale": "Etkinlikler, halk kütüphanesinde düzenlenen uygulamalar olarak geçer."
+    },
+    {
+      "source": "halk kütüphaneleri",
+      "type": "related",
+      "target": "halk kütüphanesi hizmetleri",
+      "rationale": "Hizmetler, halk kütüphanelerinin işlevsel çıktılarıyla doğrudan ilişkilidir."
+    },
+    {
+      "source": "halk kütüphaneleri",
+      "type": "related",
+      "target": "halk kütüphanesi çalışanları",
+      "rationale": "Bağlamda çalışanlar doğrudan halk kütüphanelerinde görev yapan kişileridir."
+    },
+    {
+      "source": "halk kütüphanesi etkinlikleri",
+      "type": "related",
+      "target": "halk kütüphanesi hizmetleri",
+      "rationale": "Etkinlikler halk kütüphanesi hizmetlerinin uygulama biçimi olarak bağlamsal ilişkilidir."
+    },
+    {
+      "source": "halk kütüphanesi çalışanları",
+      "type": "related",
+      "target": "halk kütüphanesi hizmetleri",
+      "rationale": "Çalışanların yetkinlikleri hizmetlerin sunumuyla doğrudan bağlantılıdır."
+    },
+    {
+      "source": "hafızı kütüb",
+      "type": "related",
+      "target": "cumhuriyet dönemi kütüphaneleri",
+      "rationale": "Her ikisi de kütüphane tarihi bağlamında yer alan ilişkili kavramlardır."
+    },
+    {
+      "source": "vakıf kütüphaneleri",
+      "type": "related",
+      "target": "cumhuriyet dönemi kütüphaneleri",
+      "rationale": "İkisi de Türkiye'de kütüphane tarihinin kurumsal bağlamlarıyla ilişkilidir."
+    },
+    {
+      "source": "sahaflar ve kitapçılar",
+      "type": "related",
+      "target": "hafızı kütüb",
+      "rationale": "Her ikisi de kitap ve yazma kültürünün tarihsel dolaşımıyla ilişkilidir."
+    },
+    {
+      "source": "katılımcı elektronik sözlükler",
+      "type": "broader",
+      "target": "dijital katılımcı sözlükler",
+      "rationale": "Her ikisi katılımcı sözlük bağlamında; dijital ifade daha özel kullanım sunuyor."
+    },
+    {
+      "source": "çeviri",
+      "type": "related",
+      "target": "çeviri sistemleri",
+      "rationale": "Bağlamda çevirinin çeviri sistemleri ile sağlandığı belirtiliyor."
+    },
+    {
+      "source": "çeviri",
+      "type": "related",
+      "target": "çeviri sorunları",
+      "rationale": "Bağlamda çeviri sırasında karşılaşılan sorunlara değiniliyor."
+    },
+    {
+      "source": "çeviri",
+      "type": "related",
+      "target": "çeviri yazı",
+      "rationale": "Bağlamda çeviri yazı, çeviriyle birlikte kavramsal olarak ele alınıyor."
+    },
+    {
+      "source": "metin aktarımı",
+      "type": "related",
+      "target": "çeviri sorunları",
+      "rationale": "Metin aktarımı sırasında meydana gelen sorunlar, çeviri sorunlarıyla ilişkilidir."
+    },
+    {
+      "source": "düzeltme",
+      "type": "related",
+      "target": "çeviri sorunları",
+      "rationale": "Düzeltme, çeviri sırasında karşılaşılan sorunlarla bağlamsal ilişki taşır."
+    },
+    {
+      "source": "üretken dil modelleri",
+      "type": "related",
+      "target": "çeviri sistemleri",
+      "rationale": "Her ikisi dil işleme teknolojileri bağlamında ilişkilidir."
+    },
+    {
+      "source": "kütüphane algısı",
+      "type": "broader",
+      "target": "toplumsal kütüphane algısı",
+      "rationale": "Evidence'da doğrudan 'kütüphanelerin toplumsal algısı' deniyor."
+    },
+    {
+      "source": "kütüphane türleri",
+      "type": "broader",
+      "target": "dijital kütüphaneler",
+      "rationale": "Dijital kütüphaneler, kütüphane türlerinden biri olarak yorumlanabilir."
+    },
+    {
+      "source": "kütüphane türleri",
+      "type": "broader",
+      "target": "yeşil kütüphaneler",
+      "rationale": "Yeşil kütüphaneler, belirli nitelikte bir kütüphane türüdür."
+    },
+    {
+      "source": "kütüphane bilgi hizmetleri",
+      "type": "related",
+      "target": "kütüphane hizmetleri",
+      "rationale": "Evidence'da 'kütüphane ve bilgi hizmetleri' birlikte geçiyor."
+    },
+    {
+      "source": "kütüphane bilişimi",
+      "type": "related",
+      "target": "kütüphane uygulamaları",
+      "rationale": "Evidence, kütüphanelerde yapay zekâ uygulamalarına odaklanıyor."
+    },
+    {
+      "source": "kütüphane bilişimi",
+      "type": "related",
+      "target": "kütüphane teknolojileri",
+      "rationale": "Yapay zekâ uygulamaları teknolojik dönüşüm bağlamında ele alınıyor."
+    },
+    {
+      "source": "kütüphane inovasyonu",
+      "type": "related",
+      "target": "kütüphane bilişimi",
+      "rationale": "Evidence'da inovasyon ve yapay zekâ birlikte anılıyor."
+    },
+    {
+      "source": "kütüphane inovasyonu",
+      "type": "related",
+      "target": "kütüphane teknolojileri",
+      "rationale": "İnovasyonun kütüphane ve bilgi merkezlerine yansımaları teknolojiktir."
+    },
+    {
+      "source": "kütüphane eleştirileri",
+      "type": "related",
+      "target": "kütüphane algısı",
+      "rationale": "Eleştiriler, kütüphaneye ilişkin bakış ve algıyı yansıtır."
+    },
+    {
+      "source": "kütüphane metaforları",
+      "type": "related",
+      "target": "kütüphane algısı",
+      "rationale": "Kullanıcı metaforları, kütüphaneye ilişkin algıyı gösterir."
+    },
+    {
+      "source": "kütüphane sevgisi",
+      "type": "related",
+      "target": "kütüphane algısı",
+      "rationale": "Sevgi, kütüphaneye yönelik olumlu bakış açısıyla ilişkilidir."
+    },
+    {
+      "source": "kütüphane tasarım ölçütleri",
+      "type": "related",
+      "target": "kütüphane tasarımı",
+      "rationale": "Evidence'da tasarım ölçütleri, tasarım bağlamında ele alınıyor."
+    },
+    {
+      "source": "yeşil kütüphane bileşenleri",
+      "type": "related",
+      "target": "yeşil kütüphaneler",
+      "rationale": "Evidence'da bileşenler, yeşil kütüphaneler için öneri odağıdır."
+    },
+    {
+      "source": "ödüllü kütüphane projeleri",
+      "type": "related",
+      "target": "yeşil kütüphaneler",
+      "rationale": "Evidence'da ödüllü projeler, yeşil kütüphane projeleri olarak geçiyor."
+    },
+    {
+      "source": "kütüphane web siteleri",
+      "type": "related",
+      "target": "kütüphane hizmetleri",
+      "rationale": "Evidence'da üniversite kütüphaneleriyle birlikte hizmetler bağlamında anılıyor."
+    },
+    {
+      "source": "kütüphane yönetimi",
+      "type": "related",
+      "target": "kütüphane bilişimi",
+      "rationale": "Evidence'da yapay zeka, kütüphane yönetimiyle birlikte listeleniyor."
+    },
+    {
+      "source": "kütüphane yeniden yapılandırma",
+      "type": "related",
+      "target": "kütüphane tasarımı",
+      "rationale": "Yeniden yapılandırma, kütüphane mekânsal/işlevsel tasarımıyla ilişkilidir."
+    },
+    {
+      "source": "kütüphane programları",
+      "type": "related",
+      "target": "kütüphane yönetimi",
+      "rationale": "Program modeli, yönetimsel planlama ve uygulamayla ilişkilidir."
+    },
+    {
+      "source": "kütüphane kaynakları",
+      "type": "related",
+      "target": "kütüphane kararları",
+      "rationale": "Evidence'da kaynak seçimi karar verme sürecini ima ediyor."
+    },
+    {
+      "source": "çocuk yayınları",
+      "type": "broader",
+      "target": "çocuk kitapları",
+      "rationale": "Kitaplar, bağlamdaki çocuk edebiyatı ürünleri içinde bir yayın türüdür."
+    },
+    {
+      "source": "çocuk yayınları",
+      "type": "broader",
+      "target": "çocuk edebiyatı",
+      "rationale": "Bağlamda çocuk edebiyatı, çocuk edebiyatı ürünleri kapsamında anılır."
+    },
+    {
+      "source": "çocuk kitapları",
+      "type": "broader",
+      "target": "okul öncesi kitapları",
+      "rationale": "Bağlamda okul öncesi döneme yönelik çocuk kitapları deniyor."
+    },
+    {
+      "source": "çocuk kitapları",
+      "type": "broader",
+      "target": "resimli çocuk kitapları",
+      "rationale": "Bağlamda resimli çocuk kitapları, çocuk kitaplarının bir türü olarak geçer."
+    },
+    {
+      "source": "çocuk kitapları",
+      "type": "broader",
+      "target": "çeviri çocuk kitapları",
+      "rationale": "Bağlamda çeviri çocuk kitapları, çocuk kitaplarının alt türüdür."
+    },
+    {
+      "source": "çocuk kitapları",
+      "type": "broader",
+      "target": "çocuk e kitapları",
+      "rationale": "Bağlamda uygulamadaki çocuk kitapları dijital/e-kitap biçiminde ele alınıyor."
+    },
+    {
+      "source": "resimli çocuk kitapları",
+      "type": "broader",
+      "target": "okul öncesi kitapları",
+      "rationale": "Bağlamda 5-6 yaş okul öncesi dönem resimli çocuk kitapları ifadesi geçiyor."
+    },
+    {
+      "source": "dijital çocuk kitaplığı",
+      "type": "related",
+      "target": "çocuk e kitapları",
+      "rationale": "Dijital kitaplık bağlamı, e-kitapların sunulduğu uygulamayla tematik olarak bağlantılıdır."
+    },
+    {
+      "source": "ebeveyn bebek kitap etkileşimi",
+      "type": "related",
+      "target": "çocuk kitapları",
+      "rationale": "Bağlamda kitap okuma etkileşimi doğrudan çocuk kitaplarıyla ilişkilidir."
+    },
+    {
+      "source": "çocuk edebiyatı",
+      "type": "related",
+      "target": "çocuk kitapları",
+      "rationale": "Bağlamda çocuk kitaplarının içerik ve resimlendirme incelemesi çocuk edebiyatı alanındadır."
+    },
+    {
+      "source": "dijital çocuk kitaplığı",
+      "type": "related",
+      "target": "çocuk kitapları",
+      "rationale": "Dijital çocuk kitaplığı, çocuk kitaplarını erişime sunma bağlamında ilişkilidir."
+    },
+    {
+      "source": "şeffaflık",
+      "type": "broader",
+      "target": "dijital şeffaflık",
+      "rationale": "Bağlamda şeffaflığın dijital bağlamdaki kavramsallaştırmasıdır."
+    },
+    {
+      "source": "şeffaflık",
+      "type": "broader",
+      "target": "yurttaş odaklı şeffaflık",
+      "rationale": "Bağlamda yurttaşlara yönelik bilgi akışına dayalı şeffaflık türüdür."
+    },
+    {
+      "source": "dijital şeffaflık",
+      "type": "related",
+      "target": "yurttaş odaklı şeffaflık",
+      "rationale": "İkisi de şeffaflığın farklı uygulama bağlamlarını ifade eder."
+    },
+    {
+      "source": "düşünme",
+      "type": "broader",
+      "target": "tasarım odaklı düşünme",
+      "rationale": "Bağlamda bir 'yaklaşım' olarak geçer; düşünmenin özel bir türüdür."
+    },
+    {
+      "source": "e kitap sağlama",
+      "type": "related",
+      "target": "e kitap uygulamaları",
+      "rationale": "Her ikisi de e-kitaplara erişimi kolaylaştırma bağlamında geçiyor."
+    },
+    {
+      "source": "e kitap okuma",
+      "type": "related",
+      "target": "e kitap uygulamaları",
+      "rationale": "Uygulamalar kitaplara erişimi sağlar; okuma e-kitap kullanım bağlamındadır."
+    },
+    {
+      "source": "kitap eleştirisi",
+      "type": "related",
+      "target": "kitap incelemesi",
+      "rationale": "Her ikisi de kitabı değerlendirme bağlamında anılıyor; IS-A açık değil."
+    },
+    {
+      "source": "kitap tanıtımı",
+      "type": "related",
+      "target": "kitap önerisi ölçütleri",
+      "rationale": "İkisi de okura kitap sunma ve önerme bağlamında ilişkilidir."
+    },
+    {
+      "source": "kitap tarihi",
+      "type": "related",
+      "target": "türklerde kitap",
+      "rationale": "\"Tarih Boyunca Türklerde Kitap\" ifadesi tarihsel bağlamı doğrudan gösteriyor."
+    },
+    {
+      "source": "kitap tarihi",
+      "type": "related",
+      "target": "kitap ticareti",
+      "rationale": "Osmanlılarda kitap ticareti, kitabın tarihsel bağlamında ele alınabilir."
+    },
+    {
+      "source": "kitap kıyımı",
+      "type": "related",
+      "target": "kitap tarihi",
+      "rationale": "Kitap kıyımı, kitap kültürü ve tarihine ilişkin bir olgu olarak bağlanır."
+    },
+    {
+      "source": "kitap bağışı",
+      "type": "related",
+      "target": "kitap sahipliği",
+      "rationale": "Bağış yoluyla temin, kitapların edinimi ve sahipliğiyle ilişkilidir."
+    },
+    {
+      "source": "kolektif hafıza",
+      "type": "related",
+      "target": "kültürel bellek çalışmaları",
+      "rationale": "Aynı bağlamda kolektif hafızanın korunmasına odaklanır."
+    },
+    {
+      "source": "görsel kültür mirası",
+      "type": "related",
+      "target": "kolektif hafıza",
+      "rationale": "Mirasın korunması, bağlamda kolektif hafızayı korumayla ilişkilidir."
+    },
+    {
+      "source": "kültür kurumları",
+      "type": "related",
+      "target": "kültür politikası",
+      "rationale": "Bağlamda kültür politikası Halkevleri gibi kurumlar kanalıyla yürütülmüştür."
+    },
+    {
+      "source": "kültür kurumları",
+      "type": "related",
+      "target": "kültürel programlama",
+      "rationale": "Kurumlar, bağlamdaki çok sesli etkinliklerin tipik uygulama ortamıdır."
+    },
+    {
+      "source": "kültür verisi yönetimi",
+      "type": "related",
+      "target": "kültürel miras koleksiyonları",
+      "rationale": "Koleksiyonlar bağlamda veri olarak ele alınır; yönetim süreçleriyle ilişkilidir."
+    },
+    {
+      "source": "kültürel miras koleksiyonları",
+      "type": "related",
+      "target": "kültürel mirasa erişim",
+      "rationale": "Koleksiyonlar, bağlamdaki kültürel mirasa erişimin temel nesnesidir."
+    },
+    {
+      "source": "görsel kültür mirası",
+      "type": "related",
+      "target": "kültürel miras koleksiyonları",
+      "rationale": "Görsel miras, koleksiyonlarda korunan kültürel miras içeriğiyle ilişkilidir."
+    },
+    {
+      "source": "kültür tarihi",
+      "type": "related",
+      "target": "kültür politikası",
+      "rationale": "Bağlamlar, belirli dönemde kültürel yaşam ve politika ilişkisini düşündürür."
+    },
+    {
+      "source": "okuma becerileri",
+      "type": "broader",
+      "target": "eleştirel okuma becerisi",
+      "rationale": "Bağlamda eleştirel okuma becerileri, okuma becerilerinin özel bir türü olarak geçiyor."
+    },
+    {
+      "source": "okuma duyguları",
+      "type": "broader",
+      "target": "olumlu okuma duyguları",
+      "rationale": "Bağlamda olumlu duygular, okuma sırasında hissedilen duyguların özel bir türüdür."
+    },
+    {
+      "source": "etkileşimli kitap okuma",
+      "type": "related",
+      "target": "okuma etkinlikleri",
+      "rationale": "Bağlamda etkileşimli kitap okuma, etkinliklerde kullanılan bir tema/uygulama olarak anılıyor."
+    },
+    {
+      "source": "kitap okuma kültürü",
+      "type": "related",
+      "target": "okuma kültürü",
+      "rationale": "Her iki bağlam da okuma alışkanlığı ve kültürünün şekillenmesi/sürdürülmesine odaklanıyor."
+    },
+    {
+      "source": "okuma kültürü",
+      "type": "related",
+      "target": "okuma kültürü edinimi",
+      "rationale": "Bağlamda edinim, okuma kültürünü kazanma süreci olarak geçiyor."
+    },
+    {
+      "source": "okuma duyguları",
+      "type": "related",
+      "target": "okumaya dair duyguların gelişimi",
+      "rationale": "Biri duyguların kendisi, diğeri bu duyguların zaman içindeki gelişimidir."
+    },
+    {
+      "source": "okuma eğitimi",
+      "type": "related",
+      "target": "okuma becerileri",
+      "rationale": "Bağlamlar, beceri kazandırma ile eğitim uygulamalarını aynı öğretim bağlamında buluşturuyor."
+    },
+    {
+      "source": "okuma etkinlikleri",
+      "type": "related",
+      "target": "okuma kulüpleri",
+      "rationale": "Bağlamda okuma kulüpleri düzenlenen, etkinlik temelli bir uygulama alanıdır."
+    },
+    {
+      "source": "okuma projeleri",
+      "type": "related",
+      "target": "okuma kültürü edinimi",
+      "rationale": "Projeler, bağlam gereği okuma kültürü edinimini destekleyen uygulamalarla ilişkilidir."
+    },
+    {
+      "source": "okuma amacı",
+      "type": "related",
+      "target": "okuma algısı",
+      "rationale": "Bağlamlarda okuma kavramına yönelik algılar ile okuma amaçları birlikte anlamlandırılabilir."
+    },
+    {
+      "source": "yanal okuma",
+      "type": "related",
+      "target": "eleştirel okuma becerisi",
+      "rationale": "Bağlamda yanal okuma, bilgi okuryazarlığı içinde eleştirel değerlendirme pratiğiyle ilişkilidir."
+    },
+    {
+      "source": "engelli bireyler",
+      "type": "broader",
+      "target": "fiziksel engelli öğrenciler",
+      "rationale": "Fiziksel engelli öğrenciler, engelli bireylerin belirli bir alt grubudur."
+    },
+    {
+      "source": "engelli bireyler",
+      "type": "related",
+      "target": "engelliler için erişim",
+      "rationale": "Bağlamda engelli bireylerin erişimi ve kütüphanelere erişim birlikte vurgulanıyor."
+    },
+    {
+      "source": "engelli bireyler",
+      "type": "related",
+      "target": "engellilik ve kütüphanecilik",
+      "rationale": "Biri hedef kullanıcı grubunu, diğeri kütüphane hizmet bağlamını anlatıyor."
+    },
+    {
+      "source": "engelliler için erişim",
+      "type": "related",
+      "target": "engellilik ve kütüphanecilik",
+      "rationale": "Erişim konusu, kütüphanelerin engellilere hizmet rolleriyle doğrudan ilişkilidir."
+    },
+    {
+      "source": "fiziksel engelli öğrenciler",
+      "type": "related",
+      "target": "engelliler için erişim",
+      "rationale": "Mekânsal erişilebilirlik, engelliler için erişim temasının somut bir görünümüdür."
+    },
+    {
+      "source": "fiziksel engelli öğrenciler",
+      "type": "related",
+      "target": "engellilik ve kütüphanecilik",
+      "rationale": "Her ikisi de engellilere yönelik hizmet ve erişilebilirlik bağlamında kesişiyor."
+    },
+    {
+      "source": "etik farkındalığı",
+      "type": "related",
+      "target": "mesleki etik ilkeleri",
+      "rationale": "Farkındalık, mesleki etik ilkeleri konusunda arttırılmaktadır."
+    },
+    {
+      "source": "etik algıları",
+      "type": "related",
+      "target": "meslek etiği ilkeleri",
+      "rationale": "Etik algıları incelemesi, etik ilkelerin incelendiği bağlamla örtüşür."
+    },
+    {
+      "source": "iş tatmini",
+      "type": "related",
+      "target": "mesleki yaşam",
+      "rationale": "İş tatmini, kütüphanecilerin mesleki yaşamları bağlamında anlamlıdır."
+    },
+    {
+      "source": "meslek yaşamı",
+      "type": "related",
+      "target": "mesleki deneyim",
+      "rationale": "Meslek yaşamından söz edilirken deneyimlerin aktarılması vurgulanır."
+    },
+    {
+      "source": "mesleki savunuculuk",
+      "type": "related",
+      "target": "mesleki etik ilkeleri",
+      "rationale": "Mesleki savunuculuk, etik ilkelerle ilişkili profesyonel bir bağlamdadır."
+    },
+    {
+      "source": "eğitim değerlendirmesi",
+      "type": "broader",
+      "target": "kurumsal eğitim değerlendirmesi",
+      "rationale": "Etiket yapısı ve Kirkpatrick bağlamı, kurumsal bağlamdaki eğitim değerlendirmesini gösteriyor."
+    },
+    {
+      "source": "eğitim değerlendirmesi",
+      "type": "related",
+      "target": "eğitim etkililiği",
+      "rationale": "Kirkpatrick modeli eğitim etkililiğini değerlendirme çerçevesinde kullanılır."
+    },
+    {
+      "source": "eğitim değerlendirmesi",
+      "type": "related",
+      "target": "hizmet içi eğitim",
+      "rationale": "Hizmet içi eğitim programlarının etkinliği değerlendirme bağlamında geçiyor."
+    },
+    {
+      "source": "eğitim değerlendirmesi",
+      "type": "related",
+      "target": "kullanıcı eğitimleri",
+      "rationale": "Kullanıcı eğitimlerinin rolü, eğitim çıktılarının değerlendirilmesini çağrıştırıyor."
+    },
+    {
+      "source": "eğitim değerlendirmesi",
+      "type": "related",
+      "target": "yetkinlik değerlendirmesi",
+      "rationale": "Her ikisi de değerlendirme odaklı; biri eğitim, diğeri yetkinlik düzeyini belirler."
+    },
+    {
+      "source": "eğitim etkililiği",
+      "type": "related",
+      "target": "hizmet içi eğitim",
+      "rationale": "Bağlamda hizmet içi eğitim programlarının etkinliğinden söz ediliyor."
+    },
+    {
+      "source": "eğitim etkililiği",
+      "type": "related",
+      "target": "kullanıcı eğitimleri",
+      "rationale": "Kullanıcı eğitimlerinin benimsenmedeki rolü, eğitim etkililiğiyle ilişkilidir."
+    },
+    {
+      "source": "kurumsal değerlendirme",
+      "type": "related",
+      "target": "kurumsal eğitim değerlendirmesi",
+      "rationale": "İkisi de kurumsal değerlendirme bağlamında; biri eğitim odaklı özel uygulamadır."
+    },
+    {
+      "source": "mesleki eğitim",
+      "type": "related",
+      "target": "personel yetkinliği",
+      "rationale": "Mesleki eğitim, iş ortamına aşinalık ve yetkinlik kazandırmayla ilişkilidir."
+    },
+    {
+      "source": "personel yetkinliği",
+      "type": "related",
+      "target": "yetkinlik değerlendirmesi",
+      "rationale": "Yetkinlik değerlendirmesi, personelin yetkinlik düzeylerini belirlemek için kullanılır."
+    },
+    {
+      "source": "eğitim politikaları",
+      "type": "related",
+      "target": "hibrit eğitimde eşitsizlik",
+      "rationale": "Hibrit eğitimdeki dijital eşitsizlik, eğitim sistemini düzenleyici kararlarla ilişkilidir."
+    },
+    {
+      "source": "film çözümlemesi",
+      "type": "related",
+      "target": "iktidar analizi",
+      "rationale": "Bağlamda iktidar analizi bir filme yönelik uygulanmıştır."
+    },
+    {
+      "source": "film çözümlemesi",
+      "type": "related",
+      "target": "söylem çözümlemesi",
+      "rationale": "Film incelemesi, bağlamda söylem çözümlemesi yöntemiyle gerçekleştirilebilir."
+    },
+    {
+      "source": "metafor analizi",
+      "type": "related",
+      "target": "metaforik algılar",
+      "rationale": "Metafor analizi, bağlamda metaforik algıları incelemeye yöneliktir."
+    },
+    {
+      "source": "kavramsal yaklaşım",
+      "type": "related",
+      "target": "transhümanizm",
+      "rationale": "Bağlamda transhümanizm bir kavramsal çerçevede ele alınan konudur."
+    },
+    {
+      "source": "kirkpatrick modeli",
+      "type": "related",
+      "target": "iktidar analizi",
+      "rationale": "Bağlamda modelin aşamaları doğrultusunda analizler gerçekleştirilmiştir."
+    },
+    {
+      "source": "geleneksel kütüphanecilik",
+      "type": "related",
+      "target": "modern kütüphanecilik",
+      "rationale": "Bağlamlar iki farklı kütüphanecilik anlayışının temellerine işaret ediyor."
+    },
+    {
+      "source": "osmanlı kütüphaneciliği",
+      "type": "related",
+      "target": "osmanlı arşivleri",
+      "rationale": "Anahtar kelime ve bağlam Osmanlı döneminin bilgi kurumları bağlamında kesişiyor."
+    },
+    {
+      "source": "osmanlı kütüphaneciliği",
+      "type": "related",
+      "target": "osmanlı matbaacılığı",
+      "rationale": "Her ikisi de Osmanlı’da yazılı kültürün gelişimi bağlamında geçiyor."
+    },
+    {
+      "source": "osmanlı kütüphaneciliği",
+      "type": "related",
+      "target": "osmanlı süreli yayınları",
+      "rationale": "İkisi de Osmanlı dönemi yayın ve bilgi dolaşımı bağlamında ilişkilidir."
+    },
+    {
+      "source": "osmanlı kütüphaneciliği",
+      "type": "related",
+      "target": "sahaflık geleneği",
+      "rationale": "Sahaflık geleneği, Osmanlılarda kitap dolaşımı bağlamında kütüphanecilikle ilişkilidir."
+    },
+    {
+      "source": "türk kütüphanecilik tarihi",
+      "type": "related",
+      "target": "türk kütüphaneciliği",
+      "rationale": "Biri Türk kütüphaneciliğinin tarihini, diğeri alanın kendisini konu eder."
+    },
+    {
+      "source": "osmanlı kütüphaneciliği",
+      "type": "related",
+      "target": "türk kütüphanecilik tarihi",
+      "rationale": "Osmanlı kütüphaneciliği, Türk kütüphaneciliğinin tarihi bağlamında ele alınabilir."
+    },
+    {
+      "source": "osmanlı kütüphaneciliği",
+      "type": "related",
+      "target": "türk kütüphaneciliği",
+      "rationale": "Osmanlı ve Türk kütüphaneciliği tarihsel süreklilik içinde aynı alanla ilişkilidir."
+    },
+    {
+      "source": "ölçek geliştirme",
+      "type": "related",
+      "target": "ölçek uyarlama",
+      "rationale": "Her ikisi de ölçek üzerine yöntemsel çalışmalardır; bağlamda amaç ve uyarlama vurgulanır."
+    },
+    {
+      "source": "örgütsel sessizlik",
+      "type": "broader",
+      "target": "çalışan sessizliği",
+      "rationale": "\"employee silence\", örgütsel sessizliğin çalışan düzeyindeki türüdür."
+    },
+    {
+      "source": "örgütsel sessizlik",
+      "type": "related",
+      "target": "sessizlik nedenleri",
+      "rationale": "Bağlamda \"örgütsel sessizliğin nedenleri\" birlikte ele alınmıştır."
+    },
+    {
+      "source": "çalışan sessizliği",
+      "type": "related",
+      "target": "sessizlik nedenleri",
+      "rationale": "Çalışan sessizliği, sessizliğin nedenleriyle açıklanan bağlamdadır."
+    },
+    {
+      "source": "unutulma hakkı farkındalığı",
+      "type": "related",
+      "target": "geçici bilgi ihtiyacı",
+      "rationale": "Kavrama ilişkin bilgi eksikliği, geçici bilgi ihtiyacını ima eder."
+    },
+    {
+      "source": "kronik bilgi yoksulluğu",
+      "type": "related",
+      "target": "geçici bilgi ihtiyacı",
+      "rationale": "Her ikisi bilgi eksikliği bağlamında; biri kronik, diğeri geçicidir."
+    },
+    {
+      "source": "iç mekân pazarlaması",
+      "type": "related",
+      "target": "mekân tasarımı",
+      "rationale": "Bağlamda tasarım ve estetiğin etkisi birlikte vurgulanıyor."
+    },
+    {
+      "source": "iç mekân pazarlaması",
+      "type": "related",
+      "target": "pazarlama stratejileri",
+      "rationale": "İç mekân pazarlaması, stratejilerin keşfi bağlamıyla ilişkilidir."
+    },
+    {
+      "source": "işletmeci perspektifi",
+      "type": "related",
+      "target": "tanıtım perspektifi",
+      "rationale": "Her ikisi de bakış açısı ve izlenim paylaşımı bağlamında geçiyor."
+    },
+    {
+      "source": "haber eğitimi",
+      "type": "related",
+      "target": "haber okuryazarlığı",
+      "rationale": "Bağlamda doğrudan “haber okuryazarlığı eğitimi” birlikte geçiyor."
+    },
+    {
+      "source": "haber algısı",
+      "type": "related",
+      "target": "haber okuryazarlığı",
+      "rationale": "Bağlam, eğitim öncesi/sonrası haber algılarından söz ediyor."
+    },
+    {
+      "source": "haber algısı",
+      "type": "related",
+      "target": "haber eğitimi",
+      "rationale": "Bağlamda eğitim alan öğrencilerin haber algısı inceleniyor."
+    },
+    {
+      "source": "haber kullanıcıları",
+      "type": "related",
+      "target": "haber algısı",
+      "rationale": "Bağlamda haber kullanıcılarının haberi nasıl algıladıkları belirtiliyor."
+    },
+    {
+      "source": "haber kullanıcıları",
+      "type": "related",
+      "target": "haber tanımlama",
+      "rationale": "Bağlamda kullanıcıların haberi nasıl tanımladıkları geçiyor."
+    },
+    {
+      "source": "haber algısı",
+      "type": "related",
+      "target": "haber tanımlama",
+      "rationale": "Bağlamda haberi algılama ve tanımlama birlikte anılıyor."
+    },
+    {
+      "source": "haber tüketimi",
+      "type": "related",
+      "target": "haber kullanıcıları",
+      "rationale": "Bağlamda tüketim davranışları haber kullanıcılarıyla ilişkilidir."
+    },
+    {
+      "source": "mobil sağlık uygulamaları",
+      "type": "related",
+      "target": "sağlık bilişimi",
+      "rationale": "Bağlamda mobil sağlık uygulamaları, sağlık bilgi sistemleri çerçevesinde ele alınıyor."
+    },
+    {
+      "source": "hemşirelik tezleri",
+      "type": "related",
+      "target": "kadın sağlığı hemşireliği",
+      "rationale": "Tezler, kadın sağlığı ile ilgili hemşirelik araştırmalarını incelemektedir."
+    },
+    {
+      "source": "hemşirelik öğrencileri",
+      "type": "related",
+      "target": "sağlıkta dijital okuryazarlık",
+      "rationale": "Öğrencilerin okuryazarlık becerileri, sağlıkta dijital medya okuryazarlığı bağlamıyla ilişkilidir."
+    },
+    {
+      "source": "ideolojik posterler",
+      "type": "broader",
+      "target": "savaş posterleri",
+      "rationale": "Savaş posterleri bağlamda propaganda amaçlı posterlerin özel bir örneğidir."
+    },
+    {
+      "source": "karikatür arşivleri",
+      "type": "related",
+      "target": "karikatür koleksiyonları",
+      "rationale": "Her ikisi de karikatür materyalinin bilgi merkezlerinde düzenlenmesi bağlamında geçiyor."
+    },
+    {
+      "source": "çevrimiçi mahremiyet",
+      "type": "broader",
+      "target": "iletişim mahremiyeti",
+      "rationale": "\"yalnızca iletişim alt boyutunda\" ifadesi, iletişim mahremiyetini daha dar bir boyut yapar."
+    },
+    {
+      "source": "kişisel hakların korunması",
+      "type": "related",
+      "target": "kişisel verilerin korunması",
+      "rationale": "Bağlamda uzaktan eğitimde kişisel haklar ve verilerin korunması aynı koruma çerçevesindedir."
+    },
+    {
+      "source": "kişisel veri farkındalığı",
+      "type": "related",
+      "target": "kişisel verilerin korunması",
+      "rationale": "\"korunması konusunda bilgi sahibi olmak\" farkındalık ile koruma konusunu doğrudan bağlar."
+    },
+    {
+      "source": "kişisel verilerin korunması",
+      "type": "related",
+      "target": "çevrimiçi mahremiyet",
+      "rationale": "Bağlamda öğrencilerin verilerin korunması ve çevrimiçi mahremiyet farkındalığı birlikte ele alınır."
+    },
+    {
+      "source": "çevrimiçi güvenlik",
+      "type": "related",
+      "target": "çevrimiçi mahremiyet",
+      "rationale": "\"güvenli kullanımı\" eksik olduğunda \"çevrimiçi mahremiyeti tehlike altındadır\" denmektedir."
+    },
+    {
+      "source": "çevrimiçi mahremiyet",
+      "type": "related",
+      "target": "çevrimiçi mahremiyet bilgisi",
+      "rationale": "Bağlamda çevrimiçi mahremiyet bilgisine sahip olma, mahremiyet alanına ilişkindir."
+    },
+    {
+      "source": "çevrimiçi mahremiyet",
+      "type": "related",
+      "target": "çevrimiçi mahremiyet farkındalığı",
+      "rationale": "Bağlamda amaç, öğrencilerin çevrimiçi mahremiyet farkındalık düzeylerini belirlemektir."
+    },
+    {
+      "source": "çevrimiçi mahremiyet bilgisi",
+      "type": "related",
+      "target": "çevrimiçi mahremiyet farkındalığı",
+      "rationale": "\"mahremiyet bilgisine sahip olmaları\" farkındalığı \"olumlu yönde etkilemektedir\"."
+    },
+    {
+      "source": "yönetim",
+      "type": "broader",
+      "target": "insan kaynakları yönetimi",
+      "rationale": "İnsan kaynakları yönetimi, yönetimin işlevsel bir türüdür."
+    },
+    {
+      "source": "yönetim",
+      "type": "broader",
+      "target": "kurum yönetimi",
+      "rationale": "\"business-centered management\" kurum yönetimini yönetim türü olarak gösterir."
+    },
+    {
+      "source": "yönetim",
+      "type": "broader",
+      "target": "kurumsal sistem yönetimi",
+      "rationale": "Bağlamda \"... yönetimi\" kurumsal sistemlere özgü yönetim yaklaşımıdır."
+    },
+    {
+      "source": "yönetim",
+      "type": "broader",
+      "target": "risk yönetimi",
+      "rationale": "Bağlamda risk yönetimi, yönetimin belirli bir uygulama alanıdır."
+    },
+    {
+      "source": "insan kaynakları analitiği",
+      "type": "related",
+      "target": "insan kaynakları yönetimi",
+      "rationale": "Dijital yetkinlik belirleme, insan kaynakları yönetimi kararlarını destekler."
+    },
+    {
+      "source": "kurum yönetimi",
+      "type": "related",
+      "target": "kurumsal süreçler",
+      "rationale": "Bağlamda kurumsal süreçler, kurum yönetimi bağlamında işler."
+    },
+    {
+      "source": "kurumsal sistem yönetimi",
+      "type": "related",
+      "target": "kurumsal süreçler",
+      "rationale": "Kurumsal bilgi sistemleri, kurumsal süreçlerle etkileşimlidir."
+    },
+    {
+      "source": "proje yönetimi yazılımı",
+      "type": "related",
+      "target": "yönetim",
+      "rationale": "Bağlamda proje yönetimi yazılımı, yönetim uygulamalarında kullanılır."
+    },
+    {
+      "source": "risk yönetimi",
+      "type": "related",
+      "target": "kurumsal sistem yönetimi",
+      "rationale": "Risk yönetimi, elektronik belge yönetim sistemi bağlamında anılır."
+    },
+    {
+      "source": "örgüt kültürü",
+      "type": "broader",
+      "target": "iş yeri örgüt kültürü",
+      "rationale": "İş yeri bağlamında örgüt kültürü beklentileri anılıyor; özel bağlamdır."
+    },
+    {
+      "source": "örgüt kültürü",
+      "type": "broader",
+      "target": "kurum kültürü",
+      "rationale": "Bağlamda uygun örgüt kültürüne sahip olmaktan söz ediliyor; kurum kültürü bunun kurumsal türüdür."
+    },
+    {
+      "source": "iş yeri örgüt kültürü",
+      "type": "related",
+      "target": "örgüt kültürü beklentileri",
+      "rationale": "Bağlamda doğrudan iş yeri örgüt kültürü beklentilerinin saptanması geçiyor."
+    },
+    {
+      "source": "örgüt kültürü",
+      "type": "related",
+      "target": "örgüt kültürü beklentileri",
+      "rationale": "Beklentiler, bağlamda örgüt kültürüne yönelik beklentiler olarak geçiyor."
+    },
+    {
+      "source": "örgüt kültürü",
+      "type": "related",
+      "target": "örgütsel davranış",
+      "rationale": "Örgüt bağlamında etkileşim ve davranış alanları tematik olarak yakındır."
+    },
+    {
+      "source": "kurumsal benimseme",
+      "type": "related",
+      "target": "kurum kültürü",
+      "rationale": "Kurumsal düzeyde benimseme, uygun kurum kültürüyle ilişkili bir örgütsel bağlam taşır."
+    },
+    {
+      "source": "çocuk kütüphaneleri",
+      "type": "broader",
+      "target": "kapsayıcı çocuk kütüphanesi",
+      "rationale": "\"Kapsayıcı Çocuk Kütüphanesi Hizmetleri\" ifadesinde kapsayıcı olan, çocuk kütüphanesinin türüdür."
+    },
+    {
+      "source": "çocuk kütüphaneciliği",
+      "type": "related",
+      "target": "çocuk kütüphaneleri",
+      "rationale": "Bağlamda çocuk kütüphaneciliği, çocuk kütüphaneleri alanına ilişkin uzmanlık olarak geçiyor."
+    },
+    {
+      "source": "çocuk kütüphanesi tasarımı",
+      "type": "related",
+      "target": "çocuk kütüphaneleri",
+      "rationale": "\"çocuk kütüphanesi tasarım ölçütleri\" ifadesi, çocuk kütüphanelerinin tasarımıyla doğrudan bağlantılıdır."
+    },
+    {
+      "source": "çocuk kütüphane bölümleri",
+      "type": "related",
+      "target": "çocuk kütüphaneciliği",
+      "rationale": "\"Halk Kütüphanesi Çocuk Bölümleri\", çocuk kütüphaneciliğinin uygulama bağlamıyla ilişkilidir."
+    },
+    {
+      "source": "kapsayıcı çocuk kütüphanesi",
+      "type": "related",
+      "target": "çocuk kütüphanesi tasarımı",
+      "rationale": "Kapsayıcı hizmetler, çocuk kütüphanesi tasarım ölçütleriyle yakından ilişkilidir."
+    },
+    {
+      "source": "sürdürülebilir kütüphane",
+      "type": "related",
+      "target": "sürdürülebilir kütüphanecilik",
+      "rationale": "Anahtar kelimelerde birlikte geçer; uygulama alanı ve mesleki yaklaşım bağlantılıdır."
+    },
+    {
+      "source": "sürdürülebilir kütüphane",
+      "type": "related",
+      "target": "yükseköğretimde sürdürülebilirlik",
+      "rationale": "Her ikisi de sürdürülebilirlik temasıyla bağlamlanmıştır."
+    },
+    {
+      "source": "sürdürülebilir kütüphanecilik",
+      "type": "related",
+      "target": "yükseköğretimde sürdürülebilirlik",
+      "rationale": "İkisi de sürdürülebilirlik araştırma ve uygulama bağlamındadır."
+    },
+    {
+      "source": "sürdürülebilir okuma kültürü",
+      "type": "related",
+      "target": "sürdürülebilir kütüphane",
+      "rationale": "Okuma kültürü, kütüphanelerde uygulanan sürdürülebilir çalışma modelleriyle ilişkilidir."
+    },
+    {
+      "source": "sürdürülebilir okuma kültürü",
+      "type": "related",
+      "target": "sürdürülebilir kütüphanecilik",
+      "rationale": "Sürdürülebilir okuma kültürü, kütüphanecilik uygulamalarıyla desteklenir."
+    },
+    {
+      "source": "kütüphane farkındalığı",
+      "type": "related",
+      "target": "sürdürülebilir kütüphane",
+      "rationale": "Kütüphaneler farkındalık yaratan mekânlar olarak sürdürülebilirlik bağlamına bağlanabilir."
+    },
+    {
+      "source": "kütüphanecilik aktivizmi",
+      "type": "related",
+      "target": "kütüphane farkındalığı",
+      "rationale": "Aktivizm, kütüphane farkındalığı yaratma çabalarıyla tematik olarak ilişkilidir."
+    },
+    {
+      "source": "mentorluk",
+      "type": "broader",
+      "target": "mentörlük metodolojisi",
+      "rationale": "\"mentörlük metodolojisi\" mentorluk alanındaki yöntemsel bir alt türdür."
+    },
+    {
+      "source": "staj",
+      "type": "broader",
+      "target": "çevrim içi staj",
+      "rationale": "Bağlamda \"çevrim içi staj uygulaması\" stajın bir biçimi olarak geçiyor."
+    },
+    {
+      "source": "mentor rolü",
+      "type": "related",
+      "target": "mentorluk",
+      "rationale": "Bağlamlarda mentorun rolü ve mentorluk aynı akademik yolculuk çerçevesinde geçiyor."
+    },
+    {
+      "source": "mentor rolü",
+      "type": "related",
+      "target": "mentörlük metodolojisi",
+      "rationale": "Biri mentorun işlevine, diğeri mentorluk süreçlerinin değerlendirilmesine odaklanıyor."
+    },
+    {
+      "source": "staj",
+      "type": "related",
+      "target": "staj değerlendirmesi",
+      "rationale": "Bağlamda değerlendirme, staj yapan öğrenciler açısından stajla ilişkilidir."
+    },
+    {
+      "source": "staj",
+      "type": "related",
+      "target": "staj programı değerlendirmesi",
+      "rationale": "Bağlamda staj programının değerlendirilmesi doğrudan staj uygulamasıyla bağlantılıdır."
+    },
+    {
+      "source": "çevrim içi staj",
+      "type": "related",
+      "target": "staj programı değerlendirmesi",
+      "rationale": "\"Çevrim İçi Staj Programının Değerlendirilmesi\" ifadesi doğrudan birlikte kullanım gösteriyor."
+    },
+    {
+      "source": "çevrim içi staj",
+      "type": "related",
+      "target": "staj değerlendirmesi",
+      "rationale": "Çevrim içi stajın öğrenciler üzerindeki etkileri değerlendirme bağlamıyla ilişkilidir."
+    },
+    {
+      "source": "staj değerlendirmesi",
+      "type": "related",
+      "target": "staj programı değerlendirmesi",
+      "rationale": "Her ikisi de stajın değerlendirilmesine odaklanır; biri program düzeyini vurgular."
+    },
+    {
+      "source": "veri madenciliği",
+      "type": "broader",
+      "target": "metin madenciliği",
+      "rationale": "Bağlamda birlikte anılıyor; metin madenciliği veri madenciliğinin özel bir uygulamasıdır."
+    },
+    {
+      "source": "çocuk hizmetleri",
+      "type": "broader",
+      "target": "çocuk kullanıcı hizmetleri",
+      "rationale": "Bağlamda çocuklara yönelik hizmetlerin özel bir kullanıcı grubuna uygulanmış biçimi."
+    },
+    {
+      "source": "çocuk bölümleri",
+      "type": "related",
+      "target": "çocuk hizmetleri",
+      "rationale": "Bağlamda çocuk bölümleri, çocuklara yönelik hizmetlerle birlikte kütüphane bağlamında ele alınıyor."
+    },
+    {
+      "source": "çocuk kullanıcı hizmetleri",
+      "type": "related",
+      "target": "özel gereksinimli çocuklar",
+      "rationale": "Bağlamda özel gereksinimli çocuklar için kütüphane hizmetleri vurgulanıyor."
+    },
+    {
+      "source": "otizm spektrum bozukluğu",
+      "type": "related",
+      "target": "özel gereksinimli çocuklar",
+      "rationale": "Bağlamda otizm spektrum bozukluğu olan çocuklar, özel gereksinim bağlamıyla ilişkilidir."
+    },
+    {
+      "source": "psikolojik ilk yardım",
+      "type": "related",
+      "target": "psikolojik travma",
+      "rationale": "İlk yardım, bağlamda psikolojik travmanın etkisinden çıkmayla ilişkilidir."
+    },
+    {
+      "source": "savaş arşivleri",
+      "type": "related",
+      "target": "savaşı arşivleme",
+      "rationale": "Her ikisi bağlamda savaşın arşivlenmesi temasında birleşir."
+    },
+    {
+      "source": "savaş arşivleri",
+      "type": "related",
+      "target": "savaş materyali",
+      "rationale": "Anahtar kelimeler ve bağlam, savaş materyalinin arşiv bağlamında ele alındığını gösterir."
+    },
+    {
+      "source": "savaş psikolojisi",
+      "type": "related",
+      "target": "savaş materyali",
+      "rationale": "Bağlamlar savaş deneyimini ve savaşa ilişkin unsurları birlikte çağrıştırır."
+    },
+    {
+      "source": "sosyal medya",
+      "type": "related",
+      "target": "sosyal medya analitiği",
+      "rationale": "Analitik, Facebook içeriklerinin okunma oranı faktörlerini sosyal medya bağlamında inceler."
+    },
+    {
+      "source": "sosyal medya arşivleme",
+      "type": "related",
+      "target": "sosyal medya erişimi",
+      "rationale": "Bağlamda arşivleme sürecinde 'erişim' açıkça bir birlikte anılan işlemdir."
+    },
+    {
+      "source": "sosyal medya arşivleme",
+      "type": "related",
+      "target": "sosyal medya koruma",
+      "rationale": "Koruma, sosyal medyanın arşivlenmesinde karşılaşılan sorunlar bağlamında geçer."
+    },
+    {
+      "source": "sosyal medya arşivleme",
+      "type": "related",
+      "target": "sosyal medyayı arşivleme sorunları",
+      "rationale": "Anahtar kelimelerde sosyal medya arşivleme ve arşivleme sorunları birlikte verilir."
+    },
+    {
+      "source": "sosyal medya erişimi",
+      "type": "related",
+      "target": "sosyal medya koruma",
+      "rationale": "Bağlamda 'koruma, erişim' sosyal medya arşivleme işlemleri arasında birlikte sıralanır."
+    },
+    {
+      "source": "sosyal medya koruma",
+      "type": "related",
+      "target": "sosyal medyayı arşivleme sorunları",
+      "rationale": "Sorunlar ifadesi, sosyal medyanın arşivlenmesinde koruma boyutuyla ilişkilidir."
+    },
+    {
+      "source": "yapay zekâ",
+      "type": "broader",
+      "target": "yapay zekâ okuryazarlığı",
+      "rationale": "Hierarchy prior from topic extraction stage (similarity=0.881, confidence=high) | LLM doğrulaması: broader — Yapay zekâ okuryazarlığı, yapay zekâya ilişkin özel bir okuryazarlık alt alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "özel üniversite kütüphaneleri",
+      "rationale": "Hierarchy prior from topic extraction stage (similarity=0.779, confidence=high) | LLM doğrulaması: broader — Özel üniversite kütüphaneleri, kütüphanelerin belirli bir türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "dünya kütüphaneleri",
+      "rationale": "Hierarchy prior from topic extraction stage (similarity=0.796, confidence=high) | LLM doğrulaması: broader — Dünya kütüphaneleri, kütüphaneler kavramının coğrafi/toplamsal alt kümesidir.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "okuma kültürü",
+      "type": "broader",
+      "target": "kitap okuma kültürü",
+      "rationale": "Hierarchy prior from topic extraction stage (similarity=0.893, confidence=high) | LLM doğrulaması: broader — Kitap okuma kültürü, okuma kültürünün daha dar ve özel bir biçimidir.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "halk sağlığı kütüphaneciliği",
+      "rationale": "Hierarchy prior from topic extraction stage (similarity=0.772, confidence=high) | LLM doğrulaması: broader — Halk sağlığı kütüphaneciliği, kütüphaneciliğin uzmanlaşmış bir alt alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "belge yönetimi",
+      "type": "broader",
+      "target": "elektronik belge yönetim sistemi",
+      "rationale": "Hierarchy prior from topic extraction stage (similarity=0.822, confidence=high) | LLM doğrulaması: broader — Elektronik belge yönetim sistemi, belge yönetiminin özel bir uygulama ve alt alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "kütüphane bilgi hizmetleri",
+      "rationale": "Hierarchy prior from topic extraction stage (similarity=0.807, confidence=high) | LLM doğrulaması: broader — Kütüphane bilgi hizmetleri, kütüphanecilik alanı içinde yer alan daha dar bir uzmanlık alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik etkinlikleri",
+      "type": "broader",
+      "target": "kütüphane haftası",
+      "rationale": "Hierarchy prior from topic extraction stage (similarity=0.779, confidence=high) | LLM doğrulaması: broader — Kütüphane Haftası, kütüphanecilik etkinlikleri içinde yer alan belirli bir etkinliktir.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "modern kütüphanecilik",
+      "rationale": "Hierarchy prior from topic extraction stage (similarity=0.721, confidence=high) | LLM doğrulaması: broader — Modern kütüphanecilik, kütüphaneciliğin tarihsel/yaklaşımsal daha dar bir biçimidir.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "türk kütüphaneciliği",
+      "rationale": "Hierarchy prior from topic extraction stage (similarity=0.771, confidence=high) | LLM doğrulaması: broader — Türk kütüphaneciliği, kütüphaneciliğin ülkesel olarak sınırlandırılmış alt alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "halkevi kütüphaneleri",
+      "rationale": "Hierarchy prior from topic extraction stage (similarity=0.747, confidence=high) | LLM doğrulaması: broader — Halkevi kütüphaneleri, kütüphanelerin belirli bir kurumsal/tarihsel türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "halk kütüphaneleri",
+      "rationale": "Hierarchy prior from topic extraction stage (similarity=0.806, confidence=high) | LLM doğrulaması: broader — Halk kütüphaneleri, kütüphanelerin belirli bir türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "türk kütüphanecilik tarihi",
+      "rationale": "Hierarchy prior from topic extraction stage (similarity=0.760, confidence=high) | LLM doğrulaması: broader — Türk kütüphanecilik tarihi, kütüphanecilik alanının daha dar bir alt konusudur.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "kütüphanecilik eğitimi",
+      "rationale": "Hierarchy prior from topic extraction stage (similarity=0.789, confidence=high) | LLM doğrulaması: broader — Kütüphanecilik eğitimi, kütüphanecilik alanının özel bir alt alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "kütüphanecilik aktivizmi",
+      "rationale": "Hierarchy prior from topic extraction stage (similarity=0.743, confidence=high) | LLM doğrulaması: broader — Kütüphanecilik aktivizmi, kütüphanecilik içinde özel bir yaklaşım/alt konudur.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik hizmetleri",
+      "type": "broader",
+      "target": "halk kütüphanesi hizmetleri",
+      "rationale": "Hierarchy prior from topic extraction stage (similarity=0.862, confidence=high) | LLM doğrulaması: broader — Halk kütüphanesi hizmetleri, kütüphanecilik hizmetlerinin belirli bir kütüphane türüne özgü alt türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "geleneksel kütüphanecilik",
+      "rationale": "Hierarchy prior from topic extraction stage (similarity=0.806, confidence=high) | LLM doğrulaması: broader — Geleneksel kütüphanecilik, kütüphaneciliğin belirli yaklaşımını ifade eden daha dar kavramdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "kütüphanecilik mesleği",
+      "rationale": "Hierarchy prior from topic extraction stage (similarity=0.912, confidence=high) | LLM doğrulaması: broader — Kütüphanecilik mesleği, kütüphanecilik alanının mesleki boyutunu ifade eden daha dar kavramdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "bilgi ve belge yönetimi",
+      "type": "broader",
+      "target": "kütüphanecilik",
+      "rationale": "Kütüphanecilik, bilgi ve belge yönetiminin temel alt alanıdır."
+    },
+    {
+      "source": "bilgi ve belge yönetimi",
+      "type": "broader",
+      "target": "arşivcilik",
+      "rationale": "Arşivcilik, bilgi ve belge yönetimi içinde yer alan alt disiplindir."
+    },
+    {
+      "source": "bilgi ve belge yönetimi",
+      "type": "broader",
+      "target": "belge yönetimi",
+      "rationale": "Belge yönetimi, bilgi ve belge yönetiminin uzmanlaşmış alt alanıdır."
+    },
+    {
+      "source": "bilgi ve belge yönetimi",
+      "type": "broader",
+      "target": "bilgi organizasyonu",
+      "rationale": "Bilgi organizasyonu, alanın çekirdek işlevsel alt alanıdır."
+    },
+    {
+      "source": "bilgi ve belge yönetimi",
+      "type": "broader",
+      "target": "bilgi erişimi",
+      "rationale": "Bilgi erişimi, bilgi ve belge yönetiminin temel alt alanıdır."
+    },
+    {
+      "source": "bilgi ve belge yönetimi",
+      "type": "broader",
+      "target": "bilgi hizmetleri",
+      "rationale": "Bilgi hizmetleri, bilgi ve belge yönetimi kapsamındaki hizmet alanıdır."
+    },
+    {
+      "source": "bilgi ve belge yönetimi",
+      "type": "broader",
+      "target": "kullanıcı çalışmaları",
+      "rationale": "Kullanıcı çalışmaları, alanın kullanıcı odaklı alt çalışma alanıdır."
+    },
+    {
+      "source": "bilgi ve belge yönetimi",
+      "type": "broader",
+      "target": "koleksiyon yönetimi",
+      "rationale": "Koleksiyon yönetimi, alanın temel uygulama alt alanıdır."
+    },
+    {
+      "source": "bilgi ve belge yönetimi",
+      "type": "broader",
+      "target": "kütüphanecilik ve bilgi bilim",
+      "rationale": "Kapsamca bilgi ve belge yönetimi altında yer alan üst alan adlandırmasıdır."
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "çocuk kütüphaneciliği",
+      "rationale": "Çocuk kütüphaneciliği, kütüphaneciliğin uzmanlaşmış alt alanıdır."
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "kütüphane yönetimi",
+      "rationale": "Kütüphane yönetimi, kütüphanecilik içinde yönetsel alt alandır."
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "kütüphane hizmetleri",
+      "rationale": "Kütüphane hizmetleri, kütüphaneciliğin hizmet odaklı alt alanıdır."
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "kütüphane tarihi",
+      "rationale": "Kütüphane tarihi, kütüphanecilik alanının tarihsel alt çalışma alanıdır."
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "dijital kütüphaneler",
+      "rationale": "Dijital kütüphaneler, kütüphanelerin bir türüdür."
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "bilgi merkezleri",
+      "rationale": "Bilgi merkezleri, kütüphanelerle aynı üst kurumsal kümede yer alır."
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "kütüphane türleri",
+      "rationale": "Kütüphane türleri, kütüphanelerin sınıflandırılmış alt kümesidir."
+    },
+    {
+      "source": "bilgi organizasyonu",
+      "type": "broader",
+      "target": "kataloglama",
+      "rationale": "Kataloglama, bilgi organizasyonunun klasik alt alanıdır."
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "kütüphane binaları",
+      "rationale": "Kütüphane binaları, kütüphanelerin fiziksel kurumsal bileşenidir."
+    },
+    {
+      "source": "yönetim",
+      "type": "broader",
+      "target": "kütüphane yönetimi",
+      "rationale": "Kütüphane yönetimi, yönetimin kurumsal uygulama alt alanıdır."
+    },
+    {
+      "source": "bilgi teknolojileri",
+      "type": "broader",
+      "target": "yapay zekâ",
+      "rationale": "Yapay zekâ, bilgi teknolojileri içinde yer alan uzmanlaşmış alandır."
+    },
+    {
+      "source": "çocuk edebiyatı",
+      "type": "broader",
+      "target": "çocuk kitapları",
+      "rationale": "Çocuk kitapları, çocuk edebiyatının bir alt türüdür."
+    },
+    {
+      "source": "okuma kültürü",
+      "type": "broader",
+      "target": "okuma eğitimi",
+      "rationale": "Okuma eğitimi, okuma kültürünü geliştiren özel alt alandır."
+    },
+    {
+      "source": "kitap tarihi",
+      "type": "broader",
+      "target": "kütüphane tarihi",
+      "rationale": "Kütüphane tarihi, kitap tarihinin kurumsal tarih alt alanıdır."
+    },
+    {
+      "source": "arşivcilik",
+      "type": "related",
+      "target": "belge yönetimi",
+      "rationale": "Her ikisi kayıtların yaşam döngüsüyle yakından ilişkilidir."
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "related",
+      "target": "arşivcilik",
+      "rationale": "İki kardeş bilgi kurumu disiplini olarak yakın ilişkilidir."
+    },
+    {
+      "source": "bilgi organizasyonu",
+      "type": "related",
+      "target": "bilgi erişimi",
+      "rationale": "Düzenleme ve erişim işlevleri birbirini tamamlar."
+    },
+    {
+      "source": "kullanıcı çalışmaları",
+      "type": "related",
+      "target": "bilgi okuryazarlığı",
+      "rationale": "Kullanıcı gereksinimleri, okuryazarlık tasarımını doğrudan etkiler."
+    },
+    {
+      "source": "kullanıcı çalışmaları",
+      "type": "related",
+      "target": "bilgi erişimi",
+      "rationale": "Erişim davranışını anlamada kullanıcı çalışmaları belirleyicidir."
+    },
+    {
+      "source": "kütüphane hizmetleri",
+      "type": "related",
+      "target": "bilgi hizmetleri",
+      "rationale": "Kütüphane hizmetleri, bilgi hizmetleriyle yakın işlevsel bağ taşır."
+    },
+    {
+      "source": "kütüphane yönetimi",
+      "type": "related",
+      "target": "kurumsal değerlendirme",
+      "rationale": "Kurumsal değerlendirme, yönetim süreçleriyle yakından ilişkilidir."
+    },
+    {
+      "source": "kütüphane binaları",
+      "type": "related",
+      "target": "mekân tasarımı",
+      "rationale": "Kütüphane binaları, mekân tasarımı ilkeleriyle şekillenir."
+    },
+    {
+      "source": "dijital kütüphaneler",
+      "type": "related",
+      "target": "bilgi teknolojileri",
+      "rationale": "Dijital kütüphaneler, bilgi teknolojilerine güçlü biçimde dayanır."
+    },
+    {
+      "source": "dijital kütüphaneler",
+      "type": "related",
+      "target": "bilgi erişimi",
+      "rationale": "Dijital kütüphaneler erişim altyapılarıyla doğrudan ilişkilidir."
+    },
+    {
+      "source": "bibliyometri",
+      "type": "related",
+      "target": "bilimsel iletişim",
+      "rationale": "Bibliyometri, bilimsel iletişim örüntülerini analiz eder."
+    },
+    {
+      "source": "bibliyometri",
+      "type": "related",
+      "target": "akademik yayıncılık",
+      "rationale": "Bibliyometrik analizler yayıncılık çıktıları üzerinde yoğunlaşır."
+    },
+    {
+      "source": "bilimsel iletişim",
+      "type": "related",
+      "target": "akademik yayıncılık",
+      "rationale": "Akademik yayıncılık, bilimsel iletişimin temel kanallarındandır."
+    },
+    {
+      "source": "süreli yayınlar",
+      "type": "related",
+      "target": "akademik yayıncılık",
+      "rationale": "Süreli yayınlar, akademik yayıncılığın başlıca araçlarındandır."
+    },
+    {
+      "source": "koleksiyon yönetimi",
+      "type": "related",
+      "target": "bilgi kaynakları",
+      "rationale": "Koleksiyon yönetimi, bilgi kaynaklarının seçimi ve geliştirilmesiyle ilgilidir."
+    },
+    {
+      "source": "koleksiyon yönetimi",
+      "type": "related",
+      "target": "süreli yayınlar",
+      "rationale": "Süreli yayınlar, koleksiyon yönetiminin önemli bir bileşenidir."
+    },
+    {
+      "source": "çocuk kütüphaneciliği",
+      "type": "related",
+      "target": "çocuk edebiyatı",
+      "rationale": "Çocuk kütüphaneciliği, çocuk edebiyatı koleksiyonlarıyla yakından ilişkilidir."
+    },
+    {
+      "source": "çocuk kütüphaneciliği",
+      "type": "related",
+      "target": "çocuk yayınları",
+      "rationale": "Çocuklara yönelik yayınlar bu uzmanlık alanının temel unsurudur."
+    },
+    {
+      "source": "çocuk kütüphaneciliği",
+      "type": "related",
+      "target": "okuma kültürü",
+      "rationale": "Çocuk kütüphaneciliği, erken okuma kültürünü destekler."
+    },
+    {
+      "source": "çocuk kütüphaneciliği",
+      "type": "related",
+      "target": "okuma eğitimi",
+      "rationale": "Çocuk kütüphaneciliği, okuma eğitimi uygulamalarıyla ilişkilidir."
+    },
+    {
+      "source": "okul kütüphaneciliği",
+      "type": "related",
+      "target": "okuma eğitimi",
+      "rationale": "Okul kütüphaneciliği, okuma eğitimi süreçlerini destekler."
+    },
+    {
+      "source": "okul kütüphaneciliği",
+      "type": "related",
+      "target": "eğitim teknolojileri",
+      "rationale": "Okul kütüphaneleri eğitim teknolojileriyle bütünleşik çalışır."
+    },
+    {
+      "source": "bilgi okuryazarlığı",
+      "type": "related",
+      "target": "eğitim teknolojileri",
+      "rationale": "Bilgi okuryazarlığı öğretimi eğitim teknolojileriyle desteklenir."
+    },
+    {
+      "source": "bilgi okuryazarlığı",
+      "type": "related",
+      "target": "mesleki eğitim",
+      "rationale": "Mesleki eğitim bağlamında bilgi okuryazarlığı önemli bir bileşendir."
+    },
+    {
+      "source": "sağlık bilişimi",
+      "type": "related",
+      "target": "bilgi yönetimi",
+      "rationale": "Sağlık bilişimi, bilgi yönetimi yaklaşımlarını yoğun kullanır."
+    },
+    {
+      "source": "sağlık bilişimi",
+      "type": "related",
+      "target": "bilgi teknolojileri",
+      "rationale": "Sağlık bilişimi, bilgi teknolojileri temelli bir uygulama alanıdır."
+    },
+    {
+      "source": "hukuk bilgisi",
+      "type": "related",
+      "target": "bilgi erişimi",
+      "rationale": "Hukuk bilgisinde erişim ve kaynak kullanımı merkezi önemdedir."
+    },
+    {
+      "source": "sürdürülebilirlik",
+      "type": "related",
+      "target": "kütüphane yönetimi",
+      "rationale": "Sürdürülebilirlik, kütüphane yönetiminde stratejik bir boyuttur."
+    },
+    {
+      "source": "kütüphane türleri",
+      "type": "broader",
+      "target": "araştırma kütüphaneleri",
+      "rationale": "Upper-concept similarity link (cosine=0.800, upper N=2) | LLM doğrulaması: broader — Araştırma kütüphaneleri, kütüphane türleri kapsamındaki belirli bir kütüphane türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "bilgi erişimi",
+      "type": "broader",
+      "target": "arşiv materyaline erişim",
+      "rationale": "Upper-concept similarity link (cosine=0.615, upper N=17) | LLM doğrulaması: broader — Arşiv materyaline erişim, bilgi erişiminin arşiv bağlamındaki özel türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "halk kütüphaneleri",
+      "type": "broader",
+      "target": "belediye kütüphaneleri",
+      "rationale": "Upper-concept similarity link (cosine=0.781, upper N=3) | LLM doğrulaması: broader — Belediye kütüphaneleri, halk kütüphanelerinin bir kurumsal türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "bilgi yönetimi",
+      "type": "broader",
+      "target": "bilgi güvenliği yönetimi",
+      "rationale": "Upper-concept similarity link (cosine=0.884, upper N=8) | LLM doğrulaması: broader — Bilgi güvenliği yönetimi, bilgi yönetiminin daha özel bir yönetim alt alanı olarak görülebilir.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "bilgi okuryazarlığı",
+      "type": "broader",
+      "target": "bilgi okuryazarlığı programları",
+      "rationale": "Upper-concept similarity link (cosine=0.760, upper N=29) | LLM doğrulaması: broader — Bilgi okuryazarlığı programları, bilgi okuryazarlığının öğretimine yönelik daha dar uygulama alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "bilgi teknolojileri",
+      "type": "broader",
+      "target": "bilgi ve iletişim teknolojileri",
+      "rationale": "Upper-concept similarity link (cosine=0.869, upper N=7) | LLM doğrulaması: broader — Bilgi ve iletişim teknolojileri, bilgi teknolojilerinin iletişim boyutunu içeren daha dar bir alt kümedir.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "bilgi yönetimi",
+      "type": "broader",
+      "target": "bilgi yönetim sistemleri",
+      "rationale": "Upper-concept similarity link (cosine=0.892, upper N=8) | LLM doğrulaması: broader — Bilgi yönetim sistemleri, bilgi yönetimi kapsamında kullanılan daha dar sistemler alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "bilgi kaynakları",
+      "type": "broader",
+      "target": "bilgibilim makaleleri",
+      "rationale": "Upper-concept similarity link (cosine=0.600, upper N=2) | LLM doğrulaması: broader — Bilgibilim makaleleri, kütüphane ve akademik bağlamda bir bilgi kaynağı türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "bilgi yönetimi",
+      "type": "broader",
+      "target": "büyük veri yönetimi",
+      "rationale": "Upper-concept similarity link (cosine=0.671, upper N=8) | LLM doğrulaması: broader — Büyük veri yönetimi, bilgi yönetiminin özel bir uygulama/alt alanı olarak değerlendirilebilir.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "cumhuriyet dönemi kütüphaneleri",
+      "rationale": "Upper-concept similarity link (cosine=0.608, upper N=23) | LLM doğrulaması: broader — Cumhuriyet dönemi kütüphaneleri, kütüphanelerin tarihsel bir alt kümesidir.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "eğitim teknolojileri",
+      "type": "broader",
+      "target": "dijital eğitim",
+      "rationale": "Upper-concept similarity link (cosine=0.685, upper N=2) | LLM doğrulaması: broader — Dijital eğitim, eğitim teknolojilerinin uygulama alanlarından biridir.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "bilgi ve belge yönetimi",
+      "type": "broader",
+      "target": "elektronik belge yönetimi",
+      "rationale": "Upper-concept similarity link (cosine=0.832, upper N=10) | LLM doğrulaması: broader — Elektronik belge yönetimi, bilgi ve belge yönetimi alanının daha dar bir alt alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "okuma eğitimi",
+      "type": "broader",
+      "target": "etkileşimli kitap okuma",
+      "rationale": "Upper-concept similarity link (cosine=0.663, upper N=3) | LLM doğrulaması: broader — Etkileşimli kitap okuma, okuma eğitimi içinde kullanılan özel bir yöntem/uygulamadır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "eğitim teknolojileri",
+      "type": "broader",
+      "target": "eğitimde dijitalleşme",
+      "rationale": "Upper-concept similarity link (cosine=0.693, upper N=2) | LLM doğrulaması: broader — Eğitimde dijitalleşme, eğitim teknolojilerinin uygulanmasına ilişkin daha dar bir olgudur.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik ve bilgi bilim",
+      "type": "broader",
+      "target": "geleneksel kütüphanecilik",
+      "rationale": "Upper-concept similarity link (cosine=0.764, upper N=2) | LLM doğrulaması: broader — Geleneksel kütüphanecilik, kütüphanecilik ve bilgi bilimi alanı içinde bir yaklaşım/alt konudur.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "arşivcilik",
+      "type": "broader",
+      "target": "güncel arşiv konuları",
+      "rationale": "Upper-concept similarity link (cosine=0.650, upper N=33) | LLM doğrulaması: broader — Güncel arşiv konuları, arşivcilik alanı içindeki güncel alt başlıklardır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "bilgi okuryazarlığı",
+      "type": "broader",
+      "target": "haber okuryazarlığı",
+      "rationale": "Upper-concept similarity link (cosine=0.732, upper N=29) | LLM doğrulaması: broader — Haber okuryazarlığı, bilgi okuryazarlığının belirli bir bağlama uygulanmış alt türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphane hizmetleri",
+      "type": "broader",
+      "target": "halk kütüphanesi hizmetleri",
+      "rationale": "Upper-concept similarity link (cosine=0.863, upper N=16) | LLM doğrulaması: broader — Halk kütüphanesi hizmetleri, kütüphane hizmetlerinin belirli bir kurum türüne özgü alt kümesidir.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik ve bilgi bilim",
+      "type": "broader",
+      "target": "halk sağlığı kütüphaneciliği",
+      "rationale": "Upper-concept similarity link (cosine=0.719, upper N=2) | LLM doğrulaması: broader — Halk sağlığı kütüphaneciliği, kütüphanecilik ve bilgi biliminin uzmanlık alt alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "il halk kütüphaneleri",
+      "rationale": "Upper-concept similarity link (cosine=0.712, upper N=23) | LLM doğrulaması: broader — İl halk kütüphaneleri, kütüphanelerin bir türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphane hizmetleri",
+      "type": "broader",
+      "target": "klinik kütüphane hizmetleri",
+      "rationale": "Upper-concept similarity link (cosine=0.798, upper N=16) | LLM doğrulaması: broader — Klinik kütüphane hizmetleri, kütüphane hizmetlerinin özel bir türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "koleksiyon yönetimi",
+      "type": "broader",
+      "target": "kullanıcı odaklı koleksiyon geliştirme",
+      "rationale": "Upper-concept similarity link (cosine=0.637, upper N=29) | LLM doğrulaması: broader — Kullanıcı odaklı koleksiyon geliştirme, koleksiyon yönetiminin özel bir yaklaşımıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kurumsal değerlendirme",
+      "type": "broader",
+      "target": "kurumsal eğitim değerlendirmesi",
+      "rationale": "Upper-concept similarity link (cosine=0.838, upper N=2) | LLM doğrulaması: broader — Kurumsal eğitim değerlendirmesi, kurumsal değerlendirmenin daha özel bir türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "bilgi yönetimi",
+      "type": "broader",
+      "target": "kültür verisi yönetimi",
+      "rationale": "Upper-concept similarity link (cosine=0.612, upper N=8) | LLM doğrulaması: broader — Kültür verisi yönetimi, bilgi yönetiminin belirli bir uygulama/alan alt türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphane hizmetleri",
+      "type": "broader",
+      "target": "kütüphane bilgi hizmetleri",
+      "rationale": "Upper-concept similarity link (cosine=0.939, upper N=16) | LLM doğrulaması: broader — Kütüphane bilgi hizmetleri, kütüphane hizmetlerinin daha özel bir alt kümesidir.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik ve bilgi bilim",
+      "type": "broader",
+      "target": "kütüphane bilişimi",
+      "rationale": "Upper-concept similarity link (cosine=0.758, upper N=2) | LLM doğrulaması: broader — Kütüphane bilişimi, kütüphanecilik ve bilgi biliminin uzmanlaşmış alt alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "kütüphane kafeler",
+      "rationale": "Upper-concept similarity link (cosine=0.791, upper N=23) | LLM doğrulaması: broader — Kütüphane kafeler, kütüphanelerin bir türü/biçimi olarak kullanılmıştır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "kütüphaneci eğitimi",
+      "rationale": "Upper-concept similarity link (cosine=0.678, upper N=48) | LLM doğrulaması: broader — Kütüphaneci eğitimi, kütüphanecilik alanının uzmanlık ve eğitim alt alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "kütüphanecilik etiği",
+      "rationale": "Upper-concept similarity link (cosine=0.816, upper N=48) | LLM doğrulaması: broader — Kütüphanecilik etiği, kütüphanecilik disiplininin etik alt alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik ve bilgi bilim",
+      "type": "broader",
+      "target": "kütüphanecilik eğitimi",
+      "rationale": "Upper-concept similarity link (cosine=0.703, upper N=2) | LLM doğrulaması: broader — Kütüphanecilik eğitimi, kütüphanecilik ve bilgi biliminin eğitim alt alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "kütüphanecilik hizmetleri",
+      "rationale": "Upper-concept similarity link (cosine=0.917, upper N=48) | LLM doğrulaması: broader — Kütüphanecilik hizmetleri, kütüphanecilik alanındaki uygulama ve hizmet alt alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik ve bilgi bilim",
+      "type": "broader",
+      "target": "modern kütüphanecilik",
+      "rationale": "Upper-concept similarity link (cosine=0.698, upper N=2) | LLM doğrulaması: broader — Modern kütüphanecilik, kütüphanecilik ve bilgi bilimi alanı içinde daha dar bir yaklaşımdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "bilgi teknolojileri",
+      "type": "broader",
+      "target": "nesnelerin interneti",
+      "rationale": "Upper-concept similarity link (cosine=0.660, upper N=7) | LLM doğrulaması: broader — Nesnelerin interneti, bilgi teknolojileri içinde yer alan daha dar bir teknoloji alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphane yönetimi",
+      "type": "broader",
+      "target": "okul kütüphane yönetimi",
+      "rationale": "Upper-concept similarity link (cosine=0.791, upper N=19) | LLM doğrulaması: broader — Okul kütüphane yönetimi, kütüphane yönetiminin belirli kütüphane türüne uygulanmış alt alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "okul kütüphaneciliği",
+      "type": "broader",
+      "target": "ortaokul kütüphaneleri",
+      "rationale": "Upper-concept similarity link (cosine=0.694, upper N=2) | LLM doğrulaması: broader — Ortaokul kütüphaneleri, okul kütüphanelerinin belirli bir türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "osmanlı kütüphaneciliği",
+      "rationale": "Upper-concept similarity link (cosine=0.660, upper N=48) | LLM doğrulaması: broader — Osmanlı kütüphaneciliği, kütüphaneciliğin tarihsel ve coğrafi olarak özelleşmiş alt alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "çocuk yayınları",
+      "type": "broader",
+      "target": "resimli çocuk kitapları",
+      "rationale": "Upper-concept similarity link (cosine=0.762, upper N=2) | LLM doğrulaması: broader — Resimli çocuk kitapları, çocuk yayınlarının belirli bir yayın türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "sürdürülebilirlik",
+      "type": "broader",
+      "target": "sürdürülebilir kalkınma amaçları",
+      "rationale": "Upper-concept similarity link (cosine=0.662, upper N=2) | LLM doğrulaması: broader — Sürdürülebilir kalkınma amaçları, sürdürülebilirlik kavramının hedeflere dönüştürülmüş özel çerçevesidir.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik",
+      "type": "broader",
+      "target": "sürdürülebilir kütüphanecilik",
+      "rationale": "Upper-concept similarity link (cosine=0.692, upper N=48) | LLM doğrulaması: broader — Sürdürülebilir kütüphanecilik, kütüphaneciliğin daha dar bir yaklaşım/alt alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "okuma kültürü",
+      "type": "broader",
+      "target": "sürdürülebilir okuma kültürü",
+      "rationale": "Upper-concept similarity link (cosine=0.733, upper N=5) | LLM doğrulaması: broader — Sürdürülebilir okuma kültürü, okuma kültürünün daha özel bir biçimidir.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "bilgi teknolojileri",
+      "type": "broader",
+      "target": "teknoloji tabanlı çözümler",
+      "rationale": "Upper-concept similarity link (cosine=0.769, upper N=7) | LLM doğrulaması: broader — Teknoloji tabanlı çözümler, bilgi teknolojilerinin uygulama odaklı daha dar kapsamıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphane tarihi",
+      "type": "broader",
+      "target": "türk kütüphanecilik tarihi",
+      "rationale": "Upper-concept similarity link (cosine=0.831, upper N=11) | LLM doğrulaması: broader — Türk kütüphanecilik tarihi, kütüphane tarihinin ulusal bağlamdaki daha dar alt alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik ve bilgi bilim",
+      "type": "broader",
+      "target": "türk kütüphaneciliği",
+      "rationale": "Upper-concept similarity link (cosine=0.672, upper N=2) | LLM doğrulaması: broader — Türk kütüphaneciliği, kütüphanecilik ve bilgi biliminin ülkesel/uygulamalı alt alanı olarak görülebilir.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kitap tarihi",
+      "type": "broader",
+      "target": "türklerde kitap",
+      "rationale": "Upper-concept similarity link (cosine=0.667, upper N=2) | LLM doğrulaması: broader — Türklerde kitap, kitap tarihinin belirli kültürel bağlamdaki daha dar konusudur.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "eğitim teknolojileri",
+      "type": "broader",
+      "target": "uzaktan eğitim teknolojileri",
+      "rationale": "Upper-concept similarity link (cosine=0.810, upper N=2) | LLM doğrulaması: broader — Uzaktan eğitim teknolojileri, eğitim teknolojilerinin belirli uygulama alanındaki alt türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "vakıf kütüphaneleri",
+      "rationale": "Upper-concept similarity link (cosine=0.698, upper N=23) | LLM doğrulaması: broader — Vakıf kütüphaneleri, kütüphanelerin belirli bir kurumsal/finansal türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "akademik kütüphaneler",
+      "type": "broader",
+      "target": "vakıf üniversite kütüphaneleri",
+      "rationale": "Upper-concept similarity link (cosine=0.781, upper N=2) | LLM doğrulaması: broader — Vakıf üniversite kütüphaneleri, akademik kütüphanelerin özel bir alt türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "bilgi okuryazarlığı",
+      "type": "broader",
+      "target": "veri okuryazarlığı",
+      "rationale": "Upper-concept similarity link (cosine=0.829, upper N=29) | LLM doğrulaması: broader — Veri okuryazarlığı, bilgi okuryazarlığının veriye odaklanan özel alt türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "bilgi okuryazarlığı",
+      "type": "broader",
+      "target": "veri okuryazarlığı becerileri",
+      "rationale": "Upper-concept similarity link (cosine=0.725, upper N=29) | LLM doğrulaması: broader — Veri okuryazarlığı becerileri, bilgi okuryazarlığının veri odaklı beceri alt kümesidir.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "bilgi kaynakları",
+      "type": "broader",
+      "target": "veri tabanları",
+      "rationale": "Upper-concept similarity link (cosine=0.640, upper N=2) | LLM doğrulaması: broader — Veri tabanları, bilgi kaynaklarının bir türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphaneler",
+      "type": "broader",
+      "target": "yeşil kütüphaneler",
+      "rationale": "Upper-concept similarity link (cosine=0.775, upper N=23) | LLM doğrulaması: broader — Yeşil kütüphaneler, kütüphanelerin sürdürülebilirlik odaklı özel bir türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "sürdürülebilirlik",
+      "type": "broader",
+      "target": "yükseköğretimde sürdürülebilirlik",
+      "rationale": "Upper-concept similarity link (cosine=0.670, upper N=2) | LLM doğrulaması: broader — Yükseköğretimde sürdürülebilirlik, sürdürülebilirliğin belirli bir uygulama alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "çocuk edebiyatı",
+      "type": "broader",
+      "target": "çeviri çocuk kitapları",
+      "rationale": "Upper-concept similarity link (cosine=0.673, upper N=2) | LLM doğrulaması: broader — Çeviri çocuk kitapları, çocuk edebiyatı kapsamındaki belirli bir çocuk kitabı alt grubudur.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "çocuk yayınları",
+      "type": "broader",
+      "target": "çocuk e kitapları",
+      "rationale": "Upper-concept similarity link (cosine=0.724, upper N=2) | LLM doğrulaması: broader — Çocuk e-kitapları, çocuk yayınlarının dijital biçimdeki özel bir alt türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "arşivcilik",
+      "type": "broader",
+      "target": "özel arşivler",
+      "rationale": "Upper-concept similarity link (cosine=0.767, upper N=33) | LLM doğrulaması: broader — Özel arşivler, arşivcilik alanı içinde ele alınan bir arşiv türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "akademik kütüphaneler",
+      "type": "broader",
+      "target": "özel üniversite kütüphaneleri",
+      "rationale": "Upper-concept similarity link (cosine=0.810, upper N=2) | LLM doğrulaması: broader — Özel üniversite kütüphaneleri, akademik kütüphanelerin bir türüdür.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "kütüphanecilik ve bilgi bilim",
+      "type": "broader",
+      "target": "üniversite kütüphaneciliği",
+      "rationale": "Upper-concept similarity link (cosine=0.789, upper N=2) | LLM doğrulaması: broader — Üniversite kütüphaneciliği, kütüphanecilik ve bilgi bilim alanının daha dar bir uzmanlık alanıdır.",
+      "dogrulama": "broader"
+    },
+    {
+      "source": "bilgi yönetimi",
+      "type": "broader",
+      "target": "üst veri yönetimi",
+      "rationale": "Upper-concept similarity link (cosine=0.747, upper N=8) | LLM doğrulaması: broader — Üst veri yönetimi, bilgi yönetiminin daha dar ve özel bir uygulama alanıdır.",
+      "dogrulama": "broader"
+    }
+  ],
+  "statistics": {
+    "total_relationships": 687,
+    "relationship_types": {
+      "related": 461,
+      "broader": 226
+    },
+    "most_connected_labels": {
+      "kütüphanecilik": 15,
+      "kütüphaneler": 15,
+      "yapay zekâ": 8,
+      "bilgi teknolojileri": 8,
+      "çocuk kitapları": 8,
+      "bakış açıları": 7,
+      "halk kütüphaneleri": 7,
+      "osmanlı kütüphaneciliği": 6,
+      "kütüphanecilik mesleği": 5,
+      "okul öncesi hizmetler": 5
+    },
+    "cluster_statistics": {
+      "total_clusters": 69,
+      "avg_cluster_size": 10.26086956521739,
+      "max_cluster_size": 34,
+      "min_cluster_size": 2
+    }
+  },
+  "metadata": {
+    "clustering_algorithm": "kmeans",
+    "total_labels": 709,
+    "total_clusters": 69,
+    "cross_cluster_pass": false,
+    "extraction_timestamp": "2026-10-24 20:39:02",
+    "upper_concept_count": 47,
+    "upper_concept_candidate_pool_size": 85,
+    "upper_concept_skipped_new_labels": 38,
+    "upper_concept_min_articles": 2,
+    "upper_concept_similarity_threshold": 0.7,
+    "hierarchy_layers": 2,
+    "upper_link_verification": true,
+    "upper_link_verification_counts": {
+      "aday": 462,
+      "karar.related": 309,
+      "karar.yok": 86,
+      "karar.broader": 65,
+      "karar.es_anlamli": 2,
+      "uygulanan.broader": 58
+    },
+    "upper_concept_timestamp": "2026-10-24 20:43:41"
+  },
+  "upper_concept_labels": [
+    "kullanıcı çalışmaları",
+    "bilgi organizasyonu",
+    "kütüphanecilik",
+    "arşivcilik",
+    "bilgi okuryazarlığı",
+    "koleksiyon yönetimi",
+    "kütüphaneler",
+    "bibliyometri",
+    "dijital kütüphaneler",
+    "kütüphane yönetimi",
+    "bilgi erişimi",
+    "kütüphane hizmetleri",
+    "hukuk bilgisi",
+    "kütüphane tarihi",
+    "bilgi ve belge yönetimi",
+    "bilgi hizmetleri",
+    "bilgi yönetimi",
+    "bilgi teknolojileri",
+    "belge yönetimi",
+    "bilimsel iletişim",
+    "sağlık bilişimi",
+    "okuma kültürü",
+    "çocuk kütüphaneciliği",
+    "akademik yayıncılık",
+    "bilgi merkezleri",
+    "mekân tasarımı",
+    "halk kütüphaneleri",
+    "kataloglama",
+    "kütüphane binaları",
+    "okuma eğitimi",
+    "süreli yayınlar",
+    "yapay zekâ",
+    "çocuk kitapları",
+    "üniversite kütüphaneleri",
+    "akademik kütüphaneler",
+    "bilgi kaynakları",
+    "eğitim teknolojileri",
+    "kitap tarihi",
+    "kurumsal değerlendirme",
+    "kütüphane türleri",
+    "kütüphanecilik ve bilgi bilim",
+    "mesleki eğitim",
+    "okul kütüphaneciliği",
+    "sürdürülebilirlik",
+    "yönetim",
+    "çocuk edebiyatı",
+    "çocuk yayınları"
+  ]
+}

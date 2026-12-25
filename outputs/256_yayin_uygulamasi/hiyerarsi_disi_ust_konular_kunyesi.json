@@ -1,0 +1,89 @@
+{
+  "step_name": "hiyerarsi_disi_ust_konular",
+  "timestamp": "2026-10-24T17:59:29.233402Z",
+  "provider": "openai",
+  "model": "gpt-5.4",
+  "temperature": 0.1,
+  "input_files": [
+    {
+      "path": "outputs/mayisv3/ontoloji_iliskileri.json",
+      "sha256": "d67ecfbeb7cfa5a5f01543b4ac588d240ce1f3c6545af0d9f5a84f09d18640d7",
+      "size_bytes": 189174
+    },
+    {
+      "path": "outputs/mayisv3/makale_konulari.json",
+      "sha256": "841eb0f771a227de6b2d26c50b706e8b4d50acf63e3e240199cebcda89d6c281",
+      "size_bytes": 2617454
+    }
+  ],
+  "output_files": [
+    {
+      "path": "outputs/mayisv3/turetilmis_iliskiler.json",
+      "sha256": "3bced5579f01717b3673b2119859e8cb23353a4f64c517719446fa4824fcc1b9",
+      "size_bytes": 118982
+    },
+    {
+      "path": "outputs/mayisv3/yeni_kavram_incelemesi.json",
+      "sha256": "4b7734635011bb4a7e8de02f7f568b236d6865e0417efd0d20c509debd0a13ea",
+      "size_bytes": 83415
+    }
+  ],
+  "counts": {
+    "input_relationships": 687,
+    "evidence_labels_loaded": 709,
+    "graph_nodes_with_evidence": 561,
+    "input_labels": 709,
+    "related_graph_nodes": 561,
+    "related_graph_edges": 442,
+    "subclusters": 188,
+    "derived_records": 223,
+    "review_records": 107,
+    "llm_called": 177,
+    "llm_errors": 0,
+    "invalid_upper_skipped": 0,
+    "derived.approved_new_concept": 152,
+    "derived.llm_existing_label": 65,
+    "derived.second_layer": 6,
+    "review.rejected_after_recheck": 107,
+    "recheck.called": 87,
+    "recheck.accepted_new": 66,
+    "recheck.rejected_initial": 107,
+    "recheck.accepted_existing": 12,
+    "recheck.reassigned_members": 3,
+    "iyilestirme.oksuz.graf_oksuz": 415,
+    "iyilestirme.oksuz.graf_ebeveynli": 128,
+    "iyilestirme.oksuz.graf_ust_kavram_kok": 18,
+    "iyilestirme.oksuz.graf_oksuz_kok": 37,
+    "iyilestirme.oksuz.kume_islendi": 177,
+    "iyilestirme.oksuz.oksuz_uye": 415,
+    "iyilestirme.oksuz.baglam_uye": 120,
+    "iyilestirme.oksuz.kume_atlandi_oksuz_yok": 11,
+    "iyilestirme.tekillestirme.embedding": 2,
+    "ikinci_katman.yeni_ust_kavram": 36,
+    "ikinci_katman.ebeveynsiz": 36,
+    "ikinci_katman.hedef_sayisi": 109,
+    "ikinci_katman.llm_cagrisi": 2,
+    "ikinci_katman.bos_birakildi": 19,
+    "ikinci_katman.baglandi": 6,
+    "ikinci_katman.gecersiz_hedef": 11
+  },
+  "script": "hiyerarsi_disi_ust_konular.py",
+  "ontology_namespace": "http://bilim.ontolojisi.org/turkce#",
+  "notes": "related-only grafı yoğunluk-aware alt-kümelere böler. Mevcut hiyerarşik ortak ata varsa LLM'siz bağlar (existing_parent); yoksa iki-aşamalı LLM çağrısı yapar (evidence ile). Tek temalı kümelerde öneriler doğrudan kabul edilir. Çok temalı kümelerde kümenin TÜM üyeleri, o küme için önerilen TÜM üst kavramlarla ikinci bir LLM çağrısında yeniden değerlendirilir; her üye IS-A testini geçen aday(lar)a atanır (kabul_kurali=kume_yeniden_degerlendirme), seçilmeyen ilk tur önerileri review'a yazılır (rejected_after_recheck). Çağrı başarısızsa ilk tur kuralı uygulanır. Manuel onay AKIŞI YOKTUR. Ekim 2026: ortak ata en özel ata olarak seçilir ve (mode=llm) yalnızca istemde aday olarak verilir; yeni üst kavramlar yazımsal/embedding eşlemesiyle tekilleştirilir; ebeveynsiz yeni üst kavramlar ikinci katman geçişiyle mevcut hiyerarşiye bağlanır (confidence=second_layer).",
+  "extra_config": {
+    "use_llm": true,
+    "multi_theme_recheck": true,
+    "use_evidence": true,
+    "evidence_max_chars": 220,
+    "density_split_threshold": 0.5,
+    "ancestor_depth": 4,
+    "hierarchy_refinement": {
+      "shared_ancestor_fix": true,
+      "existing_parent_mode": "llm",
+      "dedupe_new_uppers": true,
+      "new_upper_dedupe_threshold": 0.92,
+      "second_layer": true,
+      "step6_orphans_only": true
+    }
+  }
+}

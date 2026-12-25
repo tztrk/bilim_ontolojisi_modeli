@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "enabled": true,
+    "timestamp": "2026-10-24 20:59:30",
+    "rule_descriptions": {
+      "K6": "anlamsal eşanlamlı: hiyerarşi doğrulamasında LLM iki etiketin aynı kavramı adlandırdığına karar verdi"
+    }
+  },
+  "mapping": {
+    "bilgiye erişim": {
+      "preferred": "bilgi erişimi",
+      "rule": "K6",
+      "frequency": 1,
+      "gerekce": "İki ifade aynı kavramı adlandırır; yalnızca ekli/eksiz kullanım farkı vardır.",
+      "kaynak": "esanlamli_taramasi",
+      "grup": [
+        "bilgi erişimi",
+        "bilgiye erişim"
+      ]
+    },
+    "kütüphane enformasyon bilimi": {
+      "preferred": "kütüphanecilik ve bilgi bilim",
+      "rule": "K6",
+      "frequency": 1,
+      "gerekce": "Kütüphanecilik ve bilgi bilim ile kütüphane enformasyon bilimi aynı alanı adlandırır.",
+      "kaynak": "ust_konu_iliskilendirme",
+      "grup": [
+        "kütüphane enformasyon bilimi",
+        "kütüphanecilik ve bilgi bilim"
+      ]
+    },
+    "dijital insani bilimler": {
+      "preferred": "dijital beşerî bilimler",
+      "rule": "K6",
+      "frequency": 1,
+      "gerekce": "Dijital beşerî bilimler ve dijital insani bilimler aynı alanın Türkçe adlandırmalarıdır.",
+      "kaynak": "esanlamli_taramasi",
+      "grup": [
+        "dijital beşerî bilimler",
+        "dijital insani bilimler"
+      ]
+    },
+    "katılımcı elektronik sözlükler": {
+      "preferred": "dijital katılımcı sözlükler",
+      "rule": "K6",
+      "frequency": 1,
+      "gerekce": "Bağlamda iki ifade aynı tür çevrimiçi kullanıcı katkılı sözlükleri adlandırıyor.",
+      "kaynak": "esanlamli_taramasi",
+      "grup": [
+        "dijital katılımcı sözlükler",
+        "katılımcı elektronik sözlükler"
+      ]
+    }
+  }
+}

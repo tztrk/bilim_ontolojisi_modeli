@@ -1,0 +1,321 @@
+[
+  {
+    "makale_id": "669",
+    "alan": "ORCID",
+    "yazar_sayisi": 2,
+    "alan_sayisi": 1,
+    "ham_deger": "https://orcid.org/0000-0003-3818-3829"
+  },
+  {
+    "makale_id": "1317784",
+    "alan": "ORCID",
+    "yazar_sayisi": 4,
+    "alan_sayisi": 1,
+    "ham_deger": "0000-0003-0634-2549"
+  },
+  {
+    "makale_id": "1317784",
+    "alan": "kurum",
+    "yazar_sayisi": 4,
+    "alan_sayisi": 3,
+    "ham_deger": "HACETTEPE ÜNİVERSİTESİ; ANADOLU ÜNİVERSİTESİ; ANADOLU ÜNİVERSİTESİ"
+  },
+  {
+    "makale_id": "1355409",
+    "alan": "ORCID",
+    "yazar_sayisi": 2,
+    "alan_sayisi": 1,
+    "ham_deger": "0000-0003-3269-445X"
+  },
+  {
+    "makale_id": "1444338",
+    "alan": "ORCID",
+    "yazar_sayisi": 3,
+    "alan_sayisi": 2,
+    "ham_deger": "0000-0003-1923-4491; 0000-0002-6645-6815"
+  },
+  {
+    "makale_id": "1444752",
+    "alan": "ORCID",
+    "yazar_sayisi": 2,
+    "alan_sayisi": 1,
+    "ham_deger": "0000-0003-4040-3966"
+  },
+  {
+    "makale_id": "1317445",
+    "alan": "ORCID",
+    "yazar_sayisi": 2,
+    "alan_sayisi": 1,
+    "ham_deger": "0000-0001-7309-2637"
+  },
+  {
+    "makale_id": "1323453",
+    "alan": "ORCID",
+    "yazar_sayisi": 2,
+    "alan_sayisi": 1,
+    "ham_deger": "0000-0003-1994-5496"
+  },
+  {
+    "makale_id": "1356841",
+    "alan": "ORCID",
+    "yazar_sayisi": 2,
+    "alan_sayisi": 1,
+    "ham_deger": "0000-0002-1777-9829"
+  },
+  {
+    "makale_id": "1009254",
+    "alan": "ORCID",
+    "yazar_sayisi": 2,
+    "alan_sayisi": 1,
+    "ham_deger": "0000-0002-3466-1443"
+  },
+  {
+    "makale_id": "1087448",
+    "alan": "kurum",
+    "yazar_sayisi": 2,
+    "alan_sayisi": 1,
+    "ham_deger": "UŞAK ÜNİVERSİTESİ"
+  },
+  {
+    "makale_id": "1144164",
+    "alan": "ORCID",
+    "yazar_sayisi": 2,
+    "alan_sayisi": 1,
+    "ham_deger": "0000-0002-7040-230X"
+  },
+  {
+    "makale_id": "923450",
+    "alan": "kurum",
+    "yazar_sayisi": 3,
+    "alan_sayisi": 2,
+    "ham_deger": "Ankara Hacı Bayram Veli Üniversitesi İletişim Fakültesi; BARTIN ÜNİVERSİTESİ, BARTIN MESLEK YÜKSEKOKULU, PAZARLAMA VE REKLAMCILIK BÖLÜMÜ, HALKLA İLİŞKİLER VE TANITIM PR."
+  },
+  {
+    "makale_id": "794",
+    "ad": "Semanur Öztemiz",
+    "orcid": "0000-0003-1560-8062",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "790",
+    "ad": "Simge Kaya",
+    "orcid": "0009-0001-8289-0945",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "765",
+    "ad": "Burcu Aydemir Şenay",
+    "orcid": "0000-0003-0409-1571",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "768",
+    "ad": "Vedat Gültekin",
+    "orcid": "0000-0003-3118-9822",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "713",
+    "ad": "Semanur Öztemiz",
+    "orcid": "0000-0003-1560-8062",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "688",
+    "ad": "Semanur Öztemiz",
+    "orcid": "0000-0003-1560-8062",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "669",
+    "ad": "Vedat Gültekin",
+    "orcid": "0000-0003-3118-9822",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "669",
+    "ad": "Nevzat Özel",
+    "orcid": "0000-0003-3818-3829",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1919676",
+    "ad": "Ali Fuat Kartal",
+    "orcid": "0009-0009-4742-2239",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1443560",
+    "ad": "Aykut Kaya",
+    "orcid": "0000-0001-6477-5655",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1317784",
+    "ad": "Nilay Kaptan",
+    "orcid": "0000-0003-0634-2549",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1355440",
+    "ad": "Mehmet Ali Akkaya",
+    "orcid": "0000-0003-2496-7315",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1438825",
+    "ad": "Canan Ergün",
+    "orcid": "0000-0002-6687-3870",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1444752",
+    "ad": "Bülent Yılmaz",
+    "orcid": "0000-0003-4040-3966",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1232839",
+    "ad": "Özgür Polat",
+    "orcid": "0000-0003-3993-4815",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1284746",
+    "ad": "Sinan Sümbül",
+    "orcid": "0000-0002-7107-8927",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1317445",
+    "ad": "Meltem Dişli",
+    "orcid": "0000-0001-7309-2637",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1317445",
+    "ad": "Yaşar Tonta",
+    "orcid": "0000-0003-0285-1338",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1323453",
+    "ad": "Özlem Gökkurt Demirtel",
+    "orcid": "0000-0002-1858-0061",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1407642",
+    "ad": "Ali Fuat Kartal",
+    "orcid": "0009-0009-4742-2239",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1407649",
+    "ad": "Ali Fuat Kartal",
+    "orcid": "0009-0009-4742-2239",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1094098",
+    "ad": "Ali Fuat Kartal",
+    "orcid": "0009-0009-4742-2239",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1094105",
+    "ad": "Ali Fuat Kartal",
+    "orcid": "0009-0009-4742-2239",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1144164",
+    "ad": "Mithat Baver Zencir",
+    "orcid": "0000-0003-1975-2109",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1151203",
+    "ad": "Hasan Sacit Keseroğlu",
+    "orcid": "0000-0003-4172-6492",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1218015",
+    "ad": "Sinan Güneş",
+    "orcid": "0000-0002-5095-9098",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1226960",
+    "ad": "Tolga Çakmak",
+    "orcid": "0000-0002-7700-6609",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1038204",
+    "ad": "Mutlu Binark",
+    "orcid": "0000-0002-7458-5203",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "904725",
+    "ad": "Ali Fuat Kartal",
+    "orcid": "0009-0009-4742-2239",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "938580",
+    "ad": "Bülent Yılmaz",
+    "orcid": "0000-0003-4040-3966",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "959726",
+    "ad": "Güler Demir",
+    "orcid": "0000-0002-3934-1596",
+    "islem": "ad_eslesmesi"
+  },
+  {
+    "makale_id": "1317784",
+    "islem": "eleme_atlandi",
+    "neden": "sayi_tutmuyor"
+  },
+  {
+    "makale_id": "1355409",
+    "islem": "eleme_atlandi",
+    "neden": "sayi_tutmuyor"
+  },
+  {
+    "makale_id": "1444338",
+    "islem": "eleme_atlandi",
+    "neden": "sayi_tutmuyor"
+  },
+  {
+    "makale_id": "1444752",
+    "islem": "eleme_atlandi",
+    "neden": "sayi_tutmuyor"
+  },
+  {
+    "makale_id": "1323453",
+    "ad": "Zeynep Kalemci",
+    "orcid": "0000-0003-1994-5496",
+    "islem": "eleme"
+  },
+  {
+    "makale_id": "1356841",
+    "islem": "eleme_atlandi",
+    "neden": "sayi_tutmuyor"
+  },
+  {
+    "makale_id": "1009254",
+    "islem": "eleme_atlandi",
+    "neden": "sayi_tutmuyor"
+  },
+  {
+    "makale_id": "1144164",
+    "ad": "Talih Öztürk",
+    "orcid": "0000-0002-7040-230X",
+    "islem": "eleme"
+  }
+]

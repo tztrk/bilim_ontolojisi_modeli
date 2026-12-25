@@ -1,0 +1,461 @@
+@prefix ao: <http://bilim.ontolojisi.org/turkce#> .
+@prefix bibo: <http://purl.org/ontology/bibo/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vivo: <http://vivoweb.org/ontology/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://bilim.ontolojisi.org/turkce> a owl:Ontology ;
+    rdfs:label "Türkçe Bilimsel Yayın Ontolojisi"@tr ;
+    dcterms:creator "Ontoloji Geliştirme Ekibi" ;
+    dcterms:modified "2026-10-30"^^xsd:date ;
+    rdfs:comment "Türkçe akademik yayınlar için yayın merkezli ontoloji; BIBO/FaBiO/FOAF/VIVO/ORG/SKOS/DCTERMS/Schema.org ile hizalanmıştır."@tr ;
+    owl:versionInfo "2.2" .
+
+ao:ArastirmaMakalesi a owl:Class ;
+    rdfs:label "Araştırma Makalesi"@tr ;
+    rdfs:comment "Özgün araştırma sonuçlarını sunan akademik yayın."@tr ;
+    rdfs:subClassOf ao:Yayin,
+        fabio:ResearchPaper .
+
+ao:ArastirmaMerkezi a owl:Class ;
+    rdfs:label "Araştırma Merkezi"@tr ;
+    rdfs:comment "Akademik veya kamu kapsamlı araştırma merkezi (TÜBİTAK, ULAKBİM vb.)."@tr ;
+    rdfs:subClassOf ao:Kurum .
+
+ao:Bolum a owl:Class ;
+    rdfs:label "Bölüm"@tr ;
+    rdfs:comment "Fakülte içindeki akademik bölüm birimi."@tr ;
+    rdfs:subClassOf org:OrganizationalUnit .
+
+ao:DerlemeMakale a owl:Class ;
+    rdfs:label "Derleme Makale"@tr ;
+    rdfs:comment "Mevcut literatürü sistematik biçimde özetleyen yayın."@tr ;
+    rdfs:subClassOf ao:Yayin,
+        fabio:ReviewArticle .
+
+ao:Dernek a owl:Class ;
+    rdfs:label "Dernek"@tr ;
+    rdfs:comment "Meslek derneği veya sivil toplum kuruluşu (örn. Türk Kütüphaneciler Derneği)."@tr ;
+    rdfs:subClassOf ao:Kurum .
+
+ao:EditoreMektup a owl:Class ;
+    rdfs:label "Editöre Mektup"@tr ;
+    rdfs:comment "Editöre yazılmış kısa görüş veya değerlendirme yazısı."@tr ;
+    rdfs:subClassOf ao:Yayin,
+        fabio:Letter .
+
+ao:Editoryal a owl:Class ;
+    rdfs:label "Editoryal"@tr ;
+    rdfs:comment "Dergi editörü tarafından yazılan giriş veya yorum yazısı."@tr ;
+    rdfs:subClassOf ao:Yayin,
+        fabio:JournalEditorial .
+
+ao:Enstitu a owl:Class ;
+    rdfs:label "Enstitü"@tr ;
+    rdfs:comment "Üniversiteye bağlı lisansüstü enstitü birimi."@tr ;
+    rdfs:subClassOf org:OrganizationalUnit .
+
+ao:Fakulte a owl:Class ;
+    rdfs:label "Fakülte"@tr ;
+    rdfs:comment "Üniversiteye bağlı akademik fakülte birimi."@tr ;
+    rdfs:subClassOf org:OrganizationalUnit .
+
+ao:Hastane a owl:Class ;
+    rdfs:label "Hastane"@tr ;
+    rdfs:comment "Sağlık hizmeti sunan ve klinik araştırma yürütebilen hastane kurumu."@tr ;
+    rdfs:subClassOf ao:Kurum .
+
+ao:KamuKurumu a owl:Class ;
+    rdfs:label "Kamu Kurumu"@tr ;
+    rdfs:comment "Bakanlık, müdürlük, milli kütüphane gibi kamu yönetimi kurumu."@tr ;
+    rdfs:subClassOf ao:Kurum .
+
+ao:KitapIncelemesi a owl:Class ;
+    rdfs:label "Kitap İncelemesi"@tr ;
+    rdfs:comment "Bir kitabın akademik değerlendirmesini sunan yayın."@tr ;
+    rdfs:subClassOf ao:Yayin,
+        fabio:BookReview .
+
+ao:MYO a owl:Class ;
+    rdfs:label "MYO"@tr ;
+    rdfs:comment "Bir üniversiteye bağlı meslek yüksekokulu birimi."@tr ;
+    rdfs:subClassOf org:OrganizationalUnit .
+
+ao:MeslekYuksekokulu a owl:Class ;
+    rdfs:label "Meslek Yüksekokulu"@tr ;
+    rdfs:comment "Bir üniversiteye bağlı olmayan, bağımsız meslek yüksekokulu."@tr ;
+    rdfs:subClassOf ao:Kurum .
+
+ao:Universite a owl:Class ;
+    rdfs:label "Üniversite"@tr ;
+    rdfs:comment "Yükseköğretim kurumu türündeki Kurum."@tr ;
+    rdfs:subClassOf ao:Kurum ;
+    owl:equivalentClass vivo:University .
+
+ao:anahtarKelimelerMetni a owl:DatatypeProperty ;
+    rdfs:label "anahtar kelimeler"@tr ;
+    rdfs:comment "Yayının anahtar kelimelerinin metinsel temsili (noktalı virgülle ayrılmış)."@tr ;
+    rdfs:domain ao:Yayin ;
+    rdfs:range rdf:PlainLiteral .
+
+ao:cilt a owl:DatatypeProperty ;
+    rdfs:label "cilt"@tr ;
+    rdfs:comment "Dergi sayısının cilt numarası."@tr ;
+    rdfs:domain ao:DergiSayisi ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bibo:volume .
+
+ao:dergiAdi a owl:DatatypeProperty ;
+    rdfs:label "dergi adı"@tr ;
+    rdfs:comment "Derginin tam adı."@tr ;
+    rdfs:domain ao:Dergi ;
+    rdfs:range rdf:PlainLiteral ;
+    rdfs:subPropertyOf dcterms:title .
+
+ao:dil a owl:DatatypeProperty ;
+    rdfs:label "dil"@tr ;
+    rdfs:comment "Yayının dili."@tr ;
+    rdfs:domain ao:Yayin ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf dcterms:language .
+
+ao:doi a owl:DatatypeProperty ;
+    rdfs:label "DOI"@tr ;
+    rdfs:comment "Yayının Digital Object Identifier değeri."@tr ;
+    rdfs:domain ao:Yayin ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bibo:doi .
+
+ao:gonderimTarihi a owl:DatatypeProperty ;
+    rdfs:label "gönderim tarihi"@tr ;
+    rdfs:comment "Yayının dergiye gönderildiği tarih."@tr ;
+    rdfs:domain ao:Yayin ;
+    rdfs:range xsd:dateTime ;
+    rdfs:subPropertyOf dcterms:dateSubmitted .
+
+ao:issn a owl:DatatypeProperty ;
+    rdfs:label "ISSN"@tr ;
+    rdfs:comment "Derginin ISSN numarası."@tr ;
+    rdfs:domain ao:Dergi ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bibo:issn .
+
+ao:kabulTarihi a owl:DatatypeProperty ;
+    rdfs:label "kabul tarihi"@tr ;
+    rdfs:comment "Yayının dergi tarafından kabul edildiği tarih."@tr ;
+    rdfs:domain ao:Yayin ;
+    rdfs:range xsd:dateTime ;
+    rdfs:subPropertyOf dcterms:dateAccepted .
+
+ao:kimlik a owl:DatatypeProperty ;
+    rdfs:label "kimlik"@tr ;
+    rdfs:comment "Yayının dış sistemlerdeki kimliği (örn. dergi makale id)."@tr ;
+    rdfs:domain ao:Yayin ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf dcterms:identifier .
+
+ao:kurumAdi a owl:DatatypeProperty ;
+    rdfs:label "kurum adı"@tr ;
+    rdfs:comment "Kurumun tam adı."@tr ;
+    rdfs:domain ao:Kurum ;
+    rdfs:range rdf:PlainLiteral ;
+    rdfs:subPropertyOf foaf:name .
+
+ao:kurumTuru a owl:DatatypeProperty ;
+    rdfs:label "kurum türü"@tr ;
+    rdfs:comment "Kurumun türü (üniversite, araştırma merkezi vb.)."@tr ;
+    rdfs:domain ao:Kurum ;
+    rdfs:range rdf:PlainLiteral .
+
+ao:orcid a owl:DatatypeProperty ;
+    rdfs:label "ORCID"@tr ;
+    rdfs:comment "Yazarın ORCID kimliği."@tr ;
+    rdfs:domain ao:Yazar ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf vivo:orcidId .
+
+ao:oz a owl:DatatypeProperty ;
+    rdfs:label "öz"@tr ;
+    rdfs:comment "Yayının özeti."@tr ;
+    rdfs:domain ao:Yayin ;
+    rdfs:range rdf:PlainLiteral ;
+    rdfs:subPropertyOf bibo:abstract .
+
+ao:pdfUrl a owl:DatatypeProperty ;
+    rdfs:label "PDF URL"@tr ;
+    rdfs:comment "Yayının PDF sürümünün web adresi."@tr ;
+    rdfs:domain ao:Yayin ;
+    rdfs:range xsd:anyURI ;
+    rdfs:subPropertyOf schema:contentUrl .
+
+ao:profilBaglantisi a owl:DatatypeProperty ;
+    rdfs:label "profil bağlantısı"@tr ;
+    rdfs:comment "Yazarın dergi platformundaki profil sayfasının adresi."@tr ;
+    rdfs:domain ao:Yazar ;
+    rdfs:range xsd:anyURI ;
+    rdfs:subPropertyOf schema:url .
+
+ao:sayfaNumarasi a owl:DatatypeProperty ;
+    rdfs:label "sayfa numarası"@tr ;
+    rdfs:comment "Yayının dergi sayısı içindeki sayfa aralığı."@tr ;
+    rdfs:domain ao:Yayin ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bibo:pages .
+
+ao:sayi a owl:DatatypeProperty ;
+    rdfs:label "sayı"@tr ;
+    rdfs:comment "Dergi sayısının sayı numarası."@tr ;
+    rdfs:domain ao:DergiSayisi ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bibo:issue .
+
+ao:sayiYili a owl:DatatypeProperty ;
+    rdfs:label "sayı yılı"@tr ;
+    rdfs:comment "Dergi sayısının yayın yılı."@tr ;
+    rdfs:domain ao:DergiSayisi ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf dcterms:date .
+
+ao:ulke a owl:DatatypeProperty ;
+    rdfs:label "ülke"@tr ;
+    rdfs:comment "Kurumun bulunduğu ülke."@tr ;
+    rdfs:domain ao:Kurum ;
+    rdfs:range rdf:PlainLiteral ;
+    rdfs:subPropertyOf schema:addressCountry .
+
+ao:yayinUrl a owl:DatatypeProperty ;
+    rdfs:label "yayın URL"@tr ;
+    rdfs:comment "Yayının kendi web sayfasının adresi."@tr ;
+    rdfs:domain ao:Yayin ;
+    rdfs:range xsd:anyURI ;
+    rdfs:subPropertyOf bibo:uri .
+
+ao:yayinYili a owl:DatatypeProperty ;
+    rdfs:label "yayın yılı"@tr ;
+    rdfs:comment "Yayının yayınlandığı yıl (yalnız yıl)."@tr ;
+    rdfs:domain ao:Yayin ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf dcterms:date .
+
+ao:yayinlanmaTarihi a owl:DatatypeProperty ;
+    rdfs:label "yayınlanma tarihi"@tr ;
+    rdfs:comment "Yayının yayınlandığı tam tarih."@tr ;
+    rdfs:domain ao:Yayin ;
+    rdfs:range xsd:dateTime ;
+    rdfs:subPropertyOf dcterms:issued .
+
+skos:editorialNote a owl:AnnotationProperty ;
+    rdfs:label "editör notu"@tr ;
+    rdfs:comment "Konu bireyinin köken kaydı: etiketin hangi aşamada üretildiği, yayından çekilen kanıt cümlesi ve ilişki gerekçesi."@tr .
+
+ao:aitOlduguDergi a owl:ObjectProperty ;
+    rdfs:label "ait olduğu dergi"@tr ;
+    rdfs:domain ao:DergiSayisi ;
+    rdfs:range ao:Dergi ;
+    rdfs:subPropertyOf dcterms:isPartOf ;
+    owl:inverseOf ao:dergiSayisi .
+
+ao:altBirimiVar a owl:ObjectProperty ;
+    rdfs:label "alt birimi var"@tr ;
+    rdfs:domain org:Organization ;
+    rdfs:range org:OrganizationalUnit ;
+    rdfs:subPropertyOf org:hasUnit ;
+    owl:inverseOf ao:birimiOlduguKurum .
+
+ao:baslik a owl:DatatypeProperty ;
+    rdfs:label "başlık"@tr ;
+    rdfs:comment "Yayının başlığı."@tr ;
+    rdfs:domain ao:Yayin ;
+    rdfs:range rdf:PlainLiteral ;
+    rdfs:subPropertyOf dcterms:title .
+
+ao:birimeBaglidir a owl:ObjectProperty ;
+    rdfs:label "birime bağlıdır"@tr ;
+    rdfs:comment "Yazarın bağlı olduğu en alt örgütsel birim (bölüm, enstitü, meslek yüksekokulu veya fakülte). Yazarın ana kurum bağı kurumaBaglidir ile ayrıca verilir; birim bilgisi yoksa bu özellik hiç kullanılmaz."@tr ;
+    rdfs:domain ao:Yazar ;
+    rdfs:range org:OrganizationalUnit ;
+    rdfs:subPropertyOf org:memberOf ;
+    owl:inverseOf ao:biriminYazari .
+
+ao:birimiOlduguKurum a owl:ObjectProperty ;
+    rdfs:label "birimi olduğu kurum"@tr ;
+    rdfs:domain org:OrganizationalUnit ;
+    rdfs:range org:Organization ;
+    rdfs:subPropertyOf org:unitOf ;
+    owl:inverseOf ao:altBirimiVar .
+
+ao:biriminYazari a owl:ObjectProperty ;
+    rdfs:label "birimin yazarı"@tr ;
+    rdfs:comment "Birimin yazarı; birimeBaglidir özelliğinin ters yönü. Alt birim bireylerinden yazarlara işaret eder."@tr ;
+    rdfs:domain org:OrganizationalUnit ;
+    rdfs:range ao:Yazar ;
+    rdfs:subPropertyOf org:hasMember ;
+    owl:inverseOf ao:birimeBaglidir .
+
+ao:dergiSayisi a owl:ObjectProperty ;
+    rdfs:label "dergi sayısı"@tr ;
+    rdfs:domain ao:Dergi ;
+    rdfs:range ao:DergiSayisi ;
+    rdfs:subPropertyOf dcterms:hasPart ;
+    owl:inverseOf ao:aitOlduguDergi .
+
+ao:dergiSayisindaYayinlandi a owl:ObjectProperty ;
+    rdfs:label "dergi sayısında yayınlandı"@tr ;
+    rdfs:domain ao:Yayin ;
+    rdfs:range ao:DergiSayisi ;
+    rdfs:subPropertyOf dcterms:isPartOf ;
+    owl:inverseOf ao:sayidakiYayin .
+
+ao:dergininYayini a owl:ObjectProperty ;
+    rdfs:label "derginin yayını"@tr ;
+    rdfs:domain ao:Dergi ;
+    rdfs:range ao:Yayin ;
+    owl:inverseOf ao:yayininDergisi .
+
+ao:konudakiYayin a owl:ObjectProperty ;
+    rdfs:label "konudaki yayın"@tr ;
+    rdfs:domain ao:Konu ;
+    rdfs:range ao:Yayin ;
+    owl:inverseOf ao:yayininKonusu .
+
+ao:kurumaBaglidir a owl:ObjectProperty ;
+    rdfs:label "kuruma bağlıdır"@tr ;
+    rdfs:comment "Yazarın bağlı olduğu ana kurum (üniversite, dernek, kamu kurumu, araştırma merkezi vb.). Fakülte, enstitü, bölüm gibi alt birim aidiyeti için birimeBaglidir kullanılır."@tr ;
+    rdfs:domain ao:Yazar ;
+    rdfs:range ao:Kurum ;
+    rdfs:subPropertyOf org:memberOf ;
+    owl:inverseOf ao:kurumunYazari .
+
+ao:kurumunYazari a owl:ObjectProperty ;
+    rdfs:label "kurumun yazarı"@tr ;
+    rdfs:comment "Kurumun yazarı; kurumaBaglidir özelliğinin ters yönü. Yalnızca ana kurum bireylerinden yazarlara işaret eder."@tr ;
+    rdfs:domain ao:Kurum ;
+    rdfs:range ao:Yazar ;
+    rdfs:subPropertyOf org:hasMember ;
+    owl:inverseOf ao:kurumaBaglidir .
+
+ao:sayidakiYayin a owl:ObjectProperty ;
+    rdfs:label "sayıdaki yayın"@tr ;
+    rdfs:domain ao:DergiSayisi ;
+    rdfs:range ao:Yayin ;
+    owl:inverseOf ao:dergiSayisindaYayinlandi .
+
+ao:yayininDergisi a owl:ObjectProperty ;
+    rdfs:label "yayının dergisi"@tr ;
+    rdfs:domain ao:Yayin ;
+    rdfs:range ao:Dergi ;
+    owl:inverseOf ao:dergininYayini .
+
+ao:yayininKonusu a owl:ObjectProperty ;
+    rdfs:label "yayının konusu"@tr ;
+    rdfs:domain ao:Yayin ;
+    rdfs:range ao:Konu ;
+    rdfs:subPropertyOf dcterms:subject ;
+    owl:inverseOf ao:konudakiYayin .
+
+ao:yayininYazari a owl:ObjectProperty ;
+    rdfs:label "yayının yazarı"@tr ;
+    rdfs:domain ao:Yayin ;
+    rdfs:range ao:Yazar ;
+    rdfs:subPropertyOf dcterms:creator ;
+    owl:inverseOf ao:yazarinYayini .
+
+ao:yayininYazarligi a owl:ObjectProperty ;
+    rdfs:label "yayının yazarlığı"@tr ;
+    rdfs:domain ao:Yayin ;
+    rdfs:range ao:Yazarlik ;
+    owl:inverseOf ao:yazarliginYayini .
+
+ao:yazarAdi a owl:DatatypeProperty ;
+    rdfs:label "yazar adı"@tr ;
+    rdfs:comment "Yazarın tam adı (ad soyad)."@tr ;
+    rdfs:domain ao:Yazar ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf foaf:name .
+
+ao:yazarSirasi a owl:DatatypeProperty ;
+    rdfs:label "yazar sırası"@tr ;
+    rdfs:comment "Yazarın belirli bir yayındaki sırası (1, 2, 3 ...)."@tr ;
+    rdfs:domain ao:Yazarlik ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf vivo:rank .
+
+ao:yazarinYayini a owl:ObjectProperty ;
+    rdfs:label "yazarın yayını"@tr ;
+    rdfs:domain ao:Yazar ;
+    rdfs:range ao:Yayin ;
+    owl:inverseOf ao:yayininYazari .
+
+ao:yazarinYazarligi a owl:ObjectProperty ;
+    rdfs:label "yazarın yazarlığı"@tr ;
+    rdfs:domain ao:Yazar ;
+    rdfs:range ao:Yazarlik ;
+    owl:inverseOf ao:yazarliginYazari .
+
+ao:yazarliginYayini a owl:ObjectProperty ;
+    rdfs:label "yazarlığın yayını"@tr ;
+    rdfs:domain ao:Yazarlik ;
+    rdfs:range ao:Yayin ;
+    owl:inverseOf ao:yayininYazarligi .
+
+ao:yazarliginYazari a owl:ObjectProperty ;
+    rdfs:label "yazarlığın yazarı"@tr ;
+    rdfs:domain ao:Yazarlik ;
+    rdfs:range ao:Yazar ;
+    owl:inverseOf ao:yazarinYazarligi .
+
+ao:Konu a owl:Class ;
+    rdfs:label "Konu"@tr ;
+    rdfs:comment "Yayınların içeriksel temsilinde kullanılan kavramsal etiket. Tekil konu başlıkları ABox'ta ao:Konu bireyi + skos:Concept olarak modellenir."@tr ;
+    rdfs:subClassOf skos:Concept .
+
+ao:Yazarlik a owl:Class ;
+    rdfs:label "Yazarlık"@tr ;
+    rdfs:comment "Bir yayın ile bir yazar arasındaki sıralı yazarlık ilişkisini modelleyen ara (n-ary) varlık."@tr ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty ao:yazarSirasi ],
+        vivo:Authorship .
+
+ao:Dergi a owl:Class ;
+    rdfs:label "Dergi"@tr ;
+    rdfs:comment "Yayınların yer aldığı süreli akademik dergi."@tr ;
+    owl:equivalentClass bibo:Journal .
+
+ao:DergiSayisi a owl:Class ;
+    rdfs:label "Dergi Sayısı"@tr ;
+    rdfs:comment "Belirli bir cilt, sayı ve yıl ile tanımlı dergi sayısı."@tr ;
+    owl:equivalentClass bibo:Issue .
+
+org:OrganizationalUnit rdfs:subClassOf org:Organization .
+
+ao:Kurum a owl:Class ;
+    rdfs:label "Kurum"@tr ;
+    rdfs:comment "Yazarın bağlı olduğu organizasyon (üniversite, araştırma merkezi vb.)."@tr ;
+    rdfs:subClassOf org:Organization ;
+    owl:disjointWith org:OrganizationalUnit .
+
+ao:Yazar a owl:Class ;
+    rdfs:label "Yazar"@tr ;
+    rdfs:comment "Bir yayının yazarı olan kişi."@tr ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty ao:yazarAdi ],
+        foaf:Person .
+
+ao:Yayin a owl:Class ;
+    rdfs:label "Yayın"@tr ;
+    rdfs:comment "Bilimsel bir yayını temsil eden çekirdek sınıf; araştırma makalesi, derleme, editoryal vb. yayın türlerinin üst sınıfıdır."@tr ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty ao:baslik ],
+        bibo:Document .
+

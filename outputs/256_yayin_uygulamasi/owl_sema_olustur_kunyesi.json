@@ -1,0 +1,24 @@
+{
+  "step_name": "owl_sema_olustur",
+  "timestamp": "2026-10-30T00:01:11.762959Z",
+  "provider": "openai",
+  "model": "gpt-5.4",
+  "temperature": 0.1,
+  "input_files": [],
+  "output_files": [
+    {
+      "path": "outputs/mayisv3/bilim_ontolojisi_sema.owl",
+      "sha256": "f6844fd472efc1fdaf16053b13a1715304e4d022dd685b55666d52466aa5ca5a",
+      "size_bytes": 16509
+    }
+  ],
+  "counts": {
+    "total_triples": 380,
+    "classes": 22,
+    "properties": 45
+  },
+  "script": "owl_sema_olustur.py",
+  "ontology_namespace": "http://bilim.ontolojisi.org/turkce#",
+  "notes": "Yayın merkezli TBox şeması; FaBiO/BIBO/FOAF/VIVO/ORG/SKOS hizalı. DCTERMS.issued sadece tam tarih için; yıl-tipindeki özellikler DCTERMS.date altında konumlandırıldı. Yayın alt türleri (ArastirmaMakalesi vb.) FaBiO sınıflarına rdfs:subClassOf ile bağlandı (owl:equivalentClass değil). Universite sınıfı VIVO.University ile owl:equivalentClass üzerinden eşleştirildi.",
+  "extra_config": {}
+}

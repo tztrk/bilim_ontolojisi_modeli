@@ -1,0 +1,64 @@
+{
+  "step_name": "owl_sema_doldur",
+  "timestamp": "2026-11-01T14:06:14.277549Z",
+  "provider": "openai",
+  "model": "gpt-5.4",
+  "temperature": 0.1,
+  "input_files": [
+    {
+      "path": "outputs/mayisv3/bilim_ontolojisi_sema.owl",
+      "sha256": "f6844fd472efc1fdaf16053b13a1715304e4d022dd685b55666d52466aa5ca5a",
+      "size_bytes": 16509
+    },
+    {
+      "path": "outputs/mayisv3/nihai_veri_seti.json",
+      "sha256": "9f36dda225d7a4451ab79f96af8d942aea76bea484983f22eab138ff7878e789",
+      "size_bytes": 892129
+    },
+    {
+      "path": "outputs/mayisv3/ontoloji_iliskileri.json",
+      "sha256": "d9a324c9eabcecf19e4a30631feb39295e3ec9fc69856aadb6303a88e01094e7",
+      "size_bytes": 292382
+    },
+    {
+      "path": "outputs/mayisv3/makale_konulari.json",
+      "sha256": "841eb0f771a227de6b2d26c50b706e8b4d50acf63e3e240199cebcda89d6c281",
+      "size_bytes": 2617454
+    }
+  ],
+  "output_files": [
+    {
+      "path": "outputs/mayisv3/tam_bilim_ontolojisi.owl",
+      "sha256": "c44d45177abf89f8bbab6d25087a08ee5646776e388ae6dc0e87649615fb8195",
+      "size_bytes": 1732729
+    },
+    {
+      "path": "outputs/mayisv3/tam_bilim_ontolojisi_dogrulama.json",
+      "sha256": "33525ae47ff4c7f8b10daeeee4a08adcb64da53fe52d57fafffd9828ee77d86e",
+      "size_bytes": 11543
+    }
+  ],
+  "counts": {
+    "total_triples": 22724,
+    "individuals.publications": 256,
+    "individuals.authors": 283,
+    "individuals.authorships": 408,
+    "individuals.institutions": 198,
+    "individuals.journals": 2,
+    "individuals.journal_issues": 32,
+    "individuals.topics": 741,
+    "population.publications": 256,
+    "population.publications_with_subtype": 231,
+    "population.authors": 283,
+    "population.authorships": 408,
+    "population.institutions": 198,
+    "population.journals": 2,
+    "population.journal_issues": 32,
+    "population.topic_links": 895,
+    "population.errors": 0
+  },
+  "script": "owl_sema_doldur.py",
+  "ontology_namespace": "http://bilim.ontolojisi.org/turkce#",
+  "notes": "Yayın merkezli ABox; kurum bireyleri tür bazlı sınıf atamalarıyla (Universite vb.) zenginleştirildi. SKOS broader/narrower transitif kapanışı otomatik hesaplandı. Konu bireylerine köken kaydı (kaynak aşama, kanıt cümlesi, ilişki gerekçesi) skos:editorialNote olarak eklendi.",
+  "extra_config": {}
+}

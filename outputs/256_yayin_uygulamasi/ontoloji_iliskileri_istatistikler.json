@@ -1,0 +1,25 @@
+{
+  "total_relationships": 578,
+  "relationship_types": {
+    "related": 433,
+    "broader": 145
+  },
+  "most_connected_labels": {
+    "kütüphanecilik": 15,
+    "kütüphaneler": 15,
+    "yapay zekâ": 8,
+    "bilgi teknolojileri": 8,
+    "çocuk kitapları": 8,
+    "bakış açıları": 7,
+    "halk kütüphaneleri": 7,
+    "osmanlı kütüphaneciliği": 6,
+    "kütüphanecilik mesleği": 5,
+    "okul öncesi hizmetler": 5
+  },
+  "cluster_statistics": {
+    "total_clusters": 69,
+    "avg_cluster_size": 10.26086956521739,
+    "max_cluster_size": 34,
+    "min_cluster_size": 2
+  }
+}
